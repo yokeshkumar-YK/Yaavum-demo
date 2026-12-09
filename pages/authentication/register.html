@@ -1,0 +1,398 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Create your YAAVUM customer account and discover trusted event professionals across Tamil Nadu."
+    />
+    <title>Create Account | YAAVUM</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&family=Noto+Sans+Tamil:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="../../css/public/home.css" />
+    <link rel="stylesheet" href="../../css/authentication/auth.css" />
+  </head>
+  <body>
+    <!-- ANNOUNCEMENT BAR -->
+    <div class="announcement-bar">
+      <p>
+        <span data-i18n="announcement"
+          >Discover trusted professionals for every celebration across Tamil
+          Nadu.</span
+        >
+        <a href="../public/how-it-works.html" data-i18n="exploreHow"
+          >Explore how it works</a
+        >
+      </p>
+    </div>
+
+    <!-- NAVIGATION BAR: kept consistent with homepage -->
+    <header class="navbar">
+      <div class="nav-container">
+        <a href="../../index.html" class="brand" aria-label="YAAVUM homepage">
+          <img
+            src="../../assets/images/logo/YAAVUM_logo.jpeg"
+            alt="YAAVUM Logo"
+          />
+        </a>
+
+        <nav class="nav-links" id="navLinks">
+          <a href="../../index.html" data-i18n="home">Home</a>
+          <a href="../public/events.html" data-i18n="exploreEvents"
+            >Explore Events</a
+          >
+          <a href="../public/services.html" data-i18n="services">Services</a>
+          <a href="../public/vendors.html" data-i18n="findVendors"
+            >Find Vendors</a
+          >
+          <a href="../public/about.html" data-i18n="about">About Us</a>
+          <a href="../public/contact.html" data-i18n="contact">Contact</a>
+
+          <div class="mobile-auth">
+            <a href="login.html" class="login-link">Login</a>
+            <a href="register.html" class="btn btn-primary" aria-current="page"
+              >Register</a
+            >
+            <a
+              href="../public/become-vendor.html"
+              class="btn btn-primary"
+              data-i18n="becomeVendor"
+              >Become a Vendor</a
+            >
+            <button
+              class="language-toggle mobile-language-toggle"
+              id="mobileLanguageToggle"
+              type="button"
+              aria-label="Change website language"
+            >
+              தமிழ்
+            </button>
+          </div>
+        </nav>
+
+        <div class="nav-actions">
+          <a href="login.html" class="login-link desktop-login">Login</a>
+          <a
+            href="register.html"
+            class="btn btn-primary desktop-register"
+            aria-current="page"
+            >Register</a
+          >
+          <a
+            href="../public/become-vendor.html"
+            class="btn btn-primary desktop-vendor"
+            data-i18n="becomeVendor"
+            >Become a Vendor</a
+          >
+          <button
+            class="language-toggle"
+            id="languageToggle"
+            type="button"
+            aria-label="Change website language"
+          >
+            தமிழ்
+          </button>
+          <button
+            class="menu-toggle"
+            id="menuToggle"
+            type="button"
+            aria-label="Open navigation"
+            aria-expanded="false"
+          >
+            <span></span><span></span><span></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main class="auth-page register-page">
+      <div class="auth-decoration auth-decoration-one"></div>
+      <div class="auth-decoration auth-decoration-two"></div>
+
+      <section
+        class="auth-container register-container"
+        aria-labelledby="registerTitle"
+      >
+        <div class="auth-intro">
+          <span class="auth-eyebrow">WELCOME TO YAAVUM</span>
+          <h1 id="registerTitle">Create your <span>account</span></h1>
+          <p>
+            Join YAAVUM to discover trusted professionals and make every
+            celebration easier to plan.
+          </p>
+
+          <div class="auth-benefits">
+            <div class="auth-benefit">
+              <span aria-hidden="true">✓</span>
+              <p>Discover independent event professionals across Tamil Nadu.</p>
+            </div>
+            <div class="auth-benefit">
+              <span aria-hidden="true">✓</span>
+              <p>Send enquiries and keep track of your conversations.</p>
+            </div>
+            <div class="auth-benefit">
+              <span aria-hidden="true">✓</span>
+              <p>Save vendors you would like to contact later.</p>
+            </div>
+          </div>
+          <p class="auth-tamil-line" lang="ta">
+            உங்கள் கொண்டாட்டத்திற்கு சரியான நிபுணர்களை கண்டறியுங்கள்.
+          </p>
+        </div>
+
+        <div class="auth-card register-card">
+          <div class="auth-card-heading">
+            <span class="auth-card-icon" aria-hidden="true">✦</span>
+            <h2>Customer Registration</h2>
+            <p>Enter your details to create your customer account.</p>
+          </div>
+
+          <form id="registerForm" class="auth-form" novalidate>
+            <div class="form-field">
+              <label for="fullName">Full Name <span>*</span></label>
+              <input
+                type="text"
+                id="fullName"
+                name="fullName"
+                placeholder="Enter your full name"
+                autocomplete="name"
+                required
+                minlength="2"
+              />
+              <small class="field-error" id="fullNameError"></small>
+            </div>
+
+            <div class="form-row">
+              <div class="form-field">
+                <label for="email">Email Address <span>*</span></label>
+                <input
+                  type="email"
+                  id="email"
+                  name="email"
+                  placeholder="you@example.com"
+                  autocomplete="email"
+                  required
+                />
+                <small class="field-error" id="emailError"></small>
+              </div>
+              <div class="form-field">
+                <label for="phone">Mobile Number <span>*</span></label>
+                <input
+                  type="tel"
+                  id="phone"
+                  name="phone"
+                  placeholder="10-digit mobile number"
+                  autocomplete="tel"
+                  inputmode="numeric"
+                  maxlength="10"
+                  required
+                />
+                <small class="field-error" id="phoneError"></small>
+              </div>
+            </div>
+
+            <div class="form-field">
+              <label for="district"
+                >District <span class="optional-label">(Optional)</span></label
+              >
+              <select id="district" name="district">
+                <option value="">Select your district</option>
+                <option>Chennai</option>
+                <option>Coimbatore</option>
+                <option>Cuddalore</option>
+                <option>Dharmapuri</option>
+                <option>Dindigul</option>
+                <option>Erode</option>
+                <option>Kanchipuram</option>
+                <option>Kanniyakumari</option>
+                <option>Karur</option>
+                <option>Krishnagiri</option>
+                <option>Madurai</option>
+                <option>Mayiladuthurai</option>
+                <option>Nagapattinam</option>
+                <option>Namakkal</option>
+                <option>Perambalur</option>
+                <option>Pudukkottai</option>
+                <option>Ramanathapuram</option>
+                <option>Ranipet</option>
+                <option>Salem</option>
+                <option>Sivaganga</option>
+                <option>Tenkasi</option>
+                <option>Thanjavur</option>
+                <option>Theni</option>
+                <option>Thoothukudi</option>
+                <option>Tiruchirappalli</option>
+                <option>Tirunelveli</option>
+                <option>Tirupathur</option>
+                <option>Tiruppur</option>
+                <option>Tiruvallur</option>
+                <option>Tiruvannamalai</option>
+                <option>Tiruvarur</option>
+                <option>Vellore</option>
+                <option>Viluppuram</option>
+                <option>Virudhunagar</option>
+                <option>Chengalpattu</option>
+                <option>Kallakurichi</option>
+                <option>Mayiladuthurai</option>
+                <option>Nilgiris</option>
+              </select>
+            </div>
+
+            <div class="form-row">
+              <div class="form-field">
+                <label for="password">Create Password <span>*</span></label>
+                <div class="password-wrapper">
+                  <input
+                    type="password"
+                    id="password"
+                    name="password"
+                    placeholder="Minimum 8 characters"
+                    autocomplete="new-password"
+                    minlength="8"
+                    required
+                  />
+                  <button
+                    type="button"
+                    class="password-toggle"
+                    data-toggle-password="password"
+                    aria-label="Show password"
+                  >
+                    Show
+                  </button>
+                </div>
+                <small class="field-error" id="passwordError"></small>
+              </div>
+              <div class="form-field">
+                <label for="confirmPassword"
+                  >Confirm Password <span>*</span></label
+                >
+                <div class="password-wrapper">
+                  <input
+                    type="password"
+                    id="confirmPassword"
+                    name="confirmPassword"
+                    placeholder="Re-enter password"
+                    autocomplete="new-password"
+                    required
+                  />
+                  <button
+                    type="button"
+                    class="password-toggle"
+                    data-toggle-password="confirmPassword"
+                    aria-label="Show confirm password"
+                  >
+                    Show
+                  </button>
+                </div>
+                <small class="field-error" id="confirmPasswordError"></small>
+              </div>
+            </div>
+
+            <label class="terms-check">
+              <input
+                type="checkbox"
+                id="agreeTerms"
+                name="agreeTerms"
+                required
+              />
+              <span
+                >I agree to the
+                <a href="../legal/terms.html">Terms &amp; Conditions</a> and
+                <a href="../legal/privacy.html">Privacy Policy</a>.</span
+              >
+            </label>
+            <small class="field-error terms-error" id="termsError"></small>
+
+            <button type="submit" class="btn btn-primary auth-submit">
+              Create Customer Account <span aria-hidden="true">→</span>
+            </button>
+            <div
+              class="form-message"
+              id="formMessage"
+              role="status"
+              aria-live="polite"
+            ></div>
+          </form>
+
+          <div class="auth-switch">
+            Already have an account? <a href="login.html">Login</a>
+          </div>
+          <div class="vendor-register-note">
+            Are you a service professional?
+            <a href="../public/become-vendor.html">Register as a Vendor</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER: kept consistent with homepage -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <img
+              src="../../assets/images/logo/YAAVUM_logo.jpeg"
+              alt="YAAVUM Logo"
+            />
+            <p data-i18n="footerDescription">
+              Every Celebration Finds Its Experts. Connecting customers with
+              independent event professionals across Tamil Nadu.
+            </p>
+          </div>
+
+          <div class="footer-column">
+            <h3 data-i18n="footerExplore">Explore</h3>
+            <a href="../public/events.html" data-i18n="exploreEvents">Events</a>
+            <a href="../public/services.html" data-i18n="services">Services</a>
+            <a href="../public/vendors.html" data-i18n="findVendors"
+              >Find Vendors</a
+            >
+            <a href="../public/how-it-works.html" data-i18n="exploreHow"
+              >How It Works</a
+            >
+          </div>
+
+          <div class="footer-column">
+            <h3 data-i18n="footerCompany">Company</h3>
+            <a href="../public/about.html" data-i18n="about">About Us</a>
+            <a href="../public/contact.html" data-i18n="contact">Contact Us</a>
+            <a href="../public/faq.html" data-i18n="helpFaq">Help &amp; FAQ</a>
+            <a href="../public/become-vendor.html" data-i18n="becomeVendor"
+              >Become a Vendor</a
+            >
+          </div>
+
+          <div class="footer-column">
+            <h3 data-i18n="footerLegal">Legal</h3>
+            <a href="../legal/privacy.html" data-i18n="privacy"
+              >Privacy Policy</a
+            >
+            <a href="../legal/terms.html" data-i18n="terms"
+              >Terms &amp; Conditions</a
+            >
+            <a href="../legal/vendor-guidelines.html" data-i18n="guidelines"
+              >Vendor Guidelines</a
+            >
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p>
+            © <span id="currentYear"></span> YAAVUM.
+            <span data-i18n="allRights">All rights reserved.</span>
+          </p>
+          <p data-i18n="footerTagline">Every Celebration Finds Its Experts.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="../../js/authentication/auth.js"></script>
+  </body>
+</html>

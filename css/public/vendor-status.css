@@ -1,0 +1,578 @@
+/* YAAVUM Vendor Status page styles. Shared header/footer styling comes from home.css. */
+.vendor-status-page {
+    background: #fbfaf8;
+    color: var(--text, #29252b);
+}
+
+.vendor-status-page .container {
+    width: min(1160px, calc(100% - 48px));
+    margin-inline: auto;
+}
+
+.status-hero {
+    position: relative;
+    overflow: hidden;
+    padding: 76px 0 82px;
+    color: #fff;
+    background: linear-gradient(120deg, #30203b 0%, #67345f 58%, #9a496e 100%);
+}
+
+.status-hero::after {
+    content: "";
+    position: absolute;
+    width: 430px;
+    height: 430px;
+    right: -110px;
+    top: -210px;
+    border: 1px solid rgba(255, 255, 255, .14);
+    border-radius: 50%;
+    box-shadow: 0 0 0 45px rgba(255, 255, 255, .035), 0 0 0 90px rgba(255, 255, 255, .025);
+}
+
+.status-hero-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    position: relative;
+    z-index: 1;
+}
+
+.status-eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    color: #f4d4a1;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1.8px;
+}
+
+.status-eyebrow span {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: #e9b969;
+}
+
+.status-hero h1 {
+    margin: 18px 0 14px;
+    color: #fff;
+    font-family: "Playfair Display", Georgia, serif;
+    font-size: clamp(36px, 5vw, 57px);
+    line-height: 1.12;
+    letter-spacing: -.8px;
+}
+
+.status-hero h1 em {
+    color: #f2c987;
+    font-style: normal;
+}
+
+.status-hero p {
+    max-width: 620px;
+    margin: 0;
+    color: rgba(255, 255, 255, .82);
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+.status-hero-mark {
+    width: 180px;
+    height: 180px;
+    flex: 0 0 180px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 13px;
+    border: 1px solid rgba(255, 255, 255, .3);
+    border-radius: 28px;
+    background: rgba(255, 255, 255, .09);
+    transform: rotate(3deg);
+}
+
+.status-hero-mark i {
+    font-size: 48px;
+    color: #f2c987;
+}
+
+.status-hero-mark span {
+    font-size: 10px;
+    font-weight: 800;
+    line-height: 1.5;
+    letter-spacing: 2px;
+    text-align: center;
+}
+
+.status-main-section {
+    padding: 66px 0 82px;
+}
+
+.status-heading-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    gap: 20px;
+    margin-bottom: 25px;
+}
+
+.status-heading-row .section-label {
+    color: var(--magenta, #a83270);
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1.6px;
+}
+
+.status-heading-row h2 {
+    margin: 9px 0 0;
+    font-family: "Playfair Display", Georgia, serif;
+    font-size: clamp(27px, 3vw, 36px);
+    line-height: 1.2;
+}
+
+.status-heading-row h2 span {
+    color: var(--magenta, #a83270);
+}
+
+.status-back-link {
+    color: #6b5967;
+    font-size: 13px;
+    font-weight: 700;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+.status-back-link:hover,
+.status-secondary-link:hover {
+    color: var(--magenta, #a83270);
+}
+
+.status-card {
+    padding: 32px;
+    border: 1px solid #eee7ed;
+    border-radius: 18px;
+    background: #fff;
+    box-shadow: 0 14px 45px rgba(48, 32, 59, .07);
+}
+
+.status-card-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 20px;
+}
+
+.status-card-title {
+    display: flex;
+    align-items: center;
+    gap: 17px;
+}
+
+.status-symbol {
+    width: 54px;
+    height: 54px;
+    flex: 0 0 54px;
+    display: grid;
+    place-items: center;
+    border-radius: 16px;
+    color: #a66a16;
+    background: #fff4dc;
+    font-size: 22px;
+}
+
+.status-overline {
+    color: #958894;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1.3px;
+}
+
+.status-card-title h3 {
+    margin: 4px 0 5px;
+    color: #302737;
+    font-size: 23px;
+}
+
+.status-card-title p {
+    margin: 0;
+    color: #827984;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+.status-badge {
+    display: inline-flex;
+    align-items: center;
+    padding: 9px 13px;
+    border-radius: 30px;
+    font-size: 11px;
+    font-weight: 800;
+    white-space: nowrap;
+}
+
+.status-badge-pending {
+    color: #96600e;
+    background: #fff3d8;
+}
+
+.status-badge-approved {
+    color: #16734d;
+    background: #e4f6ed;
+}
+
+.status-badge-rejected {
+    color: #b13e43;
+    background: #ffebeb;
+}
+
+.application-meta {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+    margin: 29px 0 30px;
+    padding: 18px 20px;
+    border-radius: 12px;
+    background: #faf7fa;
+}
+
+.application-meta div {
+    min-width: 0;
+}
+
+.application-meta span {
+    display: block;
+    margin-bottom: 7px;
+    color: #968b95;
+    font-size: 11px;
+}
+
+.application-meta strong {
+    display: block;
+    overflow-wrap: anywhere;
+    color: #382e39;
+    font-size: 13px;
+}
+
+.progress-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 11px;
+}
+
+.progress-heading h4 {
+    margin: 0;
+    color: #3b303d;
+    font-size: 14px;
+}
+
+.progress-heading span {
+    color: #8c7e8b;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.progress-track {
+    height: 8px;
+    overflow: hidden;
+    border-radius: 20px;
+    background: #eee9ef;
+}
+
+.progress-track span {
+    display: block;
+    width: 50%;
+    height: 100%;
+    border-radius: inherit;
+    background: linear-gradient(90deg, #a83270, #d18a62);
+    transition: width .35s ease;
+}
+
+.status-timeline {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+    margin: 30px 0 27px;
+}
+
+.timeline-step {
+    position: relative;
+    min-width: 0;
+    padding-top: 2px;
+}
+
+.timeline-step:not(:last-child)::after {
+    content: "";
+    position: absolute;
+    top: 17px;
+    left: 42px;
+    right: -7px;
+    height: 2px;
+    background: #e9e3e9;
+}
+
+.timeline-marker {
+    position: relative;
+    z-index: 1;
+    display: grid;
+    place-items: center;
+    width: 36px;
+    height: 36px;
+    margin-bottom: 12px;
+    border: 1px solid #e8e1e8;
+    border-radius: 50%;
+    color: #a89da8;
+    background: #fff;
+    font-size: 12px;
+}
+
+.timeline-step.is-complete .timeline-marker {
+    border-color: #21845c;
+    color: #fff;
+    background: #21845c;
+}
+
+.timeline-step.is-current .timeline-marker {
+    border: 2px solid #b35b86;
+    color: #a83270;
+    background: #fff5fa;
+}
+
+.timeline-step strong {
+    display: block;
+    margin-bottom: 5px;
+    color: #443846;
+    font-size: 12px;
+}
+
+.timeline-step p {
+    max-width: 205px;
+    margin: 0;
+    color: #938894;
+    font-size: 11px;
+    line-height: 1.55;
+}
+
+.status-message {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 17px 18px;
+    border-radius: 12px;
+}
+
+.status-message>i {
+    margin-top: 2px;
+    font-size: 17px;
+}
+
+.status-message strong {
+    display: block;
+    margin-bottom: 4px;
+    font-size: 13px;
+}
+
+.status-message p {
+    margin: 0;
+    font-size: 12px;
+    line-height: 1.65;
+}
+
+.status-message-pending {
+    color: #805b1e;
+    background: #fff8e9;
+}
+
+.status-message-approved {
+    color: #176746;
+    background: #eaf8f0;
+}
+
+.status-message-rejected {
+    color: #9b383d;
+    background: #fff0f0;
+}
+
+.status-actions {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-top: 23px;
+}
+
+.status-actions .btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.status-secondary-link {
+    color: #655462;
+    font-size: 12px;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.status-help-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+    margin-top: 22px;
+}
+
+.status-help-card {
+    display: flex;
+    gap: 14px;
+    padding: 21px;
+    border: 1px solid #eee8ed;
+    border-radius: 14px;
+    background: #fff;
+}
+
+.status-help-card>span {
+    width: 40px;
+    height: 40px;
+    flex: 0 0 40px;
+    display: grid;
+    place-items: center;
+    border-radius: 12px;
+    color: var(--magenta, #a83270);
+    background: #f9edf4;
+}
+
+.status-help-card h3 {
+    margin: 1px 0 6px;
+    color: #403542;
+    font-size: 13px;
+}
+
+.status-help-card p {
+    margin: 0;
+    color: #8a8089;
+    font-size: 12px;
+    line-height: 1.65;
+}
+
+.status-disclaimer {
+    margin: 18px 0 0;
+    color: #9b929b;
+    font-size: 11px;
+    line-height: 1.6;
+    text-align: center;
+}
+
+@media (max-width: 760px) {
+    .vendor-status-page .container {
+        width: min(100% - 32px, 600px);
+    }
+
+    .status-hero {
+        padding: 58px 0 62px;
+    }
+
+    .status-hero-mark {
+        width: 125px;
+        height: 125px;
+        flex-basis: 125px;
+        border-radius: 20px;
+    }
+
+    .status-hero-mark i {
+        font-size: 35px;
+    }
+
+    .status-hero-mark span {
+        font-size: 8px;
+    }
+
+    .status-main-section {
+        padding: 48px 0 60px;
+    }
+
+    .status-card {
+        padding: 23px 20px;
+    }
+
+    .status-timeline {
+        grid-template-columns: repeat(2, 1fr);
+        row-gap: 23px;
+    }
+
+    .timeline-step:nth-child(2)::after {
+        display: none;
+    }
+
+    .status-help-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 520px) {
+    .status-hero-inner {
+        align-items: flex-start;
+    }
+
+    .status-hero-mark {
+        display: none;
+    }
+
+    .status-heading-row {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .status-card-top {
+        flex-direction: column;
+    }
+
+    .status-card-title {
+        align-items: flex-start;
+    }
+
+    .status-card-title h3 {
+        font-size: 20px;
+    }
+
+    .application-meta {
+        grid-template-columns: 1fr;
+        gap: 14px;
+        padding: 16px;
+    }
+
+    .status-timeline {
+        grid-template-columns: 1fr;
+        gap: 17px;
+    }
+
+    .timeline-step {
+        display: flex;
+        align-items: flex-start;
+        gap: 12px;
+    }
+
+    .timeline-step:not(:last-child)::after {
+        top: 38px;
+        left: 17px;
+        right: auto;
+        width: 2px;
+        height: calc(100% - 18px);
+    }
+
+    .timeline-marker {
+        flex: 0 0 36px;
+        margin: 0;
+    }
+
+    .timeline-step p {
+        max-width: none;
+    }
+
+    .status-actions {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 14px;
+    }
+}

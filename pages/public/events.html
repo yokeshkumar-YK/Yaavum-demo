@@ -1,0 +1,1199 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Explore Events | YAAVUM</title>
+
+    <meta
+      name="description"
+      content="Explore weddings, birthdays, religious ceremonies, Tamil festivals and traditional celebrations across Tamil Nadu with YAAVUM."
+    />
+
+    <!-- GOOGLE FONTS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700;800&family=Noto+Sans+Tamil:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- COMMON CSS -->
+    <link rel="stylesheet" href="../../css/common/variables.css" />
+    <link rel="stylesheet" href="../../css/common/reset.css" />
+    <link rel="stylesheet" href="../../css/common/typography.css" />
+    <link rel="stylesheet" href="../../css/common/navbar.css" />
+    <link rel="stylesheet" href="../../css/common/footer.css" />
+    <link rel="stylesheet" href="../../css/common/buttons.css" />
+    <link rel="stylesheet" href="../../css/common/forms.css" />
+    <link rel="stylesheet" href="../../css/common/responsive.css" />
+
+    <!-- HOMEPAGE DESIGN SYSTEM -->
+    <link rel="stylesheet" href="../../css/public/home.css" />
+
+    <!-- EVENTS PAGE CSS -->
+    <link rel="stylesheet" href="../../css/public/events.css" />
+  </head>
+
+  <body>
+    <!-- =====================================
+         ANNOUNCEMENT BAR
+    ====================================== -->
+
+    <div class="announcement-bar">
+      <p>
+        <span data-i18n="announcement">
+          Discover trusted professionals for every celebration across Tamil
+          Nadu.
+        </span>
+
+        <a href="how-it-works.html" data-i18n="exploreHow">
+          Explore how it works
+        </a>
+      </p>
+    </div>
+
+    <!-- =====================================
+         NAVIGATION BAR
+    ====================================== -->
+
+    <header class="navbar">
+      <div class="nav-container">
+        <!-- LOGO -->
+
+        <a href="../../index.html" class="brand">
+          <img
+            src="../../assets/images/logo/YAAVUM_logo.jpeg"
+            alt="YAAVUM Logo"
+          />
+        </a>
+
+        <!-- NAVIGATION LINKS -->
+
+        <nav class="nav-links" id="navLinks">
+          <a href="../../index.html" data-i18n="home"> Home </a>
+
+          <a href="events.html" class="active" data-i18n="exploreEvents">
+            Explore Events
+          </a>
+
+          <a href="services.html" data-i18n="services"> Services </a>
+
+          <a href="vendors.html" data-i18n="findVendors"> Find Vendors </a>
+
+          <a href="about.html" data-i18n="about"> About Us </a>
+
+          <a href="contact.html" data-i18n="contact"> Contact </a>
+
+          <!-- MOBILE AUTHENTICATION -->
+
+          <div class="mobile-auth">
+            <a href="../authentication/login.html" class="login-link">
+              Login
+            </a>
+
+            <a href="../authentication/register.html" class="btn btn-primary">
+              Register
+            </a>
+
+            <a
+              href="become-vendor.html"
+              class="btn btn-primary"
+              data-i18n="becomeVendor"
+            >
+              Become a Vendor
+            </a>
+
+            <button
+              class="language-toggle mobile-language-toggle"
+              id="mobileLanguageToggle"
+              type="button"
+              aria-label="Change website language"
+            >
+              தமிழ்
+            </button>
+          </div>
+        </nav>
+
+        <!-- DESKTOP NAVIGATION ACTIONS -->
+
+        <div class="nav-actions">
+          <a
+            href="../authentication/login.html"
+            class="login-link desktop-login"
+          >
+            Login
+          </a>
+
+          <a
+            href="../authentication/register.html"
+            class="btn btn-primary desktop-register"
+          >
+            Register
+          </a>
+
+          <a
+            href="become-vendor.html"
+            class="btn btn-primary desktop-vendor"
+            data-i18n="becomeVendor"
+          >
+            Become a Vendor
+          </a>
+
+          <!-- LANGUAGE SWITCH -->
+
+          <button
+            class="language-toggle"
+            id="languageToggle"
+            type="button"
+            aria-label="Change website language"
+          >
+            தமிழ்
+          </button>
+
+          <!-- MOBILE MENU -->
+
+          <button
+            class="menu-toggle"
+            id="menuToggle"
+            type="button"
+            aria-label="Open navigation"
+            aria-expanded="false"
+          >
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- =====================================
+         MAIN CONTENT
+    ====================================== -->
+
+    <main>
+      <!-- =====================================
+             EVENTS HERO SECTION
+        ====================================== -->
+
+      <section class="events-hero">
+        <div class="events-hero-overlay"></div>
+
+        <div class="container events-hero-container">
+          <div class="events-hero-content">
+            <div class="hero-cultural-label">
+              <span class="cultural-line"></span>
+
+              <span> CELEBRATE EVERY MOMENT WITH YAAVUM </span>
+
+              <span class="cultural-line"></span>
+            </div>
+
+            <h1>
+              Every occasion has
+              <br />
+
+              <span> a story to celebrate. </span>
+            </h1>
+
+            <p>
+              From traditional Tamil ceremonies to modern celebrations, discover
+              meaningful occasions and find the right professionals across Tamil
+              Nadu.
+            </p>
+
+            <!-- EVENT SEARCH -->
+
+            <form class="events-search" id="eventSearchForm">
+              <div class="events-search-field">
+                <span class="search-icon">⌕</span>
+
+                <input
+                  type="search"
+                  id="eventSearch"
+                  placeholder="Search weddings, birthdays, festivals..."
+                  aria-label="Search events"
+                />
+              </div>
+
+              <button type="submit" class="search-button">
+                Explore Events
+
+                <span>→</span>
+              </button>
+            </form>
+
+            <!-- HERO POINTS -->
+
+            <div class="events-hero-points">
+              <span>✓ Traditional Celebrations</span>
+
+              <span>✓ All Communities</span>
+
+              <span>✓ Across Tamil Nadu</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- =====================================
+             POPULAR OCCASIONS
+        ====================================== -->
+
+      <section class="popular-events section">
+        <div class="container">
+          <div class="section-heading">
+            <div>
+              <span class="section-label"> POPULAR CELEBRATIONS </span>
+
+              <h2>
+                Explore popular
+                <span>occasions.</span>
+              </h2>
+
+              <p>
+                Discover some of the most celebrated occasions and functions
+                across Tamil Nadu.
+              </p>
+            </div>
+          </div>
+
+          <div class="popular-events-grid">
+            <a
+              href="event-details.html?category=wedding"
+              class="popular-event-card"
+            >
+              <img
+                src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1000&q=85"
+                alt="Traditional wedding celebration"
+                loading="lazy"
+                referrerpolicy="no-referrer"
+              />
+
+              <div class="event-overlay"></div>
+
+              <div class="event-info">
+                <span>01</span>
+
+                <h3>Wedding</h3>
+
+                <p>Celebrate together forever</p>
+              </div>
+            </a>
+
+            <a
+              href="event-details.html?category=birthday"
+              class="popular-event-card"
+            >
+              <img
+                src="https://images.unsplash.com/photo-1530103862676-de8c9debad1d?auto=format&fit=crop&w=1000&q=85"
+                alt="Birthday celebration"
+                loading="lazy"
+                referrerpolicy="no-referrer"
+              />
+
+              <div class="event-overlay"></div>
+
+              <div class="event-info">
+                <span>02</span>
+
+                <h3>Birthday</h3>
+
+                <p>Make every birthday special</p>
+              </div>
+            </a>
+
+            <a
+              href="event-details.html?category=temple-festivals"
+              class="popular-event-card"
+            >
+              <img
+                src="https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=1000&q=85"
+                alt="Traditional Tamil festival"
+                loading="lazy"
+                referrerpolicy="no-referrer"
+              />
+
+              <div class="event-overlay"></div>
+
+              <div class="event-info">
+                <span>03</span>
+
+                <h3>Tamil Festivals</h3>
+
+                <p>Celebrate our traditions</p>
+              </div>
+            </a>
+
+            <a
+              href="event-details.html?category=housewarming"
+              class="popular-event-card"
+            >
+              <img
+                src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1000&q=85"
+                alt="Housewarming ceremony"
+                loading="lazy"
+                referrerpolicy="no-referrer"
+              />
+
+              <div class="event-overlay"></div>
+
+              <div class="event-info">
+                <span>04</span>
+
+                <h3>Housewarming</h3>
+
+                <p>New beginnings, new memories</p>
+              </div>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- =====================================
+             ALL EVENT CATEGORIES
+        ====================================== -->
+
+      <section class="all-events section" id="allEvents">
+        <div class="container">
+          <div class="section-heading">
+            <div>
+              <span class="section-label"> EXPLORE BY CATEGORY </span>
+
+              <h2>
+                Find the right occasion
+                <br />
+
+                <span>for every celebration.</span>
+              </h2>
+
+              <p>
+                Browse different celebrations, ceremonies and cultural events.
+                Discover suitable services and professionals for every occasion.
+              </p>
+            </div>
+
+            <div class="events-count">
+              <strong id="eventCount">16</strong>
+
+              <span> Event Categories </span>
+            </div>
+          </div>
+
+          <!-- CATEGORY FILTER -->
+
+          <div class="events-toolbar">
+            <div class="category-filters">
+              <button
+                class="category-filter active"
+                data-filter="all"
+                type="button"
+              >
+                All Events
+              </button>
+
+              <button
+                class="category-filter"
+                data-filter="family"
+                type="button"
+              >
+                Family
+              </button>
+
+              <button
+                class="category-filter"
+                data-filter="religious"
+                type="button"
+              >
+                Religious
+              </button>
+
+              <button
+                class="category-filter"
+                data-filter="traditional"
+                type="button"
+              >
+                Traditional
+              </button>
+
+              <button
+                class="category-filter"
+                data-filter="special"
+                type="button"
+              >
+                Special Occasions
+              </button>
+            </div>
+
+            <div class="events-sort">
+              <label for="eventSort"> Sort by: </label>
+
+              <select id="eventSort">
+                <option value="default">Recommended</option>
+
+                <option value="az">Name: A to Z</option>
+
+                <option value="za">Name: Z to A</option>
+              </select>
+            </div>
+          </div>
+
+          <!-- EVENT CATEGORY GRID -->
+
+          <div class="events-category-grid" id="eventsGrid">
+            <!-- 01 WEDDING -->
+
+            <article
+              class="category-card"
+              data-category="family"
+              data-name="Wedding"
+            >
+              <a href="event-details.html?category=wedding">
+                <div class="category-image">
+                  <img
+                    src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1000&q=85"
+                    alt="Wedding celebration"
+                    loading="lazy"
+                    referrerpolicy="no-referrer"
+                  />
+
+                  <span class="category-number">01</span>
+                </div>
+
+                <div class="category-content">
+                  <span class="category-label"> FAMILY CELEBRATION </span>
+
+                  <h3>Wedding</h3>
+
+                  <p>
+                    Celebrate the beginning of a beautiful journey together.
+                  </p>
+
+                  <span class="category-link"> Explore Event → </span>
+                </div>
+              </a>
+            </article>
+
+            <!-- 02 PREGNANCY -->
+
+            <article
+              class="category-card"
+              data-category="family"
+              data-name="Pregnancy"
+            >
+              <a href="event-details.html?category=pregnancy">
+                <div class="category-image">
+                  <img
+                    src="https://images.unsplash.com/photo-1511895426328-dc8714191300?auto=format&fit=crop&w=1000&q=85"
+                    alt="Pregnancy celebration"
+                    loading="lazy"
+                    referrerpolicy="no-referrer"
+                  />
+
+                  <span class="category-number">02</span>
+                </div>
+
+                <div class="category-content">
+                  <span class="category-label"> FAMILY CELEBRATION </span>
+
+                  <h3>Pregnancy</h3>
+
+                  <p>
+                    Celebrate motherhood and the arrival of a new family member.
+                  </p>
+
+                  <span class="category-link"> Explore Event → </span>
+                </div>
+              </a>
+            </article>
+
+            <!-- 03 PUBERTY -->
+
+            <article
+              class="category-card"
+              data-category="traditional"
+              data-name="Puberty Ceremony"
+            >
+              <a href="event-details.html?category=puberty">
+                <div class="category-image">
+                  <img
+                    src="https://images.unsplash.com/photo-1606800052052-a08af7148866?auto=format&fit=crop&w=1000&q=85"
+                    alt="Traditional puberty ceremony"
+                    loading="lazy"
+                    referrerpolicy="no-referrer"
+                  />
+
+                  <span class="category-number">03</span>
+                </div>
+
+                <div class="category-content">
+                  <span class="category-label"> TAMIL TRADITION </span>
+
+                  <h3>Puberty Ceremony</h3>
+
+                  <p>Celebrate an important traditional family milestone.</p>
+
+                  <span class="category-link"> Explore Event → </span>
+                </div>
+              </a>
+            </article>
+
+            <!-- 04 BIRTHDAY -->
+
+            <article
+              class="category-card"
+              data-category="family"
+              data-name="Birthday"
+            >
+              <a href="event-details.html?category=birthday">
+                <div class="category-image">
+                  <img
+                    src="https://images.unsplash.com/photo-1530103862676-de8c9debad1d?auto=format&fit=crop&w=1000&q=85"
+                    alt="Birthday celebration"
+                    loading="lazy"
+                    referrerpolicy="no-referrer"
+                  />
+
+                  <span class="category-number">04</span>
+                </div>
+
+                <div class="category-content">
+                  <span class="category-label"> FAMILY CELEBRATION </span>
+
+                  <h3>Birthday</h3>
+
+                  <p>
+                    Make every birthday memorable with special celebrations.
+                  </p>
+
+                  <span class="category-link"> Explore Event → </span>
+                </div>
+              </a>
+            </article>
+
+            <!-- 05 HOUSE FUNCTIONS -->
+
+            <article
+              class="category-card"
+              data-category="family"
+              data-name="House Functions"
+            >
+              <a href="event-details.html?category=house-functions">
+                <div class="category-image">
+                  <img
+                    src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1000&q=85"
+                    alt="House function"
+                    loading="lazy"
+                    referrerpolicy="no-referrer"
+                  />
+
+                  <span class="category-number">05</span>
+                </div>
+
+                <div class="category-content">
+                  <span class="category-label"> FAMILY CELEBRATION </span>
+
+                  <h3>House Functions</h3>
+
+                  <p>
+                    Celebrate new beginnings and memorable family gatherings.
+                  </p>
+
+                  <span class="category-link"> Explore Event → </span>
+                </div>
+              </a>
+            </article>
+
+            <!-- 06 RELIGIOUS -->
+
+            <article
+              class="category-card"
+              data-category="religious"
+              data-name="Religious Functions"
+            >
+              <a href="event-details.html?category=religious">
+                <div class="category-image">
+                  <img
+                    src="https://images.unsplash.com/photo-1548013146-72479768bada?auto=format&fit=crop&w=1000&q=85"
+                    alt="Religious function"
+                    loading="lazy"
+                    referrerpolicy="no-referrer"
+                  />
+
+                  <span class="category-number">06</span>
+                </div>
+
+                <div class="category-content">
+                  <span class="category-label"> RELIGIOUS </span>
+
+                  <h3>Religious Functions</h3>
+
+                  <p>Explore religious ceremonies and spiritual occasions.</p>
+
+                  <span class="category-link"> Explore Event → </span>
+                </div>
+              </a>
+            </article>
+
+            <!-- 07 TAMIL FESTIVALS -->
+
+            <article
+              class="category-card"
+              data-category="traditional"
+              data-name="Tamil Festivals"
+            >
+              <a href="event-details.html?category=tamil-festivals">
+                <div class="category-image">
+                  <img
+                    src="https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=1000&q=85"
+                    alt="Tamil festival celebration"
+                    loading="lazy"
+                    referrerpolicy="no-referrer"
+                  />
+
+                  <span class="category-number">07</span>
+                </div>
+
+                <div class="category-content">
+                  <span class="category-label"> TAMIL HERITAGE </span>
+
+                  <h3>Tamil Festivals</h3>
+
+                  <p>
+                    Celebrate the festivals and cultural traditions of Tamil
+                    Nadu.
+                  </p>
+
+                  <span class="category-link"> Explore Event → </span>
+                </div>
+              </a>
+            </article>
+
+            <!-- 08 MUSLIM FUNCTIONS -->
+
+            <article
+              class="category-card"
+              data-category="religious"
+              data-name="Muslim Functions"
+            >
+              <a href="event-details.html?category=muslim">
+                <div class="category-image">
+                  <img
+                    src="https://images.unsplash.com/photo-1564769625905-50e93615e769?auto=format&fit=crop&w=1000&q=85"
+                    alt="Muslim celebration"
+                    loading="lazy"
+                    referrerpolicy="no-referrer"
+                  />
+
+                  <span class="category-number">08</span>
+                </div>
+
+                <div class="category-content">
+                  <span class="category-label"> COMMUNITY CELEBRATION </span>
+
+                  <h3>Muslim Functions</h3>
+
+                  <p>Explore celebrations and traditional Muslim occasions.</p>
+
+                  <span class="category-link"> Explore Event → </span>
+                </div>
+              </a>
+            </article>
+
+            <!-- 09 CHRISTIAN FUNCTIONS -->
+
+            <article
+              class="category-card"
+              data-category="religious"
+              data-name="Christian Functions"
+            >
+              <a href="event-details.html?category=christian">
+                <div class="category-image">
+                  <img
+                    src="https://images.unsplash.com/photo-1519491050282-cf00c82424b4?auto=format&fit=crop&w=1000&q=85"
+                    alt="Christian celebration"
+                    loading="lazy"
+                    referrerpolicy="no-referrer"
+                  />
+
+                  <span class="category-number">09</span>
+                </div>
+
+                <div class="category-content">
+                  <span class="category-label"> COMMUNITY CELEBRATION </span>
+
+                  <h3>Christian Functions</h3>
+
+                  <p>
+                    Discover Christian ceremonies and meaningful celebrations.
+                  </p>
+
+                  <span class="category-link"> Explore Event → </span>
+                </div>
+              </a>
+            </article>
+
+            <!-- 10 FUNERAL -->
+
+            <article
+              class="category-card"
+              data-category="special"
+              data-name="Funeral"
+            >
+              <a href="event-details.html?category=funeral">
+                <div class="category-image">
+                  <img
+                    src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=1000&q=85"
+                    alt="Funeral assistance services"
+                    loading="lazy"
+                    referrerpolicy="no-referrer"
+                  />
+
+                  <span class="category-number">10</span>
+                </div>
+
+                <div class="category-content">
+                  <span class="category-label"> URGENT ASSISTANCE </span>
+
+                  <h3>Funeral</h3>
+
+                  <p>
+                    Find appropriate funeral-related assistance and essential
+                    services.
+                  </p>
+
+                  <span class="category-link"> Explore Assistance → </span>
+                </div>
+              </a>
+            </article>
+
+            <!-- 11 EDUCATION -->
+
+            <article
+              class="category-card"
+              data-category="special"
+              data-name="Education"
+            >
+              <a href="event-details.html?category=education">
+                <div class="category-image">
+                  <img
+                    src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=1000&q=85"
+                    alt="Educational celebration"
+                    loading="lazy"
+                    referrerpolicy="no-referrer"
+                  />
+
+                  <span class="category-number">11</span>
+                </div>
+
+                <div class="category-content">
+                  <span class="category-label"> SPECIAL OCCASION </span>
+
+                  <h3>Education</h3>
+
+                  <p>
+                    Celebrate academic achievements, graduations and milestones.
+                  </p>
+
+                  <span class="category-link"> Explore Event → </span>
+                </div>
+              </a>
+            </article>
+
+            <!-- 12 CORPORATE -->
+
+            <article
+              class="category-card"
+              data-category="special"
+              data-name="Corporate Events"
+            >
+              <a href="event-details.html?category=corporate">
+                <div class="category-image">
+                  <img
+                    src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1000&q=85"
+                    alt="Corporate event"
+                    loading="lazy"
+                    referrerpolicy="no-referrer"
+                  />
+
+                  <span class="category-number">12</span>
+                </div>
+
+                <div class="category-content">
+                  <span class="category-label"> PROFESSIONAL EVENTS </span>
+
+                  <h3>Corporate Events</h3>
+
+                  <p>
+                    Discover professionals for meetings, launches and
+                    celebrations.
+                  </p>
+
+                  <span class="category-link"> Explore Event → </span>
+                </div>
+              </a>
+            </article>
+
+            <!-- 13 ENTERTAINMENT -->
+
+            <article
+              class="category-card"
+              data-category="special"
+              data-name="Entertainment"
+            >
+              <a href="event-details.html?category=entertainment">
+                <div class="category-image">
+                  <img
+                    src="https://images.unsplash.com/photo-1501386761578-eac5c94b800a?auto=format&fit=crop&w=1000&q=85"
+                    alt="Entertainment event"
+                    loading="lazy"
+                    referrerpolicy="no-referrer"
+                  />
+
+                  <span class="category-number">13</span>
+                </div>
+
+                <div class="category-content">
+                  <span class="category-label"> ENTERTAINMENT </span>
+
+                  <h3>Entertainment</h3>
+
+                  <p>
+                    Explore music, performances and entertainment celebrations.
+                  </p>
+
+                  <span class="category-link"> Explore Event → </span>
+                </div>
+              </a>
+            </article>
+
+            <!-- 14 FAMILY -->
+
+            <article
+              class="category-card"
+              data-category="family"
+              data-name="Family Functions"
+            >
+              <a href="event-details.html?category=family">
+                <div class="category-image">
+                  <img
+                    src="https://images.unsplash.com/photo-1511895426328-dc8714191300?auto=format&fit=crop&w=1000&q=85"
+                    alt="Family celebration"
+                    loading="lazy"
+                    referrerpolicy="no-referrer"
+                  />
+
+                  <span class="category-number">14</span>
+                </div>
+
+                <div class="category-content">
+                  <span class="category-label"> FAMILY CELEBRATION </span>
+
+                  <h3>Family Functions</h3>
+
+                  <p>Bring families together for meaningful gatherings.</p>
+
+                  <span class="category-link"> Explore Event → </span>
+                </div>
+              </a>
+            </article>
+
+            <!-- 15 GOVERNMENT -->
+
+            <article
+              class="category-card"
+              data-category="special"
+              data-name="Government Events"
+            >
+              <a href="event-details.html?category=government">
+                <div class="category-image">
+                  <img
+                    src="https://images.unsplash.com/photo-1523580494863-6f3031224c94?auto=format&fit=crop&w=1000&q=85"
+                    alt="Government event"
+                    loading="lazy"
+                    referrerpolicy="no-referrer"
+                  />
+
+                  <span class="category-number">15</span>
+                </div>
+
+                <div class="category-content">
+                  <span class="category-label"> PUBLIC EVENTS </span>
+
+                  <h3>Government Events</h3>
+
+                  <p>
+                    Discover public functions, official ceremonies and
+                    programmes.
+                  </p>
+
+                  <span class="category-link"> Explore Event → </span>
+                </div>
+              </a>
+            </article>
+
+            <!-- 16 TRADITIONAL TAMIL -->
+
+            <article
+              class="category-card"
+              data-category="traditional"
+              data-name="Traditional Tamil Functions"
+            >
+              <a href="event-details.html?category=traditional-tamil">
+                <div class="category-image">
+                  <img
+                    src="https://images.unsplash.com/photo-1609220136736-443140cffec6?auto=format&fit=crop&w=1000&q=85"
+                    alt="Traditional Tamil ceremony"
+                    loading="lazy"
+                    referrerpolicy="no-referrer"
+                  />
+
+                  <span class="category-number">16</span>
+                </div>
+
+                <div class="category-content">
+                  <span class="category-label"> TAMIL HERITAGE </span>
+
+                  <h3>Traditional Tamil Functions</h3>
+
+                  <p>
+                    Explore traditional Tamil ceremonies and cultural functions.
+                  </p>
+
+                  <span class="category-link"> Explore Event → </span>
+                </div>
+              </a>
+            </article>
+          </div>
+
+          <!-- EMPTY STATE -->
+
+          <div class="events-empty" id="eventsEmpty" hidden>
+            <div class="empty-icon">⌕</div>
+
+            <h3>No matching events found</h3>
+
+            <p>
+              Try searching with another keyword or explore all event
+              categories.
+            </p>
+
+            <button type="button" class="btn btn-primary" id="resetEvents">
+              View All Events
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- =====================================
+             EVENT BASED VENDOR DISCOVERY
+        ====================================== -->
+
+      <section class="event-discovery section">
+        <div class="container">
+          <div class="discovery-content">
+            <div class="discovery-text">
+              <span class="section-label"> PLAN YOUR CELEBRATION </span>
+
+              <h2>
+                Your occasion.
+                <br />
+
+                <span>Our trusted professionals.</span>
+              </h2>
+
+              <p>
+                Every occasion requires the right people. Discover
+                photographers, caterers, decorators, makeup artists, venues and
+                other independent professionals for your celebration.
+              </p>
+
+              <div class="discovery-points">
+                <div>
+                  <span>✓</span>
+                  Find relevant event professionals
+                </div>
+
+                <div>
+                  <span>✓</span>
+                  Explore services by location
+                </div>
+
+                <div>
+                  <span>✓</span>
+                  Connect directly with vendors
+                </div>
+              </div>
+
+              <a href="vendors.html" class="btn btn-primary">
+                Discover Vendors
+
+                <span>→</span>
+              </a>
+            </div>
+
+            <div class="discovery-visual">
+              <img
+                src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=1000&q=85"
+                alt="Event professionals working together"
+                loading="lazy"
+                referrerpolicy="no-referrer"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- =====================================
+             VENDOR CTA
+        ====================================== -->
+
+      <section class="vendor-cta-section">
+        <div class="container vendor-cta-container">
+          <div class="vendor-cta-content">
+            <span class="section-label"> GROW WITH YAAVUM </span>
+
+            <h2>
+              Are you an event
+              <span>professional?</span>
+            </h2>
+
+            <p>
+              Connect with customers looking for your services. Showcase your
+              expertise and grow your business with YAAVUM.
+            </p>
+
+            <div class="vendor-cta-actions">
+              <a href="become-vendor.html" class="btn btn-white">
+                Become a Vendor
+
+                <span>→</span>
+              </a>
+
+              <a href="how-it-works.html" class="vendor-learn-link">
+                Learn More
+              </a>
+            </div>
+          </div>
+
+          <div class="vendor-cta-decoration">
+            <div class="cta-circle circle-one"></div>
+
+            <div class="cta-circle circle-two"></div>
+
+            <span class="cta-star">✦</span>
+
+            <div class="cta-brand">
+              YAAVUM
+
+              <span> Celebrate Together </span>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- =====================================
+         FOOTER
+    ====================================== -->
+
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-grid">
+          <!-- FOOTER BRAND -->
+
+          <div class="footer-brand">
+            <img
+              src="../../assets/images/logo/YAAVUM_logo.jpeg"
+              alt="YAAVUM Logo"
+            />
+
+            <p data-i18n="footerDescription">
+              Every Celebration Finds Its Experts. Connecting customers with
+              independent event professionals across Tamil Nadu.
+            </p>
+          </div>
+
+          <!-- EXPLORE LINKS -->
+
+          <div class="footer-column">
+            <h3 data-i18n="footerExplore">Explore</h3>
+
+            <a href="events.html" data-i18n="exploreEvents"> Events </a>
+
+            <a href="services.html" data-i18n="services"> Services </a>
+
+            <a href="vendors.html" data-i18n="findVendors"> Find Vendors </a>
+
+            <a href="how-it-works.html" data-i18n="exploreHow">
+              How It Works
+            </a>
+          </div>
+
+          <!-- COMPANY LINKS -->
+
+          <div class="footer-column">
+            <h3 data-i18n="footerCompany">Company</h3>
+
+            <a href="about.html" data-i18n="about"> About Us </a>
+
+            <a href="contact.html" data-i18n="contact"> Contact Us </a>
+
+            <a href="faq.html" data-i18n="helpFaq"> Help & FAQ </a>
+
+            <a href="become-vendor.html" data-i18n="becomeVendor">
+              Become a Vendor
+            </a>
+          </div>
+
+          <!-- LEGAL LINKS -->
+
+          <div class="footer-column">
+            <h3 data-i18n="footerLegal">Legal</h3>
+
+            <a href="../legal/privacy.html" data-i18n="privacy">
+              Privacy Policy
+            </a>
+
+            <a href="../legal/terms.html" data-i18n="terms">
+              Terms & Conditions
+            </a>
+
+            <a href="../legal/vendor-guidelines.html" data-i18n="guidelines">
+              Vendor Guidelines
+            </a>
+          </div>
+        </div>
+
+        <!-- FOOTER BOTTOM -->
+
+        <div class="footer-bottom">
+          <p>
+            ©
+
+            <span id="currentYear"></span>
+
+            YAAVUM.
+
+            <span data-i18n="allRights"> All rights reserved. </span>
+          </p>
+
+          <p data-i18n="footerTagline">Every Celebration Finds Its Experts.</p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- =====================================
+         JAVASCRIPT
+    ====================================== -->
+
+    <script src="../../js/common/navbar.js"></script>
+
+    <script src="../../js/common/footer.js"></script>
+
+    <script src="../../js/public/events.js"></script>
+  </body>
+</html>

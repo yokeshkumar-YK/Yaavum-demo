@@ -1,0 +1,931 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>YAAVUM | Every Celebration Finds Its Experts</title>
+
+    <meta
+      name="description"
+      content="Discover trusted event professionals across Tamil Nadu with YAAVUM. Find photographers, caterers, decorators, venues and more."
+    />
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&family=Noto+Sans+Tamil:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Homepage CSS -->
+    <link rel="stylesheet" href="css/public/home.css" />
+
+    <!-- Homepage JavaScript -->
+    <script src="js/public/home.js" defer></script>
+  </head>
+
+  <body>
+    <!-- =====================================
+         ANNOUNCEMENT BAR
+    ====================================== -->
+
+    <div class="announcement-bar">
+      <p>
+        <span data-i18n="announcement">
+          Discover trusted professionals for every celebration across Tamil
+          Nadu.
+        </span>
+
+        <a href="pages/public/how-it-works.html" data-i18n="exploreHow">
+          Explore how it works
+        </a>
+      </p>
+    </div>
+
+    <!-- =====================================
+         NAVIGATION BAR
+    ====================================== -->
+
+    <header class="navbar">
+      <div class="nav-container">
+        <!-- LOGO -->
+
+        <a href="index.html" class="brand">
+          <img src="assets/images/logo/YAAVUM_logo.jpeg" alt="YAAVUM Logo" />
+        </a>
+
+        <!-- NAVIGATION LINKS -->
+
+        <nav class="nav-links" id="navLinks">
+          <a href="index.html" class="active" data-i18n="home"> Home </a>
+
+          <a href="pages/public/events.html" data-i18n="exploreEvents">
+            Explore Events
+          </a>
+
+          <a href="pages/public/services.html" data-i18n="services">
+            Services
+          </a>
+
+          <a href="pages/public/vendors.html" data-i18n="findVendors">
+            Find Vendors
+          </a>
+
+          <a href="pages/public/about.html" data-i18n="about"> About Us </a>
+
+          <a href="pages/public/contact.html" data-i18n="contact"> Contact </a>
+
+          <!-- MOBILE AUTHENTICATION -->
+          <div class="mobile-auth">
+            <a href="pages/authentication/login.html" class="login-link">
+              Login
+            </a>
+
+            <a
+              href="pages/authentication/register.html"
+              class="btn btn-primary"
+            >
+              Register
+            </a>
+
+            <a
+              href="pages/public/become-vendor.html"
+              class="btn btn-primary"
+              data-i18n="becomeVendor"
+            >
+              Become a Vendor
+            </a>
+
+            <button
+              class="language-toggle mobile-language-toggle"
+              id="mobileLanguageToggle"
+              type="button"
+              aria-label="Change website language"
+            >
+              தமிழ்
+            </button>
+          </div>
+        </nav>
+
+        <!-- DESKTOP NAVIGATION ACTIONS -->
+        <div class="nav-actions">
+          <a
+            href="pages/authentication/login.html"
+            class="login-link desktop-login"
+          >
+            Login
+          </a>
+
+          <a
+            href="pages/authentication/register.html"
+            class="btn btn-primary desktop-register"
+          >
+            Register
+          </a>
+
+          <a
+            href="pages/public/become-vendor.html"
+            class="btn btn-primary desktop-vendor"
+            data-i18n="becomeVendor"
+          >
+            Become a Vendor
+          </a>
+
+          <!-- LANGUAGE SWITCH -->
+          <button
+            class="language-toggle"
+            id="languageToggle"
+            type="button"
+            aria-label="Change website language"
+          >
+            தமிழ்
+          </button>
+
+          <!-- MOBILE MENU -->
+          <button
+            class="menu-toggle"
+            id="menuToggle"
+            type="button"
+            aria-label="Open navigation"
+            aria-expanded="false"
+          >
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- =====================================
+         MAIN CONTENT
+    ====================================== -->
+
+    <main>
+      <!-- =====================================
+             HERO SECTION
+        ====================================== -->
+
+      <section class="hero-section">
+        <div class="hero-background-shape shape-one"></div>
+
+        <div class="hero-background-shape shape-two"></div>
+
+        <div class="container hero-container">
+          <!-- HERO CONTENT -->
+
+          <div class="hero-content">
+            <span class="eyebrow" data-i18n="heroLabel">
+              YOUR CELEBRATION, OUR CONNECTION
+            </span>
+
+            <h1>
+              <span data-i18n="heroTitle"> Every Celebration </span>
+
+              <span data-i18n="heroTitleHighlight"> Finds Its Experts. </span>
+            </h1>
+
+            <p class="hero-description" data-i18n="heroDescription">
+              From life's biggest milestones to your everyday celebrations,
+              discover the right professionals to make every moment special.
+            </p>
+
+            <!-- SEARCH BOX -->
+
+            <div class="search-box">
+              <!-- LOCATION -->
+
+              <div class="search-field location-field">
+                <span class="field-icon">⌖</span>
+
+                <div class="field-content">
+                  <label for="locationSelect" data-i18n="location">
+                    Your Location
+                  </label>
+
+                  <select id="locationSelect">
+                    <option value="Tamil Nadu" data-i18n="allTamilNadu">
+                      All Tamil Nadu
+                    </option>
+
+                    <option value="Chennai">Chennai</option>
+
+                    <option value="Coimbatore">Coimbatore</option>
+
+                    <option value="Madurai">Madurai</option>
+
+                    <option value="Tirunelveli">Tirunelveli</option>
+
+                    <option value="Salem">Salem</option>
+
+                    <option value="Tiruchirappalli">Tiruchirappalli</option>
+
+                    <option value="Erode">Erode</option>
+
+                    <option value="Tiruppur">Tiruppur</option>
+
+                    <option value="Thanjavur">Thanjavur</option>
+
+                    <option value="Vellore">Vellore</option>
+
+                    <option value="Dindigul">Dindigul</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="search-divider"></div>
+
+              <!-- KEYWORD SEARCH -->
+
+              <div class="search-field keyword-field">
+                <span class="field-icon">⌕</span>
+
+                <div class="field-content">
+                  <label for="searchInput" data-i18n="searchLabel">
+                    What are you looking for?
+                  </label>
+
+                  <input
+                    type="text"
+                    id="searchInput"
+                    data-i18n-placeholder="searchPlaceholder"
+                    placeholder="Photographer, catering, wedding..."
+                  />
+                </div>
+              </div>
+
+              <!-- SEARCH BUTTON -->
+
+              <button class="search-button" id="searchButton">
+                <span data-i18n="search"> Search </span>
+
+                <span class="search-arrow"> → </span>
+              </button>
+            </div>
+
+            <!-- POPULAR SEARCHES -->
+
+            <div class="popular-searches">
+              <span data-i18n="popular"> Popular: </span>
+
+              <button
+                type="button"
+                data-search="Wedding Photography"
+                data-i18n="weddingPhotography"
+              >
+                Wedding Photography
+              </button>
+
+              <button type="button" data-search="Catering" data-i18n="catering">
+                Catering
+              </button>
+
+              <button
+                type="button"
+                data-search="Decoration"
+                data-i18n="decoration"
+              >
+                Decoration
+              </button>
+            </div>
+          </div>
+
+          <!-- HERO IMAGE -->
+
+          <div class="hero-visual">
+            <div class="hero-image-wrapper">
+              <img
+                src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1000&q=85"
+                alt="Beautiful wedding celebration"
+              />
+
+              <div class="image-gradient"></div>
+
+              <div class="hero-image-caption">
+                <span class="caption-label" data-i18n="makeEveryMoment">
+                  MAKE EVERY MOMENT
+                </span>
+
+                <h3 data-i18n="unforgettable">Unforgettable.</h3>
+              </div>
+            </div>
+
+            <!-- TRUSTED PROFESSIONALS CARD -->
+
+            <div class="floating-card floating-card-top">
+              <div class="floating-icon purple-icon">✓</div>
+
+              <div>
+                <strong data-i18n="trustedProfessionals">
+                  Trusted Professionals
+                </strong>
+
+                <small data-i18n="discoverLocalExperts">
+                  Discover local experts
+                </small>
+              </div>
+            </div>
+
+            <!-- MARKETPLACE CARD -->
+
+            <div class="floating-card floating-card-bottom">
+              <div class="floating-icon orange-icon">★</div>
+
+              <div>
+                <strong data-i18n="oneMarketplace"> One Marketplace </strong>
+
+                <small data-i18n="everythingForOccasion">
+                  Everything for your occasion
+                </small>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- HERO BOTTOM -->
+
+        <div class="hero-bottom">
+          <div class="container hero-bottom-content">
+            <span data-i18n="connectingCelebrations">
+              Connecting celebrations with professionals
+            </span>
+
+            <span
+              class="hero-bottom-decoration"
+              data-i18n="tamilNaduMarketplace"
+            >
+              TAMIL NADU · ONE MARKETPLACE
+            </span>
+          </div>
+        </div>
+      </section>
+
+      <!-- =====================================
+             INTRODUCTION AND STATISTICS
+        ====================================== -->
+
+      <section class="intro-section">
+        <div class="container">
+          <div class="intro-content">
+            <div>
+              <span class="section-label" data-i18n="welcome">
+                WELCOME TO YAAVUM
+              </span>
+
+              <h2>
+                <span data-i18n="introTitle">
+                  All your celebration needs,
+                </span>
+
+                <span data-i18n="introHighlight"> in one place. </span>
+              </h2>
+            </div>
+
+            <p data-i18n="introDescription">
+              Finding the right people for your special occasion should be
+              simple. YAAVUM brings customers and independent event
+              professionals together through one convenient marketplace.
+            </p>
+          </div>
+
+          <!-- STATISTICS -->
+
+          <div class="stats-grid">
+            <div class="stat-card">
+              <strong>16+</strong>
+
+              <span data-i18n="eventCount"> Event Categories </span>
+            </div>
+
+            <div class="stat-card">
+              <strong>10+</strong>
+
+              <span data-i18n="serviceCount"> Service Categories </span>
+            </div>
+
+            <div class="stat-card">
+              <strong>38</strong>
+
+              <span data-i18n="districtCount"> Tamil Nadu Districts </span>
+            </div>
+
+            <div class="stat-card">
+              <strong data-i18n="one"> One </strong>
+
+              <span data-i18n="marketplace"> Celebration Marketplace </span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- =====================================
+             POPULAR EVENTS
+        ====================================== -->
+
+      <section class="section events-section" id="events">
+        <div class="container">
+          <div class="section-heading">
+            <div>
+              <span class="section-label" data-i18n="occasionLabel">
+                EXPLORE OCCASIONS
+              </span>
+
+              <h2>
+                <span data-i18n="eventsTitle"> Every occasion has </span>
+
+                <span data-i18n="eventsHighlight"> a story. </span>
+              </h2>
+
+              <p data-i18n="eventsDescription">
+                Find the right professionals for every important moment in your
+                life.
+              </p>
+            </div>
+
+            <a href="pages/public/events.html" class="text-link">
+              <span data-i18n="exploreAllEvents"> Explore All Events </span>
+
+              <span>→</span>
+            </a>
+          </div>
+
+          <!-- EVENTS GENERATED BY JAVASCRIPT -->
+
+          <div class="events-grid" id="eventsGrid">
+            <!-- Event cards are generated using home.js -->
+          </div>
+        </div>
+      </section>
+
+      <!-- =====================================
+             POPULAR SERVICES
+        ====================================== -->
+
+      <section class="section services-section">
+        <div class="container">
+          <div class="section-heading">
+            <div>
+              <span class="section-label" data-i18n="serviceLabel">
+                OUR SERVICES
+              </span>
+
+              <h2>
+                <span data-i18n="servicesTitle"> Find experts for </span>
+
+                <span data-i18n="servicesHighlight"> every detail. </span>
+              </h2>
+
+              <p data-i18n="servicesDescription">
+                Explore individual service providers who bring your celebration
+                to life.
+              </p>
+            </div>
+
+            <a href="pages/public/services.html" class="text-link">
+              <span data-i18n="viewAllServices"> View All Services </span>
+
+              <span>→</span>
+            </a>
+          </div>
+
+          <!-- SERVICES GENERATED BY JAVASCRIPT -->
+
+          <div class="services-grid" id="servicesGrid">
+            <!-- Service cards are generated using home.js -->
+          </div>
+        </div>
+      </section>
+
+      <!-- =====================================
+             FEATURED VENDORS
+        ====================================== -->
+
+      <section class="section vendors-section">
+        <div class="container">
+          <div class="section-heading">
+            <div>
+              <span class="section-label" data-i18n="vendorLabel">
+                MEET THE PROFESSIONALS
+              </span>
+
+              <h2>
+                <span data-i18n="vendorTitle"> Discover talented </span>
+
+                <span data-i18n="vendorHighlight"> local vendors. </span>
+              </h2>
+
+              <p data-i18n="vendorDescription">
+                Connect with professionals who help make your special occasions
+                memorable.
+              </p>
+            </div>
+
+            <a href="pages/public/vendors.html" class="text-link">
+              <span data-i18n="findAllVendors"> Find All Vendors </span>
+
+              <span>→</span>
+            </a>
+          </div>
+
+          <!-- VENDORS GENERATED BY JAVASCRIPT -->
+
+          <div class="vendors-grid" id="vendorsGrid">
+            <!-- Vendor cards are generated using home.js -->
+          </div>
+        </div>
+      </section>
+
+      <!-- =====================================
+             HOW IT WORKS
+        ====================================== -->
+
+      <section class="section how-section">
+        <div class="container">
+          <div class="center-heading">
+            <span class="section-label" data-i18n="howLabel">
+              SIMPLE & CONVENIENT
+            </span>
+
+            <h2>
+              <span data-i18n="howTitle"> Your celebration journey, </span>
+
+              <span data-i18n="howHighlight"> made easier. </span>
+            </h2>
+
+            <p data-i18n="howDescription">
+              Discover, connect and plan with the right professionals in just a
+              few steps.
+            </p>
+          </div>
+
+          <!-- STEPS -->
+
+          <div class="steps-grid">
+            <!-- STEP 1 -->
+
+            <div class="step-card">
+              <div class="step-number">01</div>
+
+              <div class="step-icon">⌕</div>
+
+              <h3 data-i18n="explore">Explore</h3>
+
+              <p data-i18n="exploreStep">
+                Browse events, services and professionals based on your
+                requirements.
+              </p>
+            </div>
+
+            <!-- STEP 2 -->
+
+            <div class="step-card">
+              <div class="step-number">02</div>
+
+              <div class="step-icon">◇</div>
+
+              <h3 data-i18n="compare">Compare</h3>
+
+              <p data-i18n="compareStep">
+                Discover vendor profiles, services, portfolios and pricing
+                information.
+              </p>
+            </div>
+
+            <!-- STEP 3 -->
+
+            <div class="step-card">
+              <div class="step-number">03</div>
+
+              <div class="step-icon">↗</div>
+
+              <h3 data-i18n="connect">Connect</h3>
+
+              <p data-i18n="connectStep">
+                Send enquiries and communicate directly with the professionals
+                you choose.
+              </p>
+            </div>
+
+            <!-- STEP 4 -->
+
+            <div class="step-card">
+              <div class="step-number">04</div>
+
+              <div class="step-icon">✦</div>
+
+              <h3 data-i18n="celebrate">Celebrate</h3>
+
+              <p data-i18n="celebrateStep">
+                Finalise your arrangements and enjoy your special moments.
+              </p>
+            </div>
+          </div>
+
+          <div class="how-cta">
+            <a
+              href="pages/public/how-it-works.html"
+              class="btn btn-outline"
+              data-i18n="learnMore"
+            >
+              Learn More About YAAVUM
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- =====================================
+             WHY CHOOSE YAAVUM
+        ====================================== -->
+
+      <section class="why-section">
+        <div class="container why-container">
+          <div class="why-content">
+            <span class="section-label" data-i18n="whyLabel">
+              WHY CHOOSE YAAVUM?
+            </span>
+
+            <h2>
+              <span data-i18n="whyTitle"> More connections. </span>
+
+              <span data-i18n="whyHighlight"> Better celebrations. </span>
+            </h2>
+
+            <p data-i18n="whyDescription">
+              YAAVUM is designed to make discovering celebration professionals
+              easier for customers while helping independent vendors reach more
+              people.
+            </p>
+
+            <!-- BENEFITS -->
+
+            <div class="why-points">
+              <div class="why-point">
+                <span>✓</span>
+
+                <div>
+                  <h3 data-i18n="pointOne">Multiple Services in One Place</h3>
+
+                  <p data-i18n="pointOneDescription">
+                    Discover different service providers without searching
+                    multiple platforms.
+                  </p>
+                </div>
+              </div>
+
+              <div class="why-point">
+                <span>✓</span>
+
+                <div>
+                  <h3 data-i18n="pointTwo">Local Professional Discovery</h3>
+
+                  <p data-i18n="pointTwoDescription">
+                    Find independent professionals across Tamil Nadu.
+                  </p>
+                </div>
+              </div>
+
+              <div class="why-point">
+                <span>✓</span>
+
+                <div>
+                  <h3 data-i18n="pointThree">Convenient Enquiries</h3>
+
+                  <p data-i18n="pointThreeDescription">
+                    Connect with vendors and discuss your requirements directly.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <a
+              href="pages/public/about.html"
+              class="btn btn-primary"
+              data-i18n="discoverYaavum"
+            >
+              Discover YAAVUM
+            </a>
+          </div>
+
+          <!-- WHY IMAGE -->
+
+          <div class="why-visual">
+            <img
+              src="https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&w=1000&q=85"
+              alt="People celebrating a special occasion"
+            />
+
+            <div class="why-floating-text">
+              <span data-i18n="everyMomentMatters">
+                Every moment matters.
+              </span>
+
+              <strong data-i18n="makeMemorable"> Make it memorable. </strong>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- =====================================
+             VENDOR CALL TO ACTION
+        ====================================== -->
+
+      <section class="vendor-cta-section">
+        <div class="container vendor-cta-container">
+          <div class="vendor-cta-content">
+            <span class="section-label" data-i18n="vendorCtaLabel">
+              ARE YOU AN EVENT PROFESSIONAL?
+            </span>
+
+            <h2>
+              <span data-i18n="vendorCtaTitle"> Your talent deserves </span>
+
+              <span data-i18n="vendorCtaHighlight"> to be discovered. </span>
+            </h2>
+
+            <p data-i18n="vendorCtaDescription">
+              Join YAAVUM and showcase your services, connect with customers and
+              grow your business through our marketplace.
+            </p>
+
+            <div class="vendor-cta-actions">
+              <a href="pages/public/become-vendor.html" class="btn btn-white">
+                <span data-i18n="joinVendor"> Join as a Vendor </span>
+
+                <span>→</span>
+              </a>
+
+              <a
+                href="pages/public/how-it-works.html"
+                class="vendor-learn-link"
+                data-i18n="learnMoreLink"
+              >
+                Learn More
+              </a>
+            </div>
+          </div>
+
+          <!-- DECORATION -->
+
+          <div class="vendor-cta-decoration">
+            <div class="cta-circle circle-one"></div>
+
+            <div class="cta-circle circle-two"></div>
+
+            <div class="cta-star">✦</div>
+
+            <div class="cta-brand">
+              YAAVUM
+
+              <span>யாவும்</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- =====================================
+             FINAL CALL TO ACTION
+        ====================================== -->
+
+      <section class="final-cta">
+        <div class="container final-cta-content">
+          <span class="section-label" data-i18n="finalLabel">
+            LET'S MAKE IT SPECIAL
+          </span>
+
+          <h2>
+            <span data-i18n="finalTitle"> Your next celebration </span>
+
+            <span data-i18n="finalHighlight"> starts here. </span>
+          </h2>
+
+          <p data-i18n="finalDescription">
+            Explore the right people, services and possibilities for your
+            special occasion.
+          </p>
+
+          <a href="pages/public/events.html" class="btn btn-primary">
+            <span data-i18n="startExploring"> Start Exploring </span>
+
+            <span>→</span>
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <!-- =====================================
+         FOOTER
+    ====================================== -->
+
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-grid">
+          <!-- FOOTER BRAND -->
+
+          <div class="footer-brand">
+            <img src="assets/images/logo/YAAVUM_logo.jpeg" alt="YAAVUM Logo" />
+
+            <p data-i18n="footerDescription">
+              Every Celebration Finds Its Experts. Connecting customers with
+              independent event professionals across Tamil Nadu.
+            </p>
+          </div>
+
+          <!-- EXPLORE LINKS -->
+
+          <div class="footer-column">
+            <h3 data-i18n="footerExplore">Explore</h3>
+
+            <a href="pages/public/events.html" data-i18n="exploreEvents">
+              Events
+            </a>
+
+            <a href="pages/public/services.html" data-i18n="services">
+              Services
+            </a>
+
+            <a href="pages/public/vendors.html" data-i18n="findVendors">
+              Find Vendors
+            </a>
+
+            <a href="pages/public/how-it-works.html" data-i18n="exploreHow">
+              How It Works
+            </a>
+          </div>
+
+          <!-- COMPANY LINKS -->
+
+          <div class="footer-column">
+            <h3 data-i18n="footerCompany">Company</h3>
+
+            <a href="pages/public/about.html" data-i18n="about"> About Us </a>
+
+            <a href="pages/public/contact.html" data-i18n="contact">
+              Contact Us
+            </a>
+
+            <a href="pages/public/faq.html" data-i18n="helpFaq"> Help & FAQ </a>
+
+            <a href="pages/public/become-vendor.html" data-i18n="becomeVendor">
+              Become a Vendor
+            </a>
+          </div>
+
+          <!-- LEGAL LINKS -->
+
+          <div class="footer-column">
+            <h3 data-i18n="footerLegal">Legal</h3>
+
+            <a href="pages/legal/privacy.html" data-i18n="privacy">
+              Privacy Policy
+            </a>
+
+            <a href="pages/legal/terms.html" data-i18n="terms">
+              Terms & Conditions
+            </a>
+
+            <a href="pages/legal/vendor-guidelines.html" data-i18n="guidelines">
+              Vendor Guidelines
+            </a>
+          </div>
+        </div>
+
+        <!-- FOOTER BOTTOM -->
+
+        <div class="footer-bottom">
+          <p>
+            ©
+
+            <span id="currentYear"></span>
+
+            YAAVUM.
+
+            <span data-i18n="allRights"> All rights reserved. </span>
+          </p>
+
+          <p data-i18n="footerTagline">Every Celebration Finds Its Experts.</p>
+        </div>
+      </div>
+    </footer>
+    <!-- =====================================
+     FIXED AI CONCIERGE ASSIST BUTTON
+====================================== -->
+
+    <a
+      href="pages/public/urgent-assistance.html"
+      class="floating-concierge"
+      aria-label="Urgent Assist"
+    >
+      <span class="concierge-sparkle">✦</span>
+
+      <span class="concierge-copy">
+        <span class="concierge-label">URGENT ASSIST</span>
+        <span class="concierge-title">Get Help</span>
+      </span>
+
+      <span class="concierge-arrow">↗</span>
+    </a>
+  </body>
+</html>

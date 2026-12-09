@@ -1,0 +1,853 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Register your event or celebration business with YAAVUM and help customers across Tamil Nadu discover your services."
+    />
+    <title>Vendor Registration | YAAVUM</title>
+    <link rel="stylesheet" href="../../css/public/home.css" />
+    <link rel="stylesheet" href="../../css/public/vendor-register.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&family=Noto+Sans+Tamil:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- =====================================
+       ANNOUNCEMENT BAR
+  ====================================== -->
+    <div class="announcement-bar">
+      <p>
+        <span data-i18n="announcement"
+          >Discover trusted professionals for every celebration across Tamil
+          Nadu.</span
+        >
+        <a href="how-it-works.html" data-i18n="exploreHow"
+          >Explore how it works</a
+        >
+      </p>
+    </div>
+
+    <!-- =====================================
+       SHARED HOMEPAGE NAVIGATION
+  ====================================== -->
+    <header class="navbar">
+      <div class="nav-container">
+        <a href="../../index.html" class="brand">
+          <img
+            src="../../assets/images/logo/YAAVUM_logo.jpeg"
+            alt="YAAVUM Logo"
+          />
+        </a>
+
+        <nav class="nav-links" id="navLinks">
+          <a href="../../index.html" data-i18n="home">Home</a>
+          <a href="events.html" data-i18n="exploreEvents">Explore Events</a>
+          <a href="services.html" data-i18n="services">Services</a>
+          <a href="vendors.html" data-i18n="findVendors">Find Vendors</a>
+          <a href="about.html" data-i18n="about">About Us</a>
+          <a href="contact.html" data-i18n="contact">Contact</a>
+
+          <div class="mobile-auth">
+            <a
+              href="../authentication/login.html"
+              class="login-link"
+              data-i18n="login"
+              >Login/Register</a
+            >
+            <a
+              href="vendor-register.html"
+              class="btn btn-primary"
+              data-i18n="becomeVendor"
+              >Become a Vendor</a
+            >
+            <button
+              class="language-toggle mobile-language-toggle"
+              id="mobileLanguageToggle"
+              type="button"
+              aria-label="Change website language"
+            >
+              தமிழ்
+            </button>
+          </div>
+        </nav>
+
+        <div class="nav-actions">
+          <a
+            href="../authentication/login.html"
+            class="login-link desktop-login"
+            data-i18n="login"
+            >Login</a
+          >
+          <a
+            href="vendor-register.html"
+            class="btn btn-primary desktop-vendor"
+            data-i18n="becomeVendor"
+            >Become a Vendor</a
+          >
+          <button
+            class="language-toggle"
+            id="languageToggle"
+            type="button"
+            aria-label="Change website language"
+          >
+            தமிழ்
+          </button>
+          <button
+            class="menu-toggle"
+            id="menuToggle"
+            type="button"
+            aria-label="Open navigation"
+            aria-expanded="false"
+          >
+            <span></span><span></span><span></span>
+          </button>
+        </div>
+      </div>
+    </header>
+    <main class="registration-page">
+      <section class="registration-hero">
+        <div class="container registration-hero-inner">
+          <div>
+            <span class="registration-eyebrow"
+              ><span></span> YAAVUM VENDOR PARTNERSHIP</span
+            >
+            <h1>Let customers discover <em>your business.</em></h1>
+            <p>
+              Tell us about your business, the services you offer and the
+              occasions you support. Submit your details for YAAVUM
+              verification.
+            </p>
+            <div class="hero-points">
+              <span>✓ Independent business profile</span
+              ><span>✓ Direct customer enquiries</span
+              ><span>✓ Tamil Nadu-wide discovery</span>
+            </div>
+          </div>
+          <aside class="hero-side-card">
+            <span class="hero-card-icon">✦</span>
+            <strong
+              >Your business.<br />Your expertise.<br /><em
+                >More visibility.</em
+              ></strong
+            >
+            <small>Complete the form below to begin your registration.</small>
+          </aside>
+        </div>
+      </section>
+
+      <section class="registration-content section">
+        <div class="container registration-layout">
+          <div class="form-intro">
+            <span class="section-label">VENDOR REGISTRATION</span>
+            <h2>Build your <span>business profile.</span></h2>
+            <p>
+              Fill in the required information accurately. Our team can review
+              your submission and verify your business details.
+            </p>
+            <div class="form-note">
+              <span>i</span>
+              <div>
+                <strong>Before you begin</strong>
+                <p>
+                  Keep your business contact details, service information and
+                  operating location ready.
+                </p>
+              </div>
+            </div>
+            <div class="privacy-note">
+              Your information will be used for vendor registration and
+              verification purposes.
+            </div>
+          </div>
+
+          <div class="form-card">
+            <div class="form-card-heading">
+              <div>
+                <span class="section-label">APPLICATION FORM</span>
+                <h2>Vendor details</h2>
+              </div>
+              <span class="required-note"><b>*</b> Required fields</span>
+            </div>
+            <form id="vendorRegistrationForm" novalidate>
+              <div class="form-section-heading">
+                <span class="form-section-number">01</span>
+                <div>
+                  <h3>Business information</h3>
+                  <p>Tell us about your business.</p>
+                </div>
+              </div>
+              <div class="form-grid">
+                <div class="form-field">
+                  <label for="businessName"
+                    >Business / Brand Name <b>*</b></label
+                  ><input
+                    id="businessName"
+                    name="businessName"
+                    type="text"
+                    placeholder="e.g. Sri Lakshmi Catering"
+                    required
+                    maxlength="100"
+                    autocomplete="organization"
+                  /><small class="field-error"></small>
+                </div>
+                <div class="form-field">
+                  <label for="ownerName">Owner / Contact Person <b>*</b></label
+                  ><input
+                    id="ownerName"
+                    name="ownerName"
+                    type="text"
+                    placeholder="Enter full name"
+                    required
+                    maxlength="100"
+                    autocomplete="name"
+                  /><small class="field-error"></small>
+                </div>
+                <div class="form-field full-width">
+                  <label for="businessDescription"
+                    >Business Description <b>*</b></label
+                  ><textarea
+                    id="businessDescription"
+                    name="businessDescription"
+                    rows="4"
+                    placeholder="Briefly describe your business, experience and the services you provide..."
+                    required
+                    maxlength="1000"
+                  ></textarea>
+                  <div class="field-meta">
+                    <small class="field-error"></small
+                    ><small id="descriptionCount">0 / 1000</small>
+                  </div>
+                </div>
+                <div class="form-field">
+                  <label for="businessType">Business Type <b>*</b></label
+                  ><select id="businessType" name="businessType" required>
+                    <option value="">Select business type</option>
+                    <option>Individual / Freelancer</option>
+                    <option>Proprietorship</option>
+                    <option>Partnership</option>
+                    <option>Private Limited Company</option>
+                    <option>Other</option></select
+                  ><small class="field-error"></small>
+                </div>
+                <div class="form-field">
+                  <label for="yearsExperience">Years in Business</label
+                  ><select id="yearsExperience" name="yearsExperience">
+                    <option value="">Select experience</option>
+                    <option>Less than 1 year</option>
+                    <option>1–3 years</option>
+                    <option>4–6 years</option>
+                    <option>7–10 years</option>
+                    <option>More than 10 years</option>
+                  </select>
+                </div>
+                <div class="form-field">
+                  <label for="website">Website / Portfolio Link</label
+                  ><input
+                    id="website"
+                    name="website"
+                    type="url"
+                    placeholder="https://example.com"
+                  />
+                </div>
+                <div class="form-field">
+                  <label for="instagram">Instagram / Social Media Link</label
+                  ><input
+                    id="instagram"
+                    name="instagram"
+                    type="url"
+                    placeholder="https://instagram.com/yourbusiness"
+                  />
+                </div>
+              </div>
+
+              <div class="form-divider"></div>
+              <div class="form-section-heading">
+                <span class="form-section-number">02</span>
+                <div>
+                  <h3>Contact information</h3>
+                  <p>How can customers and YAAVUM reach you?</p>
+                </div>
+              </div>
+              <div class="form-grid">
+                <div class="form-field">
+                  <label for="email">Business Email <b>*</b></label
+                  ><input
+                    id="email"
+                    name="email"
+                    type="email"
+                    placeholder="name@example.com"
+                    required
+                    autocomplete="email"
+                  /><small class="field-error"></small>
+                </div>
+                <div class="form-field">
+                  <label for="phone">Mobile Number <b>*</b></label>
+                  <div class="phone-input">
+                    <span>+91</span
+                    ><input
+                      id="phone"
+                      name="phone"
+                      type="tel"
+                      inputmode="numeric"
+                      placeholder="10-digit mobile number"
+                      required
+                      maxlength="10"
+                      autocomplete="tel-national"
+                    />
+                  </div>
+                  <small class="field-error"></small>
+                </div>
+                <div class="form-field">
+                  <label for="alternatePhone">Alternate Contact Number</label>
+                  <div class="phone-input">
+                    <span>+91</span
+                    ><input
+                      id="alternatePhone"
+                      name="alternatePhone"
+                      type="tel"
+                      inputmode="numeric"
+                      placeholder="Optional 10-digit number"
+                      maxlength="10"
+                    />
+                  </div>
+                  <small class="field-error"></small>
+                </div>
+                <div class="form-field">
+                  <label for="whatsapp">WhatsApp Number</label>
+                  <div class="phone-input">
+                    <span>+91</span
+                    ><input
+                      id="whatsapp"
+                      name="whatsapp"
+                      type="tel"
+                      inputmode="numeric"
+                      placeholder="Optional 10-digit number"
+                      maxlength="10"
+                    />
+                  </div>
+                  <small class="field-error"></small>
+                </div>
+              </div>
+
+              <div class="form-divider"></div>
+              <div class="form-section-heading">
+                <span class="form-section-number">03</span>
+                <div>
+                  <h3>Services you provide</h3>
+                  <p>
+                    Select all services that apply to your business. <b>*</b>
+                  </p>
+                </div>
+              </div>
+              <div class="choice-grid" id="serviceChoices">
+                <label class="choice-card"
+                  ><input
+                    type="checkbox"
+                    name="services"
+                    value="Catering & Food Services"
+                  /><span class="custom-check"></span
+                  ><span>Catering & Food Services</span></label
+                >
+                <label class="choice-card"
+                  ><input
+                    type="checkbox"
+                    name="services"
+                    value="Decoration & Stage Design"
+                  /><span class="custom-check"></span
+                  ><span>Decoration & Stage Design</span></label
+                >
+                <label class="choice-card"
+                  ><input
+                    type="checkbox"
+                    name="services"
+                    value="Photography & Videography"
+                  /><span class="custom-check"></span
+                  ><span>Photography & Videography</span></label
+                >
+                <label class="choice-card"
+                  ><input
+                    type="checkbox"
+                    name="services"
+                    value="Makeup & Beautician"
+                  /><span class="custom-check"></span
+                  ><span>Makeup & Beautician</span></label
+                >
+                <label class="choice-card"
+                  ><input
+                    type="checkbox"
+                    name="services"
+                    value="Venue & Function Halls"
+                  /><span class="custom-check"></span
+                  ><span>Venue & Function Halls</span></label
+                >
+                <label class="choice-card"
+                  ><input
+                    type="checkbox"
+                    name="services"
+                    value="Transportation"
+                  /><span class="custom-check"></span
+                  ><span>Transportation</span></label
+                >
+                <label class="choice-card"
+                  ><input
+                    type="checkbox"
+                    name="services"
+                    value="Flowers & Floral Design"
+                  /><span class="custom-check"></span
+                  ><span>Flowers & Floral Design</span></label
+                >
+                <label class="choice-card"
+                  ><input
+                    type="checkbox"
+                    name="services"
+                    value="Entertainment & Artists"
+                  /><span class="custom-check"></span
+                  ><span>Entertainment & Artists</span></label
+                >
+                <label class="choice-card"
+                  ><input
+                    type="checkbox"
+                    name="services"
+                    value="Rental & Event Equipment"
+                  /><span class="custom-check"></span
+                  ><span>Rental & Event Equipment</span></label
+                >
+                <label class="choice-card"
+                  ><input
+                    type="checkbox"
+                    name="services"
+                    value="Printing & Gifts"
+                  /><span class="custom-check"></span
+                  ><span>Printing & Gifts</span></label
+                >
+                <label class="choice-card"
+                  ><input
+                    type="checkbox"
+                    name="services"
+                    value="Other Celebration Services"
+                  /><span class="custom-check"></span
+                  ><span>Other Celebration Services</span></label
+                >
+              </div>
+              <small
+                class="group-error"
+                id="servicesError"
+                aria-live="polite"
+              ></small>
+              <div
+                class="other-service-field form-field"
+                id="otherServiceWrap"
+                hidden
+              >
+                <label for="otherService"
+                  >Please specify your service <b>*</b></label
+                ><input
+                  id="otherService"
+                  name="otherService"
+                  type="text"
+                  placeholder="Enter your service"
+                  maxlength="120"
+                /><small class="field-error"></small>
+              </div>
+
+              <div class="form-divider"></div>
+              <div class="form-section-heading">
+                <span class="form-section-number">04</span>
+                <div>
+                  <h3>Event categories you support</h3>
+                  <p>
+                    Select the occasions you are interested in serving. <b>*</b>
+                  </p>
+                </div>
+              </div>
+              <div class="choice-grid event-choice-grid" id="eventChoices">
+                <label class="choice-card"
+                  ><input
+                    type="checkbox"
+                    name="events"
+                    value="Marriage & Wedding"
+                  /><span class="custom-check"></span
+                  ><span>Marriage & Wedding</span></label
+                >
+                <label class="choice-card"
+                  ><input type="checkbox" name="events" value="Birthday" /><span
+                    class="custom-check"
+                  ></span
+                  ><span>Birthday</span></label
+                >
+                <label class="choice-card"
+                  ><input
+                    type="checkbox"
+                    name="events"
+                    value="Pregnancy & Baby Shower"
+                  /><span class="custom-check"></span
+                  ><span>Pregnancy & Baby Shower</span></label
+                >
+                <label class="choice-card"
+                  ><input
+                    type="checkbox"
+                    name="events"
+                    value="Puberty Ceremony"
+                  /><span class="custom-check"></span
+                  ><span>Puberty Ceremony</span></label
+                >
+                <label class="choice-card"
+                  ><input
+                    type="checkbox"
+                    name="events"
+                    value="Housewarming"
+                  /><span class="custom-check"></span
+                  ><span>Housewarming</span></label
+                >
+                <label class="choice-card"
+                  ><input
+                    type="checkbox"
+                    name="events"
+                    value="Religious Functions"
+                  /><span class="custom-check"></span
+                  ><span>Religious Functions</span></label
+                >
+                <label class="choice-card"
+                  ><input
+                    type="checkbox"
+                    name="events"
+                    value="Tamil Festivals"
+                  /><span class="custom-check"></span
+                  ><span>Tamil Festivals</span></label
+                >
+                <label class="choice-card"
+                  ><input
+                    type="checkbox"
+                    name="events"
+                    value="Muslim Celebrations"
+                  /><span class="custom-check"></span
+                  ><span>Muslim Celebrations</span></label
+                >
+                <label class="choice-card"
+                  ><input
+                    type="checkbox"
+                    name="events"
+                    value="Christian Celebrations"
+                  /><span class="custom-check"></span
+                  ><span>Christian Celebrations</span></label
+                >
+                <label class="choice-card"
+                  ><input
+                    type="checkbox"
+                    name="events"
+                    value="Education & Corporate"
+                  /><span class="custom-check"></span
+                  ><span>Education & Corporate</span></label
+                >
+                <label class="choice-card"
+                  ><input
+                    type="checkbox"
+                    name="events"
+                    value="Family & Community Events"
+                  /><span class="custom-check"></span
+                  ><span>Family & Community Events</span></label
+                >
+                <label class="choice-card"
+                  ><input
+                    type="checkbox"
+                    name="events"
+                    value="Other Events"
+                  /><span class="custom-check"></span
+                  ><span>Other Events</span></label
+                >
+              </div>
+              <small
+                class="group-error"
+                id="eventsError"
+                aria-live="polite"
+              ></small>
+
+              <div class="form-divider"></div>
+              <div class="form-section-heading">
+                <span class="form-section-number">05</span>
+                <div>
+                  <h3>Business location</h3>
+                  <p>Where is your business based?</p>
+                </div>
+              </div>
+              <div class="form-grid">
+                <div class="form-field">
+                  <label for="district">District <b>*</b></label
+                  ><select id="district" name="district" required>
+                    <option value="">Select district</option>
+                    <option>Ariyalur</option>
+                    <option>Chengalpattu</option>
+                    <option>Chennai</option>
+                    <option>Coimbatore</option>
+                    <option>Cuddalore</option>
+                    <option>Dharmapuri</option>
+                    <option>Dindigul</option>
+                    <option>Erode</option>
+                    <option>Kallakurichi</option>
+                    <option>Kancheepuram</option>
+                    <option>Kanniyakumari</option>
+                    <option>Karur</option>
+                    <option>Krishnagiri</option>
+                    <option>Madurai</option>
+                    <option>Mayiladuthurai</option>
+                    <option>Nagapattinam</option>
+                    <option>Namakkal</option>
+                    <option>Perambalur</option>
+                    <option>Pudukkottai</option>
+                    <option>Ramanathapuram</option>
+                    <option>Ranipet</option>
+                    <option>Salem</option>
+                    <option>Sivaganga</option>
+                    <option>Tenkasi</option>
+                    <option>Thanjavur</option>
+                    <option>Theni</option>
+                    <option>Thoothukudi</option>
+                    <option>Tiruchirappalli</option>
+                    <option>Tirunelveli</option>
+                    <option>Tirupathur</option>
+                    <option>Tiruppur</option>
+                    <option>Tiruvallur</option>
+                    <option>Tiruvannamalai</option>
+                    <option>Tiruvarur</option>
+                    <option>Vellore</option>
+                    <option>Viluppuram</option>
+                    <option>Virudhunagar</option></select
+                  ><small class="field-error"></small>
+                </div>
+                <div class="form-field">
+                  <label for="city">City / Town <b>*</b></label
+                  ><input
+                    id="city"
+                    name="city"
+                    type="text"
+                    placeholder="Enter city or town"
+                    required
+                    maxlength="100"
+                  /><small class="field-error"></small>
+                </div>
+                <div class="form-field full-width">
+                  <label for="address">Business Address <b>*</b></label
+                  ><textarea
+                    id="address"
+                    name="address"
+                    rows="3"
+                    placeholder="Door number, street, area and landmark"
+                    required
+                    maxlength="300"
+                  ></textarea
+                  ><small class="field-error"></small>
+                </div>
+                <div class="form-field">
+                  <label for="pincode">PIN Code <b>*</b></label
+                  ><input
+                    id="pincode"
+                    name="pincode"
+                    type="text"
+                    inputmode="numeric"
+                    placeholder="6-digit PIN code"
+                    maxlength="6"
+                    required
+                  /><small class="field-error"></small>
+                </div>
+                <div class="form-field">
+                  <label for="serviceArea">Other Service Locations</label
+                  ><input
+                    id="serviceArea"
+                    name="serviceArea"
+                    type="text"
+                    placeholder="e.g. Chennai, Chengalpattu"
+                    maxlength="200"
+                  /><small class="field-hint"
+                    >Mention nearby cities or districts you can serve.</small
+                  >
+                </div>
+              </div>
+
+              <div class="form-divider"></div>
+              <div class="form-section-heading">
+                <span class="form-section-number">06</span>
+                <div>
+                  <h3>Verification & confirmation</h3>
+                  <p>Review the information before submitting.</p>
+                </div>
+              </div>
+              <div class="form-field full-width">
+                <label for="additionalInfo">Additional Information</label
+                ><textarea
+                  id="additionalInfo"
+                  name="additionalInfo"
+                  rows="3"
+                  placeholder="Any additional details you would like us to know?"
+                  maxlength="500"
+                ></textarea>
+              </div>
+              <!-- Business Logo Upload -->
+              <div class="form-group logo-upload-group">
+                <label for="businessLogo">
+                  Business Logo <span class="required">*</span>
+                </label>
+
+                <div class="logo-upload-box" id="logoUploadBox">
+                  <input
+                    type="file"
+                    id="businessLogo"
+                    name="businessLogo"
+                    accept="image/png, image/jpeg, image/webp"
+                    hidden
+                  />
+
+                  <div class="logo-upload-content" id="logoUploadContent">
+                    <div class="logo-upload-icon">
+                      <i class="fa-solid fa-cloud-arrow-up"></i>
+                    </div>
+
+                    <h4>Upload Your Business Logo</h4>
+
+                    <p>
+                      Drag and drop your logo here or
+                      <span class="browse-text">Browse Files</span>
+                    </p>
+
+                    <small>PNG, JPG or WEBP · Maximum size: 5 MB</small>
+                  </div>
+
+                  <!-- Image Preview -->
+                  <div class="logo-preview-container" id="logoPreviewContainer">
+                    <img src="" alt="Business Logo Preview" id="logoPreview" />
+
+                    <div class="logo-file-details">
+                      <span id="logoFileName"></span>
+                      <button
+                        type="button"
+                        id="removeLogo"
+                        class="remove-logo-btn"
+                      >
+                        <i class="fa-solid fa-trash"></i> Remove
+                      </button>
+                    </div>
+                  </div>
+                </div>
+
+                <small class="field-error" id="logoError"></small>
+              </div>
+              <label class="terms-check"
+                ><input
+                  type="checkbox"
+                  id="agreeTerms"
+                  name="agreeTerms"
+                  required
+                /><span class="custom-check"></span
+                ><span
+                  >I confirm that the information provided is accurate and agree
+                  to the
+                  <a href="../legal/terms.html" target="_blank" rel="noopener"
+                    >Terms & Conditions</a
+                  >
+                  and
+                  <a
+                    href="../legal/vendor-guidelines.html"
+                    target="_blank"
+                    rel="noopener"
+                    >Vendor Guidelines</a
+                  >. <b>*</b></span
+                ></label
+              >
+              <small
+                class="group-error"
+                id="termsError"
+                aria-live="polite"
+              ></small>
+              <div class="submit-row">
+                <button
+                  class="btn btn-primary submit-button"
+                  type="submit"
+                  id="submitVendorForm"
+                >
+                  Submit for Verification <span aria-hidden="true">→</span>
+                </button>
+                <p>
+                  Your registration will be reviewed before your vendor profile
+                  is activated.
+                </p>
+              </div>
+              <div
+                class="form-feedback"
+                id="formFeedback"
+                role="status"
+                aria-live="polite"
+                hidden
+              ></div>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+    <!-- =====================================
+       SHARED HOMEPAGE FOOTER
+  ====================================== -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <img
+              src="../../assets/images/logo/YAAVUM_logo.jpeg"
+              alt="YAAVUM Logo"
+            />
+            <p data-i18n="footerDescription">
+              Every Celebration Finds Its Experts. Connecting customers with
+              independent event professionals across Tamil Nadu.
+            </p>
+          </div>
+
+          <div class="footer-column">
+            <h3 data-i18n="footerExplore">Explore</h3>
+            <a href="events.html" data-i18n="exploreEvents">Events</a>
+            <a href="services.html" data-i18n="services">Services</a>
+            <a href="vendors.html" data-i18n="findVendors">Find Vendors</a>
+            <a href="how-it-works.html" data-i18n="exploreHow">How It Works</a>
+          </div>
+
+          <div class="footer-column">
+            <h3 data-i18n="footerCompany">Company</h3>
+            <a href="about.html" data-i18n="about">About Us</a>
+            <a href="contact.html" data-i18n="contact">Contact Us</a>
+            <a href="faq.html" data-i18n="helpFaq">Help & FAQ</a>
+            <a href="become-vendor.html" data-i18n="becomeVendor"
+              >Become a Vendor</a
+            >
+          </div>
+
+          <div class="footer-column">
+            <h3 data-i18n="footerLegal">Legal</h3>
+            <a href="../legal/privacy.html" data-i18n="privacy"
+              >Privacy Policy</a
+            >
+            <a href="../legal/terms.html" data-i18n="terms"
+              >Terms & Conditions</a
+            >
+            <a href="../legal/vendor-guidelines.html" data-i18n="guidelines"
+              >Vendor Guidelines</a
+            >
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p>
+            © <span id="currentYear"></span> YAAVUM.
+            <span data-i18n="allRights">All rights reserved.</span>
+          </p>
+          <p data-i18n="footerTagline">Every Celebration Finds Its Experts.</p>
+        </div>
+      </div>
+    </footer>
+    <script src="../../js/common/navbar.js"></script>
+    <script src="../../js/common/footer.js"></script>
+    <script src="../../js/public/vendor-register.js"></script>
+  </body>
+</html>

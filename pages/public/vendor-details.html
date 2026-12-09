@@ -1,0 +1,561 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Vendor Details | YAAVUM</title>
+
+    <meta
+      name="description"
+      content="Explore vendor profiles, services, transparent pricing, portfolios and verified reviews across Tamil Nadu on YAAVUM."
+    />
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&family=Noto+Sans+Tamil:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Stylesheets (adjust path if placed in root vs pages/public/) -->
+    <link rel="stylesheet" href="../../home.css" />
+    <link rel="stylesheet" href="vendor-details.css" />
+
+    <!-- Scripts -->
+    <script src="../../home.js" defer></script>
+    <script src="vendor-details.js" defer></script>
+  </head>
+
+  <body>
+    <!-- =====================================
+         ANNOUNCEMENT BAR
+    ====================================== -->
+
+    <div class="announcement-bar">
+      <p>
+        <span data-i18n="announcement">
+          Discover trusted professionals for every celebration across Tamil
+          Nadu.
+        </span>
+
+        <a href="how-it-works.html" data-i18n="exploreHow">
+          Explore how it works
+        </a>
+      </p>
+    </div>
+
+    <!-- =====================================
+         NAVIGATION BAR
+    ====================================== -->
+
+    <header class="navbar">
+      <div class="nav-container">
+        <!-- LOGO -->
+
+        <a href="../../index.html" class="brand">
+          <img
+            src="../../assets/images/logo/YAAVUM_logo.jpeg"
+            alt="YAAVUM Logo"
+          />
+        </a>
+
+        <!-- NAVIGATION LINKS -->
+
+        <nav class="nav-links" id="navLinks">
+          <a href="../../index.html" data-i18n="home"> Home </a>
+
+          <a href="events.html" data-i18n="exploreEvents"> Explore Events </a>
+
+          <a href="services.html" data-i18n="services"> Services </a>
+
+          <a href="vendors.html" class="active" data-i18n="findVendors">
+            Find Vendors
+          </a>
+
+          <a href="about.html" data-i18n="about"> About Us </a>
+
+          <a href="contact.html" data-i18n="contact"> Contact </a>
+
+          <!-- MOBILE AUTHENTICATION -->
+
+          <div class="mobile-auth">
+            <a
+              href="../authentication/login.html"
+              class="login-link"
+              data-i18n="login"
+            >
+              Login
+            </a>
+
+            <a
+              href="become-vendor.html"
+              class="btn btn-primary"
+              data-i18n="becomeVendor"
+            >
+              Become a Vendor
+            </a>
+
+            <button
+              class="language-toggle mobile-language-toggle"
+              id="mobileLanguageToggle"
+              type="button"
+              aria-label="Change website language"
+            >
+              தமிழ்
+            </button>
+          </div>
+        </nav>
+
+        <!-- DESKTOP NAVIGATION ACTIONS -->
+
+        <div class="nav-actions">
+          <a
+            href="../authentication/login.html"
+            class="login-link desktop-login"
+            data-i18n="login"
+          >
+            Login
+          </a>
+
+          <a
+            href="become-vendor.html"
+            class="btn btn-primary desktop-vendor"
+            data-i18n="becomeVendor"
+          >
+            Become a Vendor
+          </a>
+
+          <!-- LANGUAGE SWITCH -->
+
+          <button
+            class="language-toggle"
+            id="languageToggle"
+            type="button"
+            aria-label="Change website language"
+          >
+            தமிழ்
+          </button>
+
+          <!-- MOBILE MENU -->
+
+          <button
+            class="menu-toggle"
+            id="menuToggle"
+            type="button"
+            aria-label="Open navigation"
+            aria-expanded="false"
+          >
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- =====================================
+         MAIN CONTENT
+    ====================================== -->
+
+    <main class="vendor-details-page">
+      <!-- BREADCRUMB & BACK LINK -->
+      <section class="breadcrumb-bar">
+        <div class="container breadcrumb-container">
+          <a href="vendors.html" class="back-link">
+            <span>←</span>
+            <span data-i18n="backToVendors">Back to Vendors</span>
+          </a>
+
+          <nav aria-label="Breadcrumb" class="breadcrumb-trail">
+            <a href="../../index.html" data-i18n="home">Home</a>
+            <span>/</span>
+            <a href="vendors.html" data-i18n="findVendors">Vendors</a>
+            <span>/</span>
+            <span id="breadcrumbVendorName" data-i18n="vendorProfileTitle">
+              Vendor Profile
+            </span>
+          </nav>
+        </div>
+      </section>
+
+      <!-- =====================================
+           VENDOR PROFILE HEADER
+      ====================================== -->
+
+      <section class="section vendor-profile-header">
+        <div class="container">
+          <div class="vendor-hero-card">
+            <div class="vendor-cover-banner">
+              <img
+                id="vendorCoverImage"
+                src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1200&q=85"
+                alt="Vendor showcase banner"
+              />
+              <div class="vendor-cover-overlay"></div>
+            </div>
+
+            <div class="vendor-identity-row">
+              <div class="vendor-avatar-box">
+                <img
+                  id="vendorAvatar"
+                  src="../../assets/images/logo/YAAVUM_logo.jpeg"
+                  alt="Vendor brand logo"
+                />
+              </div>
+
+              <div class="vendor-identity-info">
+                <div class="vendor-badges">
+                  <span
+                    class="badge verified-badge"
+                    id="vendorVerifiedBadge"
+                    data-i18n="verifiedExpert"
+                  >
+                    ✓ Verified Professional
+                  </span>
+                  <span class="badge category-badge" id="vendorCategory">
+                    Wedding Photography &amp; Films
+                  </span>
+                  <span class="badge location-badge" id="vendorLocation">
+                    ⌖ Coimbatore, Tamil Nadu
+                  </span>
+                </div>
+
+                <h1 id="vendorName">Kaveri Frames &amp; Stories</h1>
+
+                <p
+                  class="vendor-tagline"
+                  id="vendorTagline"
+                  data-i18n="vendorTaglineDefault"
+                >
+                  Capturing timeless South Indian weddings, candid moments, and
+                  milestone celebrations across Tamil Nadu.
+                </p>
+
+                <div class="vendor-meta-stats">
+                  <div class="meta-stat">
+                    <strong id="vendorRating">4.9 ★</strong>
+                    <span id="vendorReviewCount">(48 Reviews)</span>
+                  </div>
+                  <div class="meta-stat">
+                    <strong id="vendorExperience">7+ Years</strong>
+                    <span data-i18n="experienceLabel">Experience</span>
+                  </div>
+                  <div class="meta-stat">
+                    <strong id="vendorStartingPrice">₹25,000</strong>
+                    <span data-i18n="startingFromLabel">Starting From</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="vendor-header-actions">
+                <button
+                  type="button"
+                  class="btn btn-outline"
+                  id="saveVendorBtn"
+                  data-i18n="saveVendor"
+                >
+                  Save Vendor
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- =====================================
+           MAIN DETAILS LAYOUT
+      ====================================== -->
+
+      <section class="section vendor-main-details">
+        <div class="container">
+          <div class="vendor-details-primary">
+            <!-- ABOUT / PROFILE OVERVIEW -->
+            <article class="detail-card" id="aboutVendor">
+              <div class="detail-card-header">
+                <span class="section-label" data-i18n="profileLabel">
+                  VENDOR PROFILE
+                </span>
+                <h2 data-i18n="aboutVendorHeading">About This Vendor</h2>
+              </div>
+
+              <p id="vendorBio">
+                We specialize in traditional and candid event coverage tailored
+                to family milestones, weddings, engagements, and cultural
+                gatherings. Our team coordinates closely with families and
+                planners to deliver clear timelines, curated galleries, and
+                dependable on-site execution.
+              </p>
+
+              <div class="vendor-highlights-grid" id="vendorHighlights">
+                <div class="highlight-item">
+                  <strong data-i18n="serviceAreasLabel">Service Regions</strong>
+                  <span id="vendorRegions"
+                    >Coimbatore, Tiruppur, Erode, Salem &amp; All TN</span
+                  >
+                </div>
+                <div class="highlight-item">
+                  <strong data-i18n="languagesSpokenLabel">Languages</strong>
+                  <span id="vendorLanguages">Tamil, English</span>
+                </div>
+                <div class="highlight-item">
+                  <strong data-i18n="responseTimeLabel"
+                    >Typical Response</strong
+                  >
+                  <span id="vendorResponseTime">Within 4 hours</span>
+                </div>
+                <div class="highlight-item">
+                  <strong data-i18n="eventsCoveredLabel">Events Covered</strong>
+                  <span id="vendorEventsCovered"
+                    >Weddings, Receptions, Seemantham, Birthdays</span
+                  >
+                </div>
+              </div>
+            </article>
+
+            <!-- SERVICES & PACKAGES / PRICING -->
+            <article class="detail-card" id="servicesPricing">
+              <div class="detail-card-header">
+                <span class="section-label" data-i18n="servicesPricingLabel">
+                  SERVICES &amp; PRICING
+                </span>
+                <h2 data-i18n="servicesPricingHeading">Packages &amp; Rates</h2>
+                <p data-i18n="servicesPricingSub">
+                  Indicative starting prices—final quotes depend on event
+                  duration, location, and custom requirements.
+                </p>
+              </div>
+
+              <div class="services-pricing-list" id="vendorServicesList">
+                <div class="package-item">
+                  <div class="package-info">
+                    <h3>Candid &amp; Traditional Wedding Package</h3>
+                    <p>
+                      Full-day coverage with candid photography, traditional
+                      coverage, edited digital gallery, and highlight reel.
+                    </p>
+                  </div>
+                  <div class="package-price">
+                    <strong>₹55,000</strong>
+                    <span data-i18n="onwardsLabel">onwards</span>
+                  </div>
+                </div>
+
+                <div class="package-item">
+                  <div class="package-info">
+                    <h3>Engagement / Reception Coverage</h3>
+                    <p>
+                      Half-day session covering portraits, family moments, and
+                      curated high-resolution photos.
+                    </p>
+                  </div>
+                  <div class="package-price">
+                    <strong>₹25,000</strong>
+                    <span data-i18n="onwardsLabel">onwards</span>
+                  </div>
+                </div>
+
+                <div class="package-item">
+                  <div class="package-info">
+                    <h3>Custom Event &amp; Milestone Add-ons</h3>
+                    <p>
+                      Premium photo albums, drone coverage, extra day shoot, and
+                      express delivery options.
+                    </p>
+                  </div>
+                  <div class="package-price">
+                    <strong data-i18n="customQuoteLabel">Custom Quote</strong>
+                    <span data-i18n="tailoredLabel">tailored to event</span>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <!-- PORTFOLIO SHOWCASE -->
+            <article class="detail-card" id="portfolioSection">
+              <div class="detail-card-header">
+                <span class="section-label" data-i18n="portfolioLabel">
+                  PORTFOLIO
+                </span>
+                <h2 data-i18n="portfolioHeading">Recent Work &amp; Gallery</h2>
+                <p data-i18n="portfolioSub">
+                  Browse highlights from recent celebrations and events.
+                </p>
+              </div>
+
+              <div class="portfolio-grid" id="vendorPortfolioGrid">
+                <figure class="portfolio-item">
+                  <img
+                    src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=800&q=80"
+                    alt="Wedding ceremony moments"
+                  />
+                  <figcaption>Traditional Wedding — Coimbatore</figcaption>
+                </figure>
+
+                <figure class="portfolio-item">
+                  <img
+                    src="https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&w=800&q=80"
+                    alt="Evening celebration gathering"
+                  />
+                  <figcaption>
+                    Evening Reception &amp; Guests — Chennai
+                  </figcaption>
+                </figure>
+
+                <figure class="portfolio-item">
+                  <img
+                    src="https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?auto=format&fit=crop&w=800&q=80"
+                    alt="Celebration setup and decor details"
+                  />
+                  <figcaption>Festive Decor &amp; Details — Madurai</figcaption>
+                </figure>
+              </div>
+            </article>
+
+            <!-- REVIEWS & RATINGS -->
+            <article class="detail-card" id="reviewsSection">
+              <div class="detail-card-header reviews-header">
+                <div>
+                  <span class="section-label" data-i18n="reviewsLabel">
+                    CLIENT REVIEWS
+                  </span>
+                  <h2 data-i18n="reviewsHeading">Ratings &amp; Feedback</h2>
+                </div>
+
+                <div class="rating-summary-pill">
+                  <strong id="summaryScore">4.9 / 5</strong>
+                  <span id="summaryMeta">Based on 48 reviews</span>
+                </div>
+              </div>
+
+              <div class="reviews-list" id="vendorReviewsList">
+                <div class="review-card">
+                  <div class="review-top">
+                    <div>
+                      <strong>Anitha Rajendran</strong>
+                      <span class="review-event">Wedding · Coimbatore</span>
+                    </div>
+                    <span class="review-stars">★★★★★</span>
+                  </div>
+                  <p>
+                    Very punctual and polite throughout a two-day schedule. The
+                    candid shots felt natural and unhurried, and delivery was
+                    right on time.
+                  </p>
+                </div>
+
+                <div class="review-card">
+                  <div class="review-top">
+                    <div>
+                      <strong>Karthik Sundaram</strong>
+                      <span class="review-event"
+                        >Engagement · Tiruchirappalli</span
+                      >
+                    </div>
+                    <span class="review-stars">★★★★★</span>
+                  </div>
+                  <p>
+                    Clear pricing from the start with no hidden surprises. Easy
+                    to coordinate event timings and family group photos.
+                  </p>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- =====================================
+         FOOTER
+    ====================================== -->
+
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-grid">
+          <!-- FOOTER BRAND -->
+
+          <div class="footer-brand">
+            <img
+              src="../../assets/images/logo/YAAVUM_logo.jpeg"
+              alt="YAAVUM Logo"
+            />
+
+            <p data-i18n="footerDescription">
+              Every Celebration Finds Its Experts. Connecting customers with
+              independent event professionals across Tamil Nadu.
+            </p>
+          </div>
+
+          <!-- EXPLORE LINKS -->
+
+          <div class="footer-column">
+            <h3 data-i18n="footerExplore">Explore</h3>
+
+            <a href="events.html" data-i18n="exploreEvents"> Events </a>
+
+            <a href="services.html" data-i18n="services"> Services </a>
+
+            <a href="vendors.html" data-i18n="findVendors"> Find Vendors </a>
+
+            <a href="how-it-works.html" data-i18n="exploreHow">
+              How It Works
+            </a>
+          </div>
+
+          <!-- COMPANY LINKS -->
+
+          <div class="footer-column">
+            <h3 data-i18n="footerCompany">Company</h3>
+
+            <a href="about.html" data-i18n="about"> About Us </a>
+
+            <a href="contact.html" data-i18n="contact"> Contact Us </a>
+
+            <a href="faq.html" data-i18n="helpFaq"> Help &amp; FAQ </a>
+
+            <a href="become-vendor.html" data-i18n="becomeVendor">
+              Become a Vendor
+            </a>
+          </div>
+
+          <!-- LEGAL LINKS -->
+
+          <div class="footer-column">
+            <h3 data-i18n="footerLegal">Legal</h3>
+
+            <a href="../legal/privacy.html" data-i18n="privacy">
+              Privacy Policy
+            </a>
+
+            <a href="../legal/terms.html" data-i18n="terms">
+              Terms &amp; Conditions
+            </a>
+
+            <a href="../legal/vendor-guidelines.html" data-i18n="guidelines">
+              Vendor Guidelines
+            </a>
+          </div>
+        </div>
+
+        <!-- FOOTER BOTTOM -->
+
+        <div class="footer-bottom">
+          <p>
+            ©
+
+            <span id="currentYear"></span>
+
+            YAAVUM.
+
+            <span data-i18n="allRights"> All rights reserved. </span>
+          </p>
+
+          <p data-i18n="footerTagline">Every Celebration Finds Its Experts.</p>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,468 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#075c58" />
+    <meta name="description" content="YAAVUM administrator dashboard" />
+    <title>Admin Dashboard | YAAVUM</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../../css/admin/admin-dashboard.css" />
+    <script src="https://cdn.jsdelivr.net/npm/lucide@0.468.0/dist/umd/lucide.min.js"></script>
+    <script src="../../js/admin/admin-dashboard.js" defer></script>
+  </head>
+  <body>
+    <div class="dashboard-shell">
+      <aside class="sidebar" id="sidebar">
+        <a class="brand" href="../../index.html" aria-label="YAAVUM home">
+          <span class="brand-mark">Y</span>
+          <span class="brand-copy"
+            ><strong>YAAVUM</strong><small>ADMIN CONSOLE</small></span
+          >
+        </a>
+
+        <div class="sidebar-label">WORKSPACE</div>
+        <nav class="side-nav" aria-label="Admin navigation">
+          <a class="nav-link active" href="admin-dashboard.html"
+            ><i data-lucide="layout-dashboard"></i><span>Dashboard</span></a
+          >
+          <a class="nav-link" href="manage-vendors.html"
+            ><i data-lucide="store"></i><span>Manage Vendors</span
+            ><span class="nav-count">12</span></a
+          >
+          <a class="nav-link" href="manage-customers.html"
+            ><i data-lucide="users"></i><span>Manage Customers</span></a
+          >
+          <a class="nav-link" href="manage-events.html"
+            ><i data-lucide="calendar-days"></i><span>Manage Events</span></a
+          >
+          <a class="nav-link" href="admin-services.html"
+            ><i data-lucide="briefcase-business"></i
+            ><span>Manage Services</span></a
+          >
+          <a class="nav-link" href="admin-enquiries.html"
+            ><i data-lucide="messages-square"></i><span>Manage Enquiries</span
+            ><span class="nav-count alert-count">8</span></a
+          >
+          <a class="nav-link" href="admin-bookings.html"
+            ><i data-lucide="clipboard-list"></i><span>Manage Bookings</span></a
+          >
+          <a class="nav-link" href="manage-reviews.html"
+            ><i data-lucide="star"></i><span>Manage Reviews</span></a
+          >
+          <a class="nav-link" href="admin-reports.html"
+            ><i data-lucide="chart-no-axes-combined"></i
+            ><span>Reports &amp; Analytics</span></a
+          >
+        </nav>
+
+        <div class="sidebar-bottom">
+          <div class="sidebar-label">PREFERENCES</div>
+          <a class="nav-link" href="admin-settings.html"
+            ><i data-lucide="settings-2"></i
+            ><span>Admin Settings &amp; Support</span></a
+          >
+          <div class="sidebar-help">
+            <span class="help-icon"><i data-lucide="headset"></i></span>
+            <div>
+              <strong>Need assistance?</strong
+              ><small>Contact YAAVUM support</small>
+            </div>
+            <a href="mailto:support@yaavum.in" aria-label="Email support"
+              ><i data-lucide="arrow-up-right"></i
+            ></a>
+          </div>
+          <div class="sidebar-user">
+            <div class="avatar avatar-gold">KS</div>
+            <div class="user-meta">
+              <strong>Administrator</strong><small>Super Admin</small>
+            </div>
+            <button
+              class="icon-button user-menu"
+              id="user-menu"
+              aria-label="Administrator options"
+            >
+              <i data-lucide="ellipsis"></i>
+            </button>
+          </div>
+        </div>
+      </aside>
+
+      <main class="main-content">
+        <header class="topbar">
+          <div class="topbar-left">
+            <button
+              class="icon-button menu-toggle"
+              id="menu-toggle"
+              aria-label="Open navigation"
+            >
+              <i data-lucide="menu"></i>
+            </button>
+            <div class="breadcrumb">
+              <span>Workspace</span><i data-lucide="chevron-right"></i
+              ><strong>Dashboard</strong>
+            </div>
+          </div>
+          <div class="topbar-actions">
+            <label class="search-box"
+              ><i data-lucide="search"></i
+              ><input
+                id="global-search"
+                type="search"
+                placeholder="Search dashboard..."
+                aria-label="Search dashboard"
+              /><kbd>⌘ K</kbd></label
+            >
+            <button
+              class="icon-button notification-button"
+              id="notification-button"
+              aria-label="Notifications"
+            >
+              <i data-lucide="bell"></i><span class="notification-dot"></span>
+            </button>
+            <div class="topbar-divider"></div>
+            <div class="top-user">
+              <div class="avatar avatar-teal">KS</div>
+              <div><strong>Admin</strong><small>YAAVUM Team</small></div>
+            </div>
+          </div>
+        </header>
+
+        <div class="page-content">
+          <section class="welcome-row">
+            <div>
+              <div class="eyebrow">
+                <span class="live-dot"></span> PLATFORM OVERVIEW
+              </div>
+              <h1>Good evening, Admin <span class="wave">✦</span></h1>
+              <p>Here’s what’s happening across your YAAVUM platform today.</p>
+            </div>
+            <div class="welcome-actions">
+              <label class="date-filter"
+                ><i data-lucide="calendar-range"></i>
+                <select id="date-range" aria-label="Dashboard date range">
+                  <option value="30">Last 30 days</option>
+                  <option value="7">Last 7 days</option>
+                  <option value="90">Last 90 days</option>
+                  <option value="365">This year</option></select
+                ><i data-lucide="chevron-down"></i>
+              </label>
+              <div class="create-wrap">
+                <button class="primary-button" id="create-button">
+                  <i data-lucide="plus"></i> Create
+                  <i data-lucide="chevron-down" class="button-chevron"></i>
+                </button>
+                <div class="create-menu" id="create-menu" hidden>
+                  <a href="manage-vendors.html"
+                    ><i data-lucide="store"></i> Add vendor</a
+                  >
+                  <a href="manage-events.html"
+                    ><i data-lucide="calendar-plus"></i> Add event</a
+                  >
+                  <a href="admin-services.html"
+                    ><i data-lucide="briefcase-business"></i> Add service</a
+                  >
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <section class="stat-grid" aria-label="Platform statistics">
+            <article class="stat-card glass-card">
+              <div class="stat-top">
+                <span class="stat-icon icon-teal"
+                  ><i data-lucide="users"></i></span
+                ><span class="trend positive"
+                  ><i data-lucide="trending-up"></i> 12.8%</span
+                >
+              </div>
+              <p class="stat-label">Total Customers</p>
+              <div class="stat-value" data-count="12840">12,840</div>
+              <div class="stat-foot">
+                <span>Compared to last month</span
+                ><span class="mini-bars" aria-hidden="true"
+                  ><i></i><i></i><i></i><i></i><i></i><i></i><i></i
+                ></span>
+              </div>
+            </article>
+            <article class="stat-card glass-card">
+              <div class="stat-top">
+                <span class="stat-icon icon-gold"
+                  ><i data-lucide="store"></i></span
+                ><span class="trend positive"
+                  ><i data-lucide="trending-up"></i> 8.4%</span
+                >
+              </div>
+              <p class="stat-label">Registered Vendors</p>
+              <div class="stat-value" data-count="846">846</div>
+              <div class="stat-foot">
+                <span>Across Tamil Nadu</span
+                ><span class="mini-bars gold-bars" aria-hidden="true"
+                  ><i></i><i></i><i></i><i></i><i></i><i></i><i></i
+                ></span>
+              </div>
+            </article>
+            <article class="stat-card glass-card">
+              <div class="stat-top">
+                <span class="stat-icon icon-blue"
+                  ><i data-lucide="calendar-check"></i></span
+                ><span class="trend positive"
+                  ><i data-lucide="trending-up"></i> 18.2%</span
+                >
+              </div>
+              <p class="stat-label">Total Bookings</p>
+              <div class="stat-value" data-count="2365">2,365</div>
+              <div class="stat-foot">
+                <span>Bookings received</span
+                ><span class="mini-bars blue-bars" aria-hidden="true"
+                  ><i></i><i></i><i></i><i></i><i></i><i></i><i></i
+                ></span>
+              </div>
+            </article>
+            <article class="stat-card glass-card">
+              <div class="stat-top">
+                <span class="stat-icon icon-purple"
+                  ><i data-lucide="indian-rupee"></i></span
+                ><span class="trend positive"
+                  ><i data-lucide="trending-up"></i> 9.6%</span
+                >
+              </div>
+              <p class="stat-label">Platform Revenue</p>
+              <div class="stat-value">₹8.42L</div>
+              <div class="stat-foot">
+                <span>Estimated platform earnings</span
+                ><span class="mini-bars purple-bars" aria-hidden="true"
+                  ><i></i><i></i><i></i><i></i><i></i><i></i><i></i
+                ></span>
+              </div>
+            </article>
+          </section>
+
+          <section class="analytics-grid">
+            <article class="panel glass-card performance-panel">
+              <div class="panel-heading">
+                <div>
+                  <span class="eyebrow">PERFORMANCE</span>
+                  <h2>Platform activity</h2>
+                  <p>Bookings and customer growth over time</p>
+                </div>
+                <div class="chart-legend">
+                  <span><i class="legend-dot teal-dot"></i> Bookings</span
+                  ><span><i class="legend-dot gold-dot"></i> Customers</span>
+                </div>
+              </div>
+              <div class="chart-summary">
+                <div><strong>2,365</strong><span>Total bookings</span></div>
+                <div><strong>1,284</strong><span>New customers</span></div>
+                <span class="chart-period">Monthly overview</span>
+              </div>
+              <div class="line-chart-wrap">
+                <svg
+                  id="activity-chart"
+                  viewBox="0 0 760 250"
+                  role="img"
+                  aria-label="Line chart showing monthly bookings and customer growth"
+                ></svg>
+              </div>
+            </article>
+
+            <article class="panel glass-card vendor-panel">
+              <div class="panel-heading">
+                <div>
+                  <span class="eyebrow">VENDOR NETWORK</span>
+                  <h2>Vendor status</h2>
+                  <p>Registration and approval breakdown</p>
+                </div>
+                <button
+                  class="icon-button small-icon"
+                  aria-label="Vendor chart options"
+                >
+                  <i data-lucide="more-horizontal"></i>
+                </button>
+              </div>
+              <div class="donut-area">
+                <div
+                  class="donut-chart"
+                  role="img"
+                  aria-label="Vendor status: 68 percent approved, 20 percent pending, 12 percent rejected"
+                >
+                  <div class="donut-hole">
+                    <strong>846</strong><span>Total vendors</span>
+                  </div>
+                </div>
+                <div class="donut-legend">
+                  <div>
+                    <span><i class="legend-dot teal-dot"></i> Approved</span
+                    ><strong>575 <small>68%</small></strong>
+                  </div>
+                  <div>
+                    <span><i class="legend-dot gold-dot"></i> Pending</span
+                    ><strong>169 <small>20%</small></strong>
+                  </div>
+                  <div>
+                    <span><i class="legend-dot coral-dot"></i> Rejected</span
+                    ><strong>102 <small>12%</small></strong>
+                  </div>
+                </div>
+              </div>
+              <a class="text-link" href="manage-vendors.html"
+                >View vendor details <i data-lucide="arrow-up-right"></i
+              ></a>
+            </article>
+          </section>
+
+          <section class="lower-grid">
+            <article class="panel glass-card activity-panel">
+              <div class="panel-heading">
+                <div>
+                  <span class="eyebrow">LATEST UPDATES</span>
+                  <h2>Recent platform activity</h2>
+                  <p>Latest actions across your marketplace</p>
+                </div>
+                <a class="text-link" href="admin-reports.html"
+                  >View all <i data-lucide="arrow-up-right"></i
+                ></a>
+              </div>
+              <div class="activity-list">
+                <div class="activity-item">
+                  <span class="activity-icon activity-vendor"
+                    ><i data-lucide="store"></i
+                  ></span>
+                  <div class="activity-copy">
+                    <strong>New vendor registration</strong>
+                    <p>Golden Moments Photography submitted a profile</p>
+                    <small>12 minutes ago</small>
+                  </div>
+                  <span class="status-pill pending">Review</span>
+                </div>
+                <div class="activity-item">
+                  <span class="activity-icon activity-booking"
+                    ><i data-lucide="calendar-check"></i
+                  ></span>
+                  <div class="activity-copy">
+                    <strong>New booking received</strong>
+                    <p>Wedding event booking request from Chennai</p>
+                    <small>38 minutes ago</small>
+                  </div>
+                  <span class="status-pill confirmed">New</span>
+                </div>
+                <div class="activity-item">
+                  <span class="activity-icon activity-review"
+                    ><i data-lucide="star"></i
+                  ></span>
+                  <div class="activity-copy">
+                    <strong>Customer review submitted</strong>
+                    <p>A review is waiting for moderation</p>
+                    <small>1 hour ago</small>
+                  </div>
+                  <span class="status-pill pending">Review</span>
+                </div>
+                <div class="activity-item">
+                  <span class="activity-icon activity-customer"
+                    ><i data-lucide="user-plus"></i
+                  ></span>
+                  <div class="activity-copy">
+                    <strong>New customer joined</strong>
+                    <p>A new customer created an account</p>
+                    <small>2 hours ago</small>
+                  </div>
+                  <span class="status-pill confirmed">Joined</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="panel glass-card enquiry-panel">
+              <div class="panel-heading">
+                <div>
+                  <span class="eyebrow">NEEDS ATTENTION</span>
+                  <h2>Enquiry overview</h2>
+                  <p>Current customer enquiries</p>
+                </div>
+                <a class="text-link" href="admin-enquiries.html"
+                  >Manage <i data-lucide="arrow-up-right"></i
+                ></a>
+              </div>
+              <div class="enquiry-total">
+                <strong>128</strong><span>Active enquiries</span
+                ><span class="trend positive"
+                  ><i data-lucide="trending-up"></i> 6.2%</span
+                >
+              </div>
+              <div class="enquiry-row">
+                <div>
+                  <span class="enquiry-dot dot-new"></span>New enquiries
+                </div>
+                <strong>48</strong>
+              </div>
+              <div class="progress-track"><span style="width: 38%"></span></div>
+              <div class="enquiry-row">
+                <div>
+                  <span class="enquiry-dot dot-progress"></span>In progress
+                </div>
+                <strong>56</strong>
+              </div>
+              <div class="progress-track gold-track">
+                <span style="width: 44%"></span>
+              </div>
+              <div class="enquiry-row">
+                <div><span class="enquiry-dot dot-closed"></span>Resolved</div>
+                <strong>24</strong>
+              </div>
+              <div class="progress-track muted-track">
+                <span style="width: 18%"></span>
+              </div>
+              <a class="secondary-button" href="admin-enquiries.html"
+                >Open enquiry centre <i data-lucide="arrow-right"></i
+              ></a>
+            </article>
+          </section>
+
+          <section class="panel glass-card quick-links-panel">
+            <div class="panel-heading">
+              <div>
+                <span class="eyebrow">QUICK ACCESS</span>
+                <h2>Management shortcuts</h2>
+                <p>Jump directly to frequently used sections</p>
+              </div>
+            </div>
+            <div class="quick-links">
+              <a href="manage-vendors.html"
+                ><i data-lucide="store"></i><span>Vendors</span
+                ><i data-lucide="arrow-up-right"></i
+              ></a>
+              <a href="manage-customers.html"
+                ><i data-lucide="users"></i><span>Customers</span
+                ><i data-lucide="arrow-up-right"></i
+              ></a>
+              <a href="admin-bookings.html"
+                ><i data-lucide="clipboard-list"></i><span>Bookings</span
+                ><i data-lucide="arrow-up-right"></i
+              ></a>
+              <a href="admin-reports.html"
+                ><i data-lucide="chart-no-axes-combined"></i
+                ><span>Analytics</span><i data-lucide="arrow-up-right"></i
+              ></a>
+            </div>
+          </section>
+
+          <footer class="page-footer">
+            <span
+              >© <span id="current-year"></span> YAAVUM. Every Celebration Finds
+              Its Experts.</span
+            ><span
+              >Admin Console <i class="footer-status"></i> All systems
+              operational</span
+            >
+          </footer>
+        </div>
+      </main>
+    </div>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <div class="sidebar-overlay" id="sidebar-overlay"></div>
+  </body>
+</html>

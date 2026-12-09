@@ -1,0 +1,1860 @@
+/* =========================================
+   YAAVUM PRIVACY POLICY PAGE
+   Uses Homepage Design System
+========================================= */
+
+
+/* =========================================
+   PRIVACY HERO
+========================================= */
+
+.privacy-hero {
+    position: relative;
+    overflow: hidden;
+
+    padding: 85px 0 75px;
+
+    background-color:  #FCE9CB;
+
+    background-image:
+        radial-gradient(circle,
+            rgba(192, 24, 91, 0.10) 1.5px,
+            transparent 2px);
+
+    background-size: 28px 28px;
+}
+
+
+.privacy-hero-content {
+    max-width: 780px;
+    position: relative;
+    z-index: 2;
+}
+
+
+.privacy-breadcrumb {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    margin-bottom: 30px;
+
+    color: var(--text);
+    font-size: 12px;
+}
+
+
+.privacy-breadcrumb a {
+    color: var(--magenta);
+    font-weight: 700;
+}
+
+
+.privacy-breadcrumb span:last-child {
+    color: var(--purple);
+    font-weight: 700;
+}
+
+
+.privacy-hero .section-label {
+    display: inline-block;
+    margin-bottom: 15px;
+}
+
+
+.privacy-hero h1 {
+    font-family: "Playfair Display", serif;
+
+    font-size: clamp(42px, 6vw, 60px);
+
+    line-height: 1.2;
+
+    color: var(--purple-dark);
+
+    margin-bottom: 20px;
+}
+
+
+.privacy-hero-content>p {
+    max-width: 650px;
+
+    color: var(--text);
+
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+
+.privacy-updated {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+
+    margin-top: 25px;
+
+    padding: 10px 16px;
+
+    background: var(--white);
+
+    border: 1px solid var(--border);
+
+    border-radius: 8px;
+
+    font-size: 11px;
+
+    color: var(--text);
+}
+
+
+.privacy-updated strong {
+    color: var(--purple);
+}
+
+
+/* =========================================
+   PRIVACY SECTION
+========================================= */
+
+.privacy-section {
+    padding: 80px 0;
+    background: var(--white);
+}
+
+
+.privacy-layout {
+    display: grid;
+
+    grid-template-columns: 270px 1fr;
+
+    align-items: start;
+
+    gap: 40px;
+}
+
+
+/* =========================================
+   SIDEBAR
+========================================= */
+
+.privacy-sidebar {
+    position: sticky;
+    top: 110px;
+}
+
+
+.privacy-sidebar-card {
+    padding: 25px 20px;
+
+    background: #FFFAF8;
+
+    border: 1px solid var(--border);
+
+    border-radius: 13px;
+}
+
+
+.privacy-sidebar-card h3 {
+    color: var(--purple-dark);
+
+    font-size: 15px;
+
+    margin-bottom: 20px;
+
+    padding-bottom: 15px;
+
+    border-bottom: 1px solid var(--border);
+}
+
+
+.privacy-navigation {
+    display: flex;
+    flex-direction: column;
+
+    gap: 5px;
+}
+
+
+.privacy-navigation a {
+    display: block;
+
+    padding: 10px 12px;
+
+    color: var(--text);
+
+    font-size: 11px;
+
+    font-weight: 600;
+
+    border-radius: 6px;
+
+    transition: 0.3s;
+}
+
+
+.privacy-navigation a:hover,
+.privacy-navigation a.active {
+    background: #F9E9F1;
+
+    color: var(--magenta);
+
+    padding-left: 17px;
+}
+
+
+/* =========================================
+   MAIN CONTENT
+========================================= */
+
+.privacy-content {
+    min-width: 0;
+}
+
+
+.privacy-card {
+    position: relative;
+
+    padding: 35px 35px 32px;
+
+    margin-bottom: 22px;
+
+    background: var(--white);
+
+    border: 1px solid var(--border);
+
+    border-radius: 13px;
+
+    box-shadow: 0 5px 22px rgba(75, 0, 65, 0.035);
+
+    scroll-margin-top: 110px;
+
+    transition: 0.3s;
+}
+
+
+.privacy-card:hover {
+    border-color: #E8C5D5;
+
+    box-shadow: var(--shadow);
+}
+
+
+.privacy-number {
+    display: inline-flex;
+
+    align-items: center;
+    justify-content: center;
+
+    width: 36px;
+    height: 36px;
+
+    margin-bottom: 17px;
+
+    background: #F9E9F1;
+
+    color: var(--magenta);
+
+    border-radius: 9px;
+
+    font-size: 12px;
+
+    font-weight: 800;
+}
+
+
+.privacy-card h2 {
+    font-family: "Playfair Display", serif;
+
+    font-size: 25px;
+
+    line-height: 1.4;
+
+    color: var(--purple-dark);
+
+    margin-bottom: 18px;
+}
+
+
+.privacy-card h3 {
+    color: var(--purple);
+
+    font-size: 14px;
+
+    margin-top: 25px;
+    margin-bottom: 10px;
+}
+
+
+.privacy-card p {
+    color: var(--text);
+
+    font-size: 13px;
+
+    line-height: 1.95;
+
+    margin-bottom: 15px;
+}
+
+
+.privacy-card p:last-child {
+    margin-bottom: 0;
+}
+
+
+.privacy-card ul {
+    padding-left: 22px;
+
+    margin: 15px 0 20px;
+}
+
+
+.privacy-card li {
+    color: var(--text);
+
+    font-size: 13px;
+
+    line-height: 1.9;
+
+    padding-left: 5px;
+
+    margin-bottom: 9px;
+}
+
+
+.privacy-card li::marker {
+    color: var(--orange);
+}
+
+
+/* =========================================
+   HIGHLIGHT BOX
+========================================= */
+
+.privacy-highlight {
+    padding: 20px;
+
+    margin-top: 25px;
+
+    background: #FFF8F0;
+
+    border-left: 4px solid var(--orange);
+
+    border-radius: 8px;
+}
+
+
+.privacy-highlight strong {
+    display: block;
+
+    color: var(--purple);
+
+    font-size: 13px;
+
+    margin-bottom: 8px;
+}
+
+
+.privacy-highlight p {
+    margin: 0;
+
+    font-size: 12px;
+}
+
+
+/* =========================================
+   CONTACT CARD
+========================================= */
+
+.privacy-contact-card {
+    background: #FFFAF8;
+
+    border-color: #EED9E3;
+}
+
+
+.privacy-contact-button {
+    margin-top: 20px;
+}
+
+
+/* =========================================
+   BOTTOM NOTE
+========================================= */
+
+.privacy-bottom-note {
+    padding: 35px 20px;
+
+    text-align: center;
+
+    background: var(--purple-dark);
+
+    border-radius: 12px;
+
+    margin-top: 35px;
+}
+
+
+.privacy-bottom-note span {
+    display: block;
+
+    color: var(--white);
+
+    font-size: 24px;
+
+    font-weight: 800;
+
+    letter-spacing: 3px;
+}
+
+
+.privacy-bottom-note p {
+    color: #FFD39B;
+
+    font-size: 11px;
+
+    margin-top: 8px;
+}
+
+
+/* =========================================
+   TAMIL LANGUAGE
+========================================= */
+
+body.tamil-language .privacy-hero h1,
+body.tamil-language .privacy-card h2,
+body.tamil-language .privacy-card h3,
+body.tamil-language .privacy-card p,
+body.tamil-language .privacy-card li,
+body.tamil-language .privacy-sidebar-card h3,
+body.tamil-language .privacy-navigation a,
+body.tamil-language .privacy-bottom-note p {
+    font-family: "Noto Sans Tamil", sans-serif;
+}
+
+
+body.tamil-language .privacy-hero h1,
+body.tamil-language .privacy-card h2 {
+    line-height: 1.6;
+}
+
+
+body.tamil-language .privacy-card p,
+body.tamil-language .privacy-card li {
+    line-height: 2.1;
+}
+
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 950px) {
+
+    .privacy-layout {
+        grid-template-columns: 220px 1fr;
+
+        gap: 25px;
+    }
+
+    .privacy-card {
+        padding: 28px;
+    }
+
+}
+
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 760px) {
+
+    .privacy-hero {
+        padding: 60px 0 50px;
+    }
+
+
+    .privacy-hero h1 {
+        font-size: 40px;
+    }
+
+
+    .privacy-hero-content>p {
+        font-size: 13px;
+    }
+
+
+    .privacy-section {
+        padding: 50px 0;
+    }
+
+
+    .privacy-layout {
+        grid-template-columns: 1fr;
+
+        gap: 25px;
+    }
+
+
+    .privacy-sidebar {
+        position: static;
+    }
+
+
+    .privacy-sidebar-card {
+        padding: 20px;
+    }
+
+
+    .privacy-navigation {
+        display: grid;
+
+        grid-template-columns: repeat(2, 1fr);
+
+        gap: 5px;
+    }
+
+
+    .privacy-navigation a {
+        font-size: 10px;
+
+        padding: 9px;
+    }
+
+
+    .privacy-card {
+        padding: 25px 20px;
+
+        margin-bottom: 17px;
+    }
+
+
+    .privacy-card h2 {
+        font-size: 22px;
+    }
+
+
+    .privacy-card h3 {
+        font-size: 13px;
+    }
+
+
+    .privacy-card p,
+    .privacy-card li {
+        font-size: 12px;
+    }
+
+
+    .privacy-highlight {
+        padding: 15px;
+    }
+
+
+    .privacy-bottom-note {
+        padding: 28px 15px;
+    }
+
+}
+
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 400px) {
+
+    .privacy-hero h1 {
+        font-size: 34px;
+    }
+
+
+    .privacy-breadcrumb {
+        font-size: 10px;
+    }
+
+
+    .privacy-updated {
+        flex-wrap: wrap;
+
+        font-size: 10px;
+    }
+
+
+    .privacy-navigation {
+        grid-template-columns: 1fr;
+    }
+
+
+    .privacy-card {
+        padding: 22px 16px;
+    }
+
+
+    .privacy-card h2 {
+        font-size: 20px;
+    }
+
+}
+
+
+/* =========================================
+   ACCESSIBILITY
+========================================= */
+
+.privacy-card,
+.privacy-sidebar-card {
+    scroll-margin-top: 110px;
+}
+
+
+.privacy-navigation a:focus-visible {
+    outline: 3px solid var(--orange);
+
+    outline-offset: 3px;
+}
+
+
+/* =========================================
+   YAAVUM TERMS & CONDITIONS
+   Uses Homepage Brand Theme
+========================================= */
+
+
+/* LEGAL HERO */
+
+.legal-hero {
+    position: relative;
+    overflow: hidden;
+
+    padding: 75px 0 80px;
+
+    background-color: var(--light);
+
+    background-image:
+        radial-gradient(circle,
+            rgba(192, 24, 91, 0.10) 1.5px,
+            transparent 2px);
+
+    background-size: 28px 28px;
+}
+
+.legal-hero::after {
+    content: "✺";
+
+    position: absolute;
+    right: 8%;
+    bottom: -55px;
+
+    font-size: 200px;
+
+    color: rgba(242, 138, 36, 0.10);
+
+    pointer-events: none;
+}
+
+.legal-hero-content {
+    position: relative;
+    z-index: 2;
+}
+
+
+/* BREADCRUMB */
+
+.legal-breadcrumb {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    margin-bottom: 30px;
+
+    color: var(--text);
+    font-size: 12px;
+}
+
+.legal-breadcrumb a {
+    color: var(--magenta);
+    font-weight: 700;
+}
+
+.legal-breadcrumb span:nth-child(2) {
+    color: var(--heritage-gold);
+}
+
+
+/* EYEBROW */
+
+.legal-eyebrow {
+    display: inline-block;
+
+    color: var(--magenta);
+
+    font-size: 11px;
+    font-weight: 800;
+
+    letter-spacing: 3px;
+
+    margin-bottom: 12px;
+}
+
+
+/* HERO TITLE */
+
+.legal-hero h1 {
+    max-width: 800px;
+
+    font-family: "Playfair Display", serif;
+
+    font-size: clamp(38px, 5vw, 58px);
+
+    line-height: 1.2;
+
+    color: var(--purple-dark);
+
+    margin-bottom: 18px;
+}
+
+.legal-hero-content>p {
+    max-width: 680px;
+
+    color: var(--text);
+
+    font-size: 14px;
+
+    line-height: 1.9;
+}
+
+
+/* LEGAL META */
+
+.legal-meta {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+
+    gap: 15px;
+
+    margin-top: 27px;
+
+    color: var(--text);
+
+    font-size: 11px;
+}
+
+.legal-meta strong {
+    color: var(--purple);
+}
+
+.legal-meta-divider {
+    width: 4px;
+    height: 4px;
+
+    border-radius: 50%;
+
+    background: var(--orange);
+}
+
+
+/* =========================================
+   MAIN LEGAL SECTION
+========================================= */
+
+.legal-section {
+    padding: 75px 0 90px;
+
+    background: #FFFCFA;
+}
+
+.legal-layout {
+    display: grid;
+
+    grid-template-columns: 265px minmax(0, 1fr);
+
+    gap: 45px;
+
+    align-items: start;
+}
+
+
+/* =========================================
+   TABLE OF CONTENTS
+========================================= */
+
+.legal-sidebar {
+    position: sticky;
+    top: 110px;
+}
+
+.legal-sidebar-card {
+    background: var(--white);
+
+    border: 1px solid var(--border);
+
+    border-radius: 14px;
+
+    padding: 25px 20px;
+
+    box-shadow: 0 8px 30px rgba(75, 0, 65, 0.04);
+}
+
+.legal-sidebar-card h3 {
+    font-family: "Playfair Display", serif;
+
+    font-size: 20px;
+
+    color: var(--purple-dark);
+
+    padding-bottom: 17px;
+
+    margin-bottom: 12px;
+
+    border-bottom: 1px solid var(--border);
+}
+
+.legal-sidebar-card a {
+    display: block;
+
+    padding: 9px 10px;
+
+    margin-bottom: 3px;
+
+    border-radius: 6px;
+
+    color: var(--text);
+
+    font-size: 11px;
+
+    font-weight: 600;
+
+    line-height: 1.6;
+
+    transition: 0.3s;
+}
+
+.legal-sidebar-card a:hover {
+    color: var(--magenta);
+
+    background: #FFF2F6;
+
+    padding-left: 15px;
+}
+
+
+/* =========================================
+   LEGAL CONTENT
+========================================= */
+
+.legal-content {
+    min-width: 0;
+}
+
+.legal-card {
+    position: relative;
+
+    background: var(--white);
+
+    border: 1px solid var(--border);
+
+    border-radius: 14px;
+
+    padding: 35px 38px;
+
+    margin-bottom: 22px;
+
+    box-shadow: 0 8px 30px rgba(75, 0, 65, 0.035);
+
+    scroll-margin-top: 115px;
+
+    transition: 0.3s;
+}
+
+.legal-card:hover {
+    border-color: rgba(192, 24, 91, 0.25);
+}
+
+
+/* SECTION NUMBER */
+
+.legal-number {
+    display: inline-flex;
+
+    align-items: center;
+    justify-content: center;
+
+    width: 39px;
+    height: 39px;
+
+    border-radius: 11px;
+
+    background: linear-gradient(135deg,
+            #F9E7F1,
+            #FFF0DF);
+
+    color: var(--magenta);
+
+    font-size: 12px;
+
+    font-weight: 800;
+
+    margin-bottom: 17px;
+}
+
+
+/* SECTION HEADING */
+
+.legal-card h2 {
+    font-family: "Playfair Display", serif;
+
+    color: var(--purple-dark);
+
+    font-size: 25px;
+
+    line-height: 1.4;
+
+    margin-bottom: 18px;
+}
+
+
+/* PARAGRAPHS */
+
+.legal-card p {
+    color: var(--text);
+
+    font-size: 13px;
+
+    line-height: 2;
+
+    margin-bottom: 15px;
+}
+
+.legal-card p:last-child {
+    margin-bottom: 0;
+}
+
+
+/* LISTS */
+
+.legal-card ul {
+    padding-left: 21px;
+
+    margin: 18px 0;
+}
+
+.legal-card li {
+    color: var(--text);
+
+    font-size: 12px;
+
+    line-height: 1.9;
+
+    padding-left: 5px;
+
+    margin-bottom: 10px;
+}
+
+.legal-card li::marker {
+    color: var(--orange);
+}
+
+
+/* IMPORTANT HIGHLIGHT */
+
+.legal-highlight {
+    background: #FFF8F1;
+
+    border-left: 4px solid var(--orange);
+
+    border-radius: 8px;
+
+    padding: 20px 22px;
+
+    margin: 23px 0;
+}
+
+.legal-highlight strong {
+    display: block;
+
+    color: var(--purple);
+
+    font-size: 13px;
+
+    margin-bottom: 8px;
+}
+
+.legal-highlight p {
+    font-size: 12px;
+
+    margin-bottom: 0;
+}
+
+
+/* =========================================
+   CONTACT CARD
+========================================= */
+
+.legal-contact-card {
+    background: linear-gradient(120deg,
+            #FFF7F5,
+            #FFF9F0);
+
+    border-color: #F3DCE6;
+}
+
+.legal-contact-card h2 {
+    color: var(--purple);
+}
+
+.legal-contact-button {
+    margin-top: 20px;
+}
+
+
+/* =========================================
+   FINAL NOTE
+========================================= */
+
+.legal-final-note {
+    position: relative;
+
+    overflow: hidden;
+
+    background: var(--purple-dark);
+
+    border-radius: 15px;
+
+    padding: 35px;
+
+    text-align: center;
+
+    color: var(--white);
+
+    margin-top: 30px;
+}
+
+.legal-final-note::before {
+    content: "✺";
+
+    position: absolute;
+
+    left: -15px;
+    top: -35px;
+
+    font-size: 100px;
+
+    color: rgba(255, 255, 255, 0.07);
+}
+
+.legal-final-note::after {
+    content: "✺";
+
+    position: absolute;
+
+    right: -15px;
+    bottom: -40px;
+
+    font-size: 100px;
+
+    color: rgba(255, 255, 255, 0.07);
+}
+
+.legal-final-icon {
+    display: block;
+
+    color: var(--peach);
+
+    font-size: 25px;
+
+    margin-bottom: 12px;
+}
+
+.legal-final-note p {
+    position: relative;
+    z-index: 2;
+
+    max-width: 600px;
+
+    margin: auto auto 15px;
+
+    color: #F5DCEB;
+
+    font-size: 13px;
+
+    line-height: 1.9;
+}
+
+.legal-final-note strong {
+    position: relative;
+    z-index: 2;
+
+    color: var(--peach);
+
+    font-family: "Playfair Display", serif;
+
+    font-size: 23px;
+
+    letter-spacing: 3px;
+}
+
+
+/* =========================================
+   TAMIL LANGUAGE
+========================================= */
+
+body.tamil-language .legal-hero h1,
+body.tamil-language .legal-card h2,
+body.tamil-language .legal-sidebar-card h3 {
+    font-family: "Noto Sans Tamil", sans-serif;
+
+    line-height: 1.7;
+}
+
+body.tamil-language .legal-card p,
+body.tamil-language .legal-card li,
+body.tamil-language .legal-sidebar-card a,
+body.tamil-language .legal-hero-content>p {
+    font-family: "Noto Sans Tamil", sans-serif;
+
+    line-height: 2.1;
+}
+
+body.tamil-language .legal-meta,
+body.tamil-language .legal-breadcrumb {
+    font-family: "Noto Sans Tamil", sans-serif;
+}
+
+
+/* =========================================
+   RESPONSIVE DESIGN
+========================================= */
+
+@media (max-width: 1050px) {
+
+    .legal-layout {
+        grid-template-columns: 230px minmax(0, 1fr);
+
+        gap: 25px;
+    }
+
+    .legal-card {
+        padding: 30px;
+    }
+
+}
+
+
+@media (max-width: 760px) {
+
+    .legal-hero {
+        padding: 55px 0 60px;
+    }
+
+    .legal-hero::after {
+        font-size: 120px;
+
+        right: -20px;
+        bottom: -25px;
+    }
+
+    .legal-hero h1 {
+        font-size: 37px;
+    }
+
+    .legal-hero-content>p {
+        font-size: 12px;
+    }
+
+    .legal-meta {
+        gap: 10px;
+
+        font-size: 10px;
+    }
+
+    .legal-section {
+        padding: 45px 0 65px;
+    }
+
+    .legal-layout {
+        grid-template-columns: 1fr;
+
+        gap: 25px;
+    }
+
+    .legal-sidebar {
+        position: static;
+    }
+
+    .legal-sidebar-card {
+        padding: 20px;
+    }
+
+    .legal-sidebar-card h3 {
+        font-size: 18px;
+    }
+
+    .legal-sidebar-card a {
+        font-size: 11px;
+    }
+
+    .legal-card {
+        padding: 25px 22px;
+
+        margin-bottom: 16px;
+    }
+
+    .legal-card h2 {
+        font-size: 21px;
+    }
+
+    .legal-card p {
+        font-size: 12px;
+    }
+
+    .legal-card li {
+        font-size: 11px;
+    }
+
+    .legal-highlight {
+        padding: 17px;
+    }
+
+    .legal-final-note {
+        padding: 30px 20px;
+    }
+
+}
+
+
+@media (max-width: 400px) {
+
+    .legal-hero h1 {
+        font-size: 31px;
+    }
+
+    .legal-breadcrumb {
+        font-size: 10px;
+    }
+
+    .legal-card {
+        padding: 22px 17px;
+    }
+
+    .legal-card h2 {
+        font-size: 19px;
+    }
+
+    .legal-card p {
+        font-size: 11px;
+    }
+
+    .legal-sidebar-card {
+        padding: 16px;
+    }
+
+    .legal-meta {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .legal-meta-divider {
+        display: none;
+    }
+
+}
+
+
+/* =========================================
+   YAAVUM - VENDOR GUIDELINES
+   Page-specific stylesheet
+========================================= */
+
+
+/* HERO SECTION */
+
+.guidelines-hero {
+    position: relative;
+    overflow: hidden;
+
+    padding: 75px 0 85px;
+
+    background:
+        radial-gradient(circle,
+            rgba(192, 24, 91, 0.08) 1.5px,
+            transparent 2px);
+
+    background-size: 28px 28px;
+
+    background-color: #FFF8F5;
+}
+
+.guidelines-hero::after {
+    content: "✺";
+
+    position: absolute;
+
+    right: 8%;
+    bottom: -70px;
+
+    font-size: 260px;
+
+    color: rgba(242, 138, 36, 0.09);
+
+    pointer-events: none;
+}
+
+.guidelines-hero-content {
+    position: relative;
+    z-index: 2;
+
+    max-width: 900px;
+}
+
+
+/* BREADCRUMB */
+
+.guidelines-breadcrumb {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+
+    font-size: 12px;
+
+    color: var(--text);
+
+    margin-bottom: 35px;
+}
+
+.guidelines-breadcrumb a {
+    color: var(--magenta);
+    font-weight: 700;
+}
+
+.guidelines-breadcrumb a:hover {
+    text-decoration: underline;
+}
+
+.guidelines-breadcrumb span:last-child {
+    color: var(--purple);
+    font-weight: 700;
+}
+
+
+/* HERO TEXT */
+
+.guidelines-label {
+    display: inline-block;
+
+    color: var(--magenta);
+
+    font-size: 11px;
+    font-weight: 800;
+
+    letter-spacing: 2px;
+
+    margin-bottom: 15px;
+}
+
+.guidelines-hero h1 {
+    font-family: "Playfair Display", serif;
+
+    color: var(--purple-dark);
+
+    font-size: clamp(36px, 5vw, 55px);
+
+    line-height: 1.2;
+
+    margin-bottom: 20px;
+}
+
+.guidelines-hero-content>p {
+    max-width: 680px;
+
+    color: var(--text);
+
+    font-size: 15px;
+
+    line-height: 1.9;
+}
+
+
+/* META INFORMATION */
+
+.guidelines-meta {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+
+    margin-top: 25px;
+
+    color: var(--purple);
+
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.meta-dot {
+    width: 5px;
+    height: 5px;
+
+    border-radius: 50%;
+
+    background: var(--orange);
+}
+
+
+/* MAIN SECTION */
+
+.guidelines-section {
+    padding: 75px 0 100px;
+
+    background: #FFFFFF;
+}
+
+.guidelines-layout {
+    display: grid;
+
+    grid-template-columns: 270px minmax(0, 1fr);
+
+    align-items: start;
+
+    gap: 55px;
+}
+
+
+/* SIDEBAR */
+
+.guidelines-sidebar {
+    position: sticky;
+    top: 110px;
+}
+
+.guidelines-sidebar-card {
+    background: #FFF9F6;
+
+    border: 1px solid var(--border);
+
+    border-radius: 14px;
+
+    padding: 25px 20px;
+
+    box-shadow: 0 8px 25px rgba(75, 0, 65, 0.04);
+}
+
+.guidelines-sidebar-card h3 {
+    color: var(--purple-dark);
+
+    font-family: "Playfair Display", serif;
+
+    font-size: 19px;
+
+    margin-bottom: 18px;
+
+    padding-bottom: 15px;
+
+    border-bottom: 1px solid var(--border);
+}
+
+.guidelines-sidebar-card a {
+    display: block;
+
+    color: var(--text);
+
+    font-size: 11px;
+    font-weight: 600;
+
+    padding: 10px 9px;
+
+    border-radius: 6px;
+
+    line-height: 1.6;
+
+    transition: 0.3s;
+}
+
+.guidelines-sidebar-card a:hover,
+.guidelines-sidebar-card a.active {
+    color: var(--magenta);
+
+    background: #FCEAF2;
+
+    padding-left: 14px;
+}
+
+
+/* CONTENT */
+
+.guidelines-content {
+    min-width: 0;
+}
+
+.guideline-block {
+    position: relative;
+
+    padding: 0 0 42px;
+    margin-bottom: 42px;
+
+    border-bottom: 1px solid var(--border);
+
+    scroll-margin-top: 120px;
+}
+
+.guideline-block:last-of-type {
+    border-bottom: none;
+}
+
+
+/* SECTION NUMBER */
+
+.guideline-number {
+    display: inline-flex;
+
+    align-items: center;
+    justify-content: center;
+
+    width: 37px;
+    height: 37px;
+
+    border-radius: 10px;
+
+    background: #FCEAF2;
+
+    color: var(--magenta);
+
+    font-size: 12px;
+    font-weight: 800;
+
+    margin-bottom: 15px;
+}
+
+
+/* HEADINGS */
+
+.guideline-block h2 {
+    color: var(--purple-dark);
+
+    font-family: "Playfair Display", serif;
+
+    font-size: 27px;
+
+    line-height: 1.4;
+
+    margin-bottom: 18px;
+}
+
+.guideline-block h3 {
+    color: var(--purple);
+
+    font-size: 14px;
+    font-weight: 800;
+
+    margin: 25px 0 12px;
+}
+
+
+/* PARAGRAPHS */
+
+.guideline-block p {
+    color: var(--text);
+
+    font-size: 13px;
+
+    line-height: 2;
+
+    margin-bottom: 15px;
+}
+
+.guideline-block p:last-child {
+    margin-bottom: 0;
+}
+
+
+/* LISTS */
+
+.guideline-block ul {
+    list-style: none;
+
+    margin: 18px 0 20px;
+
+    padding: 0;
+}
+
+.guideline-block li {
+    position: relative;
+
+    padding-left: 27px;
+
+    margin-bottom: 13px;
+
+    color: var(--text);
+
+    font-size: 13px;
+
+    line-height: 1.9;
+}
+
+.guideline-block li::before {
+    content: "✓";
+
+    position: absolute;
+
+    left: 0;
+    top: 0;
+
+    color: var(--magenta);
+
+    font-weight: 800;
+
+    font-size: 14px;
+}
+
+
+/* PROHIBITED LIST */
+
+.prohibited-list li::before {
+    content: "×";
+
+    color: #D83C51;
+
+    font-size: 19px;
+
+    top: -3px;
+}
+
+
+/* HIGHLIGHT BOX */
+
+.guideline-highlight {
+    background: #FFF8F1;
+
+    border-left: 4px solid var(--orange);
+
+    border-radius: 0 10px 10px 0;
+
+    padding: 20px 22px;
+
+    margin-top: 25px;
+}
+
+.guideline-highlight strong {
+    display: block;
+
+    color: var(--purple);
+
+    font-size: 13px;
+
+    margin-bottom: 8px;
+}
+
+.guideline-highlight p {
+    margin: 0;
+
+    font-size: 12px;
+}
+
+
+/* CONTACT SECTION */
+
+.contact-guideline {
+    background: #FFF9F6;
+
+    border: 1px solid var(--border);
+
+    border-radius: 14px;
+
+    padding: 30px;
+
+    margin-top: 10px;
+}
+
+.contact-guideline h2 {
+    margin-bottom: 12px;
+}
+
+.contact-guideline .btn {
+    margin-top: 15px;
+}
+
+
+/* DISCLAIMER */
+
+.guidelines-disclaimer {
+    background: #F9F1F6;
+
+    border-radius: 12px;
+
+    padding: 22px;
+
+    margin-top: 30px;
+}
+
+.guidelines-disclaimer p {
+    color: var(--text);
+
+    font-size: 12px;
+
+    line-height: 1.8;
+}
+
+.disclaimer-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+
+    margin-top: 12px;
+
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.disclaimer-links a {
+    color: var(--magenta);
+}
+
+.disclaimer-links a:hover {
+    text-decoration: underline;
+}
+
+.disclaimer-links span {
+    color: var(--orange);
+}
+
+
+/* TAMIL TYPOGRAPHY */
+
+body.tamil-language .guidelines-hero h1,
+body.tamil-language .guideline-block h2,
+body.tamil-language .guidelines-sidebar-card h3 {
+    font-family: "Noto Sans Tamil", sans-serif;
+
+    line-height: 1.7;
+}
+
+body.tamil-language .guidelines-content p,
+body.tamil-language .guidelines-content li,
+body.tamil-language .guidelines-content h3,
+body.tamil-language .guidelines-sidebar-card a {
+    font-family: "Noto Sans Tamil", sans-serif;
+
+    line-height: 2;
+}
+
+body.tamil-language .guidelines-label {
+    font-family: "Noto Sans Tamil", sans-serif;
+
+    letter-spacing: 0;
+}
+
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 950px) {
+
+    .guidelines-layout {
+        grid-template-columns: 220px minmax(0, 1fr);
+
+        gap: 30px;
+    }
+
+    .guidelines-sidebar-card {
+        padding: 20px 15px;
+    }
+
+}
+
+
+@media (max-width: 760px) {
+
+    .guidelines-hero {
+        padding: 50px 0 60px;
+    }
+
+    .guidelines-hero h1 {
+        font-size: 36px;
+    }
+
+    .guidelines-hero-content>p {
+        font-size: 13px;
+    }
+
+    .guidelines-hero::after {
+        font-size: 130px;
+
+        right: -20px;
+        bottom: -35px;
+    }
+
+    .guidelines-section {
+        padding: 45px 0 65px;
+    }
+
+    .guidelines-layout {
+        grid-template-columns: 1fr;
+
+        gap: 35px;
+    }
+
+    .guidelines-sidebar {
+        position: static;
+    }
+
+    .guidelines-sidebar-card {
+        display: grid;
+
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+
+        gap: 4px 8px;
+    }
+
+    .guidelines-sidebar-card h3 {
+        grid-column: 1 / -1;
+    }
+
+    .guidelines-sidebar-card a {
+        font-size: 10px;
+    }
+
+    .guideline-block {
+        padding-bottom: 30px;
+        margin-bottom: 30px;
+
+        scroll-margin-top: 90px;
+    }
+
+    .guideline-block h2 {
+        font-size: 23px;
+    }
+
+    .guideline-block p,
+    .guideline-block li {
+        font-size: 12px;
+    }
+
+    .contact-guideline {
+        padding: 22px;
+    }
+
+}
+
+
+@media (max-width: 400px) {
+
+    .guidelines-hero h1 {
+        font-size: 30px;
+    }
+
+    .guidelines-breadcrumb {
+        font-size: 10px;
+    }
+
+    .guidelines-sidebar-card {
+        grid-template-columns: 1fr;
+    }
+
+    .guideline-block h2 {
+        font-size: 21px;
+    }
+
+    .guideline-highlight {
+        padding: 17px;
+    }
+
+}

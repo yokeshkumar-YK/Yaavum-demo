@@ -1,0 +1,345 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Check your YAAVUM vendor registration and verification status."
+    />
+    <title>Vendor Verification Status | YAAVUM</title>
+    <link rel="stylesheet" href="../../css/public/home.css" />
+    <link rel="stylesheet" href="../../css/public/vendor-status.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&family=Noto+Sans+Tamil:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+  </head>
+  <body>
+    <!-- Shared announcement bar -->
+    <div class="announcement-bar">
+      <p>
+        <span data-i18n="announcement"
+          >Discover trusted professionals for every celebration across Tamil
+          Nadu.</span
+        >
+        <a href="how-it-works.html" data-i18n="exploreHow"
+          >Explore how it works</a
+        >
+      </p>
+    </div>
+
+    <!-- Shared homepage navigation -->
+    <header class="navbar">
+      <div class="nav-container">
+        <a href="../../index.html" class="brand">
+          <img
+            src="../../assets/images/logo/YAAVUM_logo.jpeg"
+            alt="YAAVUM Logo"
+          />
+        </a>
+        <nav class="nav-links" id="navLinks">
+          <a href="../../index.html" data-i18n="home">Home</a>
+          <a href="events.html" data-i18n="exploreEvents">Explore Events</a>
+          <a href="services.html" data-i18n="services">Services</a>
+          <a href="vendors.html" data-i18n="findVendors">Find Vendors</a>
+          <a href="about.html" data-i18n="about">About Us</a>
+          <a href="contact.html" data-i18n="contact">Contact</a>
+          <div class="mobile-auth">
+            <a
+              href="../authentication/login.html"
+              class="login-link"
+              data-i18n="login"
+              >Login</a
+            >
+            <a
+              href="become-vendor.html"
+              class="btn btn-primary"
+              data-i18n="becomeVendor"
+              >Become a Vendor</a
+            >
+            <button
+              class="language-toggle mobile-language-toggle"
+              id="mobileLanguageToggle"
+              type="button"
+              aria-label="Change website language"
+            >
+              தமிழ்
+            </button>
+          </div>
+        </nav>
+        <div class="nav-actions">
+          <a
+            href="../authentication/login.html"
+            class="login-link desktop-login"
+            data-i18n="login"
+            >Login</a
+          >
+          <a
+            href="become-vendor.html"
+            class="btn btn-primary desktop-vendor"
+            data-i18n="becomeVendor"
+            >Become a Vendor</a
+          >
+          <button
+            class="language-toggle"
+            id="languageToggle"
+            type="button"
+            aria-label="Change website language"
+          >
+            தமிழ்
+          </button>
+          <button
+            class="menu-toggle"
+            id="menuToggle"
+            type="button"
+            aria-label="Open navigation"
+            aria-expanded="false"
+          >
+            <span></span><span></span><span></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main class="vendor-status-page">
+      <section class="status-hero">
+        <div class="container status-hero-inner">
+          <div>
+            <span class="status-eyebrow"
+              ><span></span> YAAVUM VENDOR PORTAL</span
+            >
+            <h1>Your business journey,<br /><em>one step at a time.</em></h1>
+            <p>
+              Track your vendor registration review and see what happens next.
+              We’ll keep your application status clear at every stage.
+            </p>
+          </div>
+          <div class="status-hero-mark" aria-hidden="true">
+            <i class="fa-solid fa-clipboard-check"></i
+            ><span>APPLICATION<br />TRACKER</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="status-main-section section">
+        <div class="container status-container">
+          <div class="status-heading-row">
+            <div>
+              <span class="section-label">REGISTRATION OVERVIEW</span>
+              <h2>Vendor verification <span>status</span></h2>
+            </div>
+            <a class="status-back-link" href="vendor-register.html"
+              ><i class="fa-solid fa-arrow-left"></i> Vendor registration</a
+            >
+          </div>
+
+          <article class="status-card" aria-live="polite">
+            <div class="status-card-top">
+              <div class="status-card-title">
+                <div class="status-symbol" id="statusSymbol">
+                  <i class="fa-solid fa-hourglass-half"></i>
+                </div>
+                <div>
+                  <span class="status-overline"
+                    >CURRENT APPLICATION STATUS</span
+                  >
+                  <h3 id="statusTitle">Under review</h3>
+                  <p id="statusSubtitle">
+                    Your registration has been received and is waiting for
+                    verification.
+                  </p>
+                </div>
+              </div>
+              <span class="status-badge status-badge-pending" id="statusBadge"
+                >Pending approval</span
+              >
+            </div>
+
+            <div class="application-meta">
+              <div>
+                <span>Application ID</span
+                ><strong id="applicationId">Not assigned</strong>
+              </div>
+              <div>
+                <span>Business name</span
+                ><strong id="businessName">Not available</strong>
+              </div>
+              <div>
+                <span>Submitted on</span
+                ><strong id="submittedDate">Not available</strong>
+              </div>
+            </div>
+
+            <div class="progress-heading">
+              <h4>Verification progress</h4>
+              <span id="progressLabel">2 of 4 steps</span>
+            </div>
+            <div
+              class="progress-track"
+              role="progressbar"
+              aria-label="Verification progress"
+              aria-valuemin="0"
+              aria-valuemax="100"
+              aria-valuenow="50"
+              id="progressBar"
+            >
+              <span id="progressFill"></span>
+            </div>
+
+            <div class="status-timeline" id="statusTimeline">
+              <div class="timeline-step is-complete">
+                <span class="timeline-marker"
+                  ><i class="fa-solid fa-check"></i
+                ></span>
+                <div>
+                  <strong>Registration submitted</strong>
+                  <p>Your business information has been received.</p>
+                </div>
+              </div>
+              <div class="timeline-step is-current">
+                <span class="timeline-marker"
+                  ><i class="fa-solid fa-clock"></i
+                ></span>
+                <div>
+                  <strong>Application review</strong>
+                  <p>The YAAVUM team is checking your submitted details.</p>
+                </div>
+              </div>
+              <div class="timeline-step">
+                <span class="timeline-marker"
+                  ><i class="fa-regular fa-circle"></i
+                ></span>
+                <div>
+                  <strong>Verification decision</strong>
+                  <p>We’ll update your status after the review is complete.</p>
+                </div>
+              </div>
+              <div class="timeline-step">
+                <span class="timeline-marker"
+                  ><i class="fa-regular fa-circle"></i
+                ></span>
+                <div>
+                  <strong>Vendor profile activation</strong>
+                  <p>Once approved, your vendor profile can be activated.</p>
+                </div>
+              </div>
+            </div>
+
+            <div
+              class="status-message status-message-pending"
+              id="statusMessage"
+            >
+              <i class="fa-solid fa-circle-info"></i>
+              <div>
+                <strong>What happens next?</strong>
+                <p>
+                  Please allow the YAAVUM team time to review your registration.
+                  You may be contacted if additional information is required.
+                </p>
+              </div>
+            </div>
+
+            <div class="status-actions" id="statusActions">
+              <a href="contact.html" class="btn btn-primary"
+                >Contact support <i class="fa-solid fa-arrow-right"></i
+              ></a>
+              <a href="vendor-register.html" class="status-secondary-link"
+                >Review registration details</a
+              >
+            </div>
+          </article>
+
+          <div class="status-help-grid">
+            <article class="status-help-card">
+              <span><i class="fa-solid fa-file-circle-check"></i></span>
+              <div>
+                <h3>Keep your details ready</h3>
+                <p>
+                  Our team may contact you to clarify business information or
+                  request supporting documents.
+                </p>
+              </div>
+            </article>
+            <article class="status-help-card">
+              <span><i class="fa-solid fa-envelope"></i></span>
+              <div>
+                <h3>Watch your inbox</h3>
+                <p>
+                  Check the email address and phone number shared during
+                  registration for status updates.
+                </p>
+              </div>
+            </article>
+          </div>
+          <p class="status-disclaimer">
+            This page displays the application status made available by YAAVUM.
+            Status updates require a connected registration database or
+            verification system.
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <!-- Shared homepage footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <img
+              src="../../assets/images/logo/YAAVUM_logo.jpeg"
+              alt="YAAVUM Logo"
+            />
+            <p data-i18n="footerDescription">
+              Every Celebration Finds Its Experts. Connecting customers with
+              independent event professionals across Tamil Nadu.
+            </p>
+          </div>
+          <div class="footer-column">
+            <h3 data-i18n="footerExplore">Explore</h3>
+            <a href="events.html" data-i18n="exploreEvents">Events</a
+            ><a href="services.html" data-i18n="services">Services</a
+            ><a href="vendors.html" data-i18n="findVendors">Find Vendors</a
+            ><a href="how-it-works.html" data-i18n="exploreHow">How It Works</a>
+          </div>
+          <div class="footer-column">
+            <h3 data-i18n="footerCompany">Company</h3>
+            <a href="about.html" data-i18n="about">About Us</a
+            ><a href="contact.html" data-i18n="contact">Contact Us</a
+            ><a href="faq.html" data-i18n="helpFaq">Help & FAQ</a
+            ><a href="become-vendor.html" data-i18n="becomeVendor"
+              >Become a Vendor</a
+            >
+          </div>
+          <div class="footer-column">
+            <h3 data-i18n="footerLegal">Legal</h3>
+            <a href="../legal/privacy.html" data-i18n="privacy"
+              >Privacy Policy</a
+            ><a href="../legal/terms.html" data-i18n="terms"
+              >Terms & Conditions</a
+            ><a href="../legal/vendor-guidelines.html" data-i18n="guidelines"
+              >Vendor Guidelines</a
+            >
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>
+            © <span id="currentYear"></span> YAAVUM.
+            <span data-i18n="allRights">All rights reserved.</span>
+          </p>
+          <p data-i18n="footerTagline">Every Celebration Finds Its Experts.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="../../js/common/navbar.js"></script>
+    <script src="../../js/common/footer.js"></script>
+    <script src="../../js/public/vendor-status.js"></script>
+  </body>
+</html>

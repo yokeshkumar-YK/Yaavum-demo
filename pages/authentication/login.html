@@ -1,0 +1,303 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Login to your YAAVUM account and connect with trusted celebration professionals across Tamil Nadu."
+    />
+    <title>Login | YAAVUM</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&family=Noto+Sans+Tamil:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Reuses the homepage stylesheet for the exact same navbar, footer, colours and typography. -->
+    <link rel="stylesheet" href="../../css/authentication/auth.css" />
+  </head>
+
+  <body>
+    <!-- ANNOUNCEMENT BAR -->
+    <div class="announcement-bar">
+      <p>
+        <span data-i18n="announcement">
+          Discover trusted professionals for every celebration across Tamil
+          Nadu.
+        </span>
+        <a href="../public/how-it-works.html" data-i18n="exploreHow">
+          Explore how it works
+        </a>
+      </p>
+    </div>
+
+    <!-- NAVIGATION BAR: same structure and styling as homepage -->
+    <header class="navbar">
+      <div class="nav-container">
+        <a href="../../index.html" class="brand">
+          <img
+            src="../../assets/images/logo/YAAVUM_logo.jpeg"
+            alt="YAAVUM Logo"
+          />
+        </a>
+
+        <nav class="nav-links" id="navLinks">
+          <a href="../../index.html" data-i18n="home">Home</a>
+          <a href="../public/events.html" data-i18n="exploreEvents"
+            >Explore Events</a
+          >
+          <a href="../public/services.html" data-i18n="services">Services</a>
+          <a href="../public/vendors.html" data-i18n="findVendors"
+            >Find Vendors</a
+          >
+          <a href="../public/about.html" data-i18n="about">About Us</a>
+          <a href="../public/contact.html" data-i18n="contact">Contact</a>
+
+          <div class="mobile-auth">
+            <a href="login.html" class="login-link">Login</a>
+            <a href="register.html" class="btn btn-primary">Register</a>
+            <a
+              href="../public/become-vendor.html"
+              class="btn btn-primary"
+              data-i18n="becomeVendor"
+              >Become a Vendor</a
+            >
+            <button
+              class="language-toggle mobile-language-toggle"
+              id="mobileLanguageToggle"
+              type="button"
+              aria-label="Change website language"
+            >
+              தமிழ்
+            </button>
+          </div>
+        </nav>
+
+        <div class="nav-actions">
+          <a href="login.html" class="login-link desktop-login">Login</a>
+          <a href="register.html" class="btn btn-primary desktop-register"
+            >Register</a
+          >
+          <a
+            href="../public/become-vendor.html"
+            class="btn btn-primary desktop-vendor"
+            data-i18n="becomeVendor"
+            >Become a Vendor</a
+          >
+
+          <button
+            class="language-toggle"
+            id="languageToggle"
+            type="button"
+            aria-label="Change website language"
+          >
+            தமிழ்
+          </button>
+
+          <button
+            class="menu-toggle"
+            id="menuToggle"
+            type="button"
+            aria-label="Open navigation"
+            aria-expanded="false"
+          >
+            <span></span><span></span><span></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="auth-section">
+        <div class="auth-decoration auth-decoration-one"></div>
+        <div class="auth-decoration auth-decoration-two"></div>
+
+        <div class="auth-container">
+          <div class="auth-intro">
+            <span class="auth-eyebrow">WELCOME BACK TO YAAVUM</span>
+            <h1>
+              Your celebrations<br />begin <span>with the right people.</span>
+            </h1>
+            <p>
+              Sign in to discover trusted professionals, manage your enquiries
+              and keep every celebration organised.
+            </p>
+
+            <div class="auth-trust-points">
+              <div class="auth-trust-item">
+                <span class="trust-check">✓</span>
+                <span>Connect with independent professionals</span>
+              </div>
+              <div class="auth-trust-item">
+                <span class="trust-check">✓</span>
+                <span>Manage your bookings and enquiries</span>
+              </div>
+              <div class="auth-trust-item">
+                <span class="trust-check">✓</span>
+                <span>Explore services across Tamil Nadu</span>
+              </div>
+            </div>
+
+            <p class="auth-tamil" lang="ta">
+              ஒவ்வொரு கொண்டாட்டத்திற்கும் சரியான நிபுணர்கள்.
+            </p>
+          </div>
+
+          <div class="auth-card">
+            <div class="auth-card-heading">
+              <span class="section-label">YOUR YAAVUM ACCOUNT</span>
+              <h2>Login to your account</h2>
+              <p>Enter your registered details to continue.</p>
+            </div>
+
+            <form id="loginForm" class="auth-form" novalidate>
+              <div class="form-group">
+                <label for="accountType">Login as</label>
+                <select id="accountType" name="accountType" required>
+                  <option value="customer">Customer</option>
+                  <option value="vendor">Vendor</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="email">Email address</label>
+                <input
+                  type="email"
+                  id="email"
+                  name="email"
+                  placeholder="Enter your registered email"
+                  autocomplete="email"
+                  required
+                />
+                <small class="field-error" id="emailError"></small>
+              </div>
+
+              <div class="form-group">
+                <label for="password">Password</label>
+                <div class="password-wrapper">
+                  <input
+                    type="password"
+                    id="password"
+                    name="password"
+                    placeholder="Enter your password"
+                    autocomplete="current-password"
+                    required
+                    minlength="6"
+                  />
+                  <button
+                    class="password-toggle"
+                    id="passwordToggle"
+                    type="button"
+                    aria-label="Show password"
+                  >
+                    Show
+                  </button>
+                </div>
+                <small class="field-error" id="passwordError"></small>
+              </div>
+
+              <div class="auth-form-options">
+                <label class="remember-option">
+                  <input type="checkbox" id="rememberMe" name="rememberMe" />
+                  <span>Remember me</span>
+                </label>
+                <a href="forgot-password.html" class="forgot-link"
+                  >Forgot password?</a
+                >
+              </div>
+
+              <button type="submit" class="btn btn-primary auth-submit">
+                Login to YAAVUM <span aria-hidden="true">→</span>
+              </button>
+
+              <p
+                class="form-message"
+                id="formMessage"
+                role="status"
+                aria-live="polite"
+              ></p>
+            </form>
+
+            <div class="auth-divider"><span>New to YAAVUM?</span></div>
+
+            <p class="register-prompt">
+              Don't have an account?
+              <a href="register.html">Create an account</a>
+            </p>
+
+            <p class="vendor-prompt">
+              Are you an event professional?
+              <a href="../public/become-vendor.html">Join as a vendor</a>
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER: same structure and styling as homepage -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <img
+              src="../../assets/images/logo/YAAVUM_logo.jpeg"
+              alt="YAAVUM Logo"
+            />
+            <p data-i18n="footerDescription">
+              Every Celebration Finds Its Experts. Connecting customers with
+              independent event professionals across Tamil Nadu.
+            </p>
+          </div>
+
+          <div class="footer-column">
+            <h3 data-i18n="footerExplore">Explore</h3>
+            <a href="../public/events.html" data-i18n="exploreEvents">Events</a>
+            <a href="../public/services.html" data-i18n="services">Services</a>
+            <a href="../public/vendors.html" data-i18n="findVendors"
+              >Find Vendors</a
+            >
+            <a href="../public/how-it-works.html" data-i18n="exploreHow"
+              >How It Works</a
+            >
+          </div>
+
+          <div class="footer-column">
+            <h3 data-i18n="footerCompany">Company</h3>
+            <a href="../public/about.html" data-i18n="about">About Us</a>
+            <a href="../public/contact.html" data-i18n="contact">Contact Us</a>
+            <a href="../public/faq.html" data-i18n="helpFaq">Help &amp; FAQ</a>
+            <a href="../public/become-vendor.html" data-i18n="becomeVendor"
+              >Become a Vendor</a
+            >
+          </div>
+
+          <div class="footer-column">
+            <h3 data-i18n="footerLegal">Legal</h3>
+            <a href="../legal/privacy.html" data-i18n="privacy"
+              >Privacy Policy</a
+            >
+            <a href="../legal/terms.html" data-i18n="terms"
+              >Terms &amp; Conditions</a
+            >
+            <a href="../legal/vendor-guidelines.html" data-i18n="guidelines"
+              >Vendor Guidelines</a
+            >
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p>
+            © <span id="currentYear"></span> YAAVUM.
+            <span data-i18n="allRights">All rights reserved.</span>
+          </p>
+          <p data-i18n="footerTagline">Every Celebration Finds Its Experts.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="../../js/authentication/auth.js"></script>
+  </body>
+</html>

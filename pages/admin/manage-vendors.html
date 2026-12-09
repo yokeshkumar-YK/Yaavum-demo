@@ -1,0 +1,409 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manage Vendors | YAAVUM Admin</title>
+
+    <link rel="stylesheet" href="../../css/admin/admin-dashboard.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<div class="dashboard-shell">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar" id="sidebar">
+
+        <div class="brand">
+            <div class="brand-mark">Y</div>
+            <div class="brand-copy">
+                <strong>YAAVUM</strong>
+                <small>ADMINISTRATION</small>
+            </div>
+        </div>
+
+        <div class="sidebar-label">MAIN MENU</div>
+
+        <nav class="side-nav">
+
+            <a href="admin-dashboard.html" class="nav-link">
+                <span>▦</span> Dashboard
+            </a>
+
+            <a href="manage-vendors.html" class="nav-link active">
+                <span>♙</span> Manage Vendors
+                <span class="nav-count" id="sidebarPending">0</span>
+            </a>
+
+            <a href="manage-customers.html" class="nav-link">
+                <span>♧</span> Manage Customers
+            </a>
+
+            <a href="manage-events.html" class="nav-link">
+                <span>◇</span> Manage Events
+            </a>
+
+            <a href="admin-services.html" class="nav-link">
+                <span>▤</span> Manage Services
+            </a>
+
+            <a href="admin-enquiries.html" class="nav-link">
+                <span>✉</span> Enquiries
+            </a>
+
+            <a href="admin-bookings.html" class="nav-link">
+                <span>▣</span> Bookings
+            </a>
+
+            <a href="manage-reviews.html" class="nav-link">
+                <span>☆</span> Reviews
+            </a>
+
+            <a href="admin-reports.html" class="nav-link">
+                <span>▥</span> Reports
+            </a>
+
+            <a href="admin-settings.html" class="nav-link">
+                <span>⚙</span> Settings
+            </a>
+
+        </nav>
+
+        <div class="sidebar-bottom">
+
+            <div class="sidebar-help">
+                <div class="help-icon">?</div>
+                <div>
+                    <strong>Need Assistance?</strong>
+                    <small>Contact technical support</small>
+                </div>
+            </div>
+
+            <div class="sidebar-user">
+                <div class="avatar avatar-gold">AD</div>
+                <div class="user-meta">
+                    <strong>Administrator</strong>
+                    <small>Super Admin</small>
+                </div>
+            </div>
+
+        </div>
+
+    </aside>
+
+    <div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+
+        <!-- TOPBAR -->
+        <header class="topbar">
+
+            <div class="topbar-left">
+
+                <button class="icon-button menu-toggle" id="menuToggle"
+                    aria-label="Open navigation">☰</button>
+
+                <div class="breadcrumb">
+                    <span>Admin</span>
+                    <span>/</span>
+                    <strong>Manage Vendors</strong>
+                </div>
+
+            </div>
+
+            <div class="topbar-actions">
+
+                <div class="search-box">
+                    <span>⌕</span>
+                    <input type="search" id="globalSearch"
+                        placeholder="Search vendors...">
+                </div>
+
+                <button class="icon-button notification-button"
+                    aria-label="Notifications">
+                    ♧
+                    <span class="notification-dot"></span>
+                </button>
+
+                <div class="topbar-divider"></div>
+
+                <div class="top-user">
+                    <div class="avatar avatar-teal">AD</div>
+                    <div>
+                        <strong>Administrator</strong>
+                        <small>Super Admin</small>
+                    </div>
+                </div>
+
+            </div>
+
+        </header>
+
+        <!-- PAGE CONTENT -->
+        <section class="page-content vendor-page">
+
+            <!-- PAGE HEADING -->
+            <div class="welcome-row">
+
+                <div>
+                    <div class="eyebrow">
+                        <span class="live-dot"></span>
+                        VENDOR MANAGEMENT
+                    </div>
+
+                    <h1>Manage Vendors <span class="wave">✦</span></h1>
+
+                    <p>
+                        Review applications, manage vendor accounts and
+                        monitor verification status.
+                    </p>
+                </div>
+
+                <div class="welcome-actions">
+                    <button class="primary-button" id="exportVendors">
+                        ↓ Export Vendors
+                    </button>
+                </div>
+
+            </div>
+
+            <!-- STATISTICS -->
+            <div class="stat-grid vendor-stats">
+
+                <div class="glass-card stat-card">
+                    <div class="stat-top">
+                        <div class="stat-icon icon-teal">♙</div>
+                    </div>
+                    <p class="stat-label">Total Vendors</p>
+                    <div class="stat-value" id="totalVendors">0</div>
+                    <div class="stat-foot">All registered vendors</div>
+                </div>
+
+                <div class="glass-card stat-card">
+                    <div class="stat-top">
+                        <div class="stat-icon icon-gold">✓</div>
+                    </div>
+                    <p class="stat-label">Approved Vendors</p>
+                    <div class="stat-value" id="approvedVendors">0</div>
+                    <div class="stat-foot">Verified vendor accounts</div>
+                </div>
+
+                <div class="glass-card stat-card">
+                    <div class="stat-top">
+                        <div class="stat-icon icon-blue">◷</div>
+                    </div>
+                    <p class="stat-label">Pending Applications</p>
+                    <div class="stat-value" id="pendingVendors">0</div>
+                    <div class="stat-foot">Waiting for review</div>
+                </div>
+
+                <div class="glass-card stat-card">
+                    <div class="stat-top">
+                        <div class="stat-icon icon-purple">⊘</div>
+                    </div>
+                    <p class="stat-label">Rejected Applications</p>
+                    <div class="stat-value" id="rejectedVendors">0</div>
+                    <div class="stat-foot">Applications not approved</div>
+                </div>
+
+            </div>
+
+            <!-- VENDOR MANAGEMENT TABLE -->
+            <div class="glass-card panel vendor-management-panel">
+
+                <div class="panel-heading vendor-panel-heading">
+
+                    <div>
+                        <div class="eyebrow">VENDOR DIRECTORY</div>
+                        <h2>Registered Vendors</h2>
+                        <p>Manage and review all vendor accounts.</p>
+                    </div>
+
+                    <span class="vendor-record-count" id="recordCount">
+                        0 vendors
+                    </span>
+
+                </div>
+
+                <!-- FILTERS -->
+                <div class="vendor-filters">
+
+                    <div class="vendor-search">
+                        <span>⌕</span>
+                        <input type="search" id="vendorSearch"
+                            placeholder="Search name, ID, email or phone...">
+                    </div>
+
+                    <select id="categoryFilter">
+                        <option value="all">All Categories</option>
+                        <option value="Photography">Photography</option>
+                        <option value="Catering">Catering</option>
+                        <option value="Decoration">Decoration</option>
+                        <option value="Music & Entertainment">Music & Entertainment</option>
+                        <option value="Venue">Venue</option>
+                        <option value="Makeup & Beauty">Makeup & Beauty</option>
+                    </select>
+
+                    <select id="statusFilter">
+                        <option value="all">All Status</option>
+                        <option value="Pending">Pending</option>
+                        <option value="Approved">Approved</option>
+                        <option value="Rejected">Rejected</option>
+                        <option value="Suspended">Suspended</option>
+                    </select>
+
+                    <button class="secondary-button vendor-reset"
+                        id="resetFilters">
+                        ↻ Reset
+                    </button>
+
+                </div>
+
+                <!-- TABLE -->
+                <div class="vendor-table-wrap">
+
+                    <table class="vendor-table">
+
+                        <thead>
+                            <tr>
+                                <th>VENDOR</th>
+                                <th>VENDOR ID</th>
+                                <th>CATEGORY</th>
+                                <th>LOCATION</th>
+                                <th>REGISTERED</th>
+                                <th>STATUS</th>
+                                <th>ACTIONS</th>
+                            </tr>
+                        </thead>
+
+                        <tbody id="vendorTableBody">
+                            <!-- JavaScript renders vendor records here -->
+                        </tbody>
+
+                    </table>
+
+                    <div class="vendor-empty" id="emptyState" hidden>
+                        <div>⌕</div>
+                        <h3>No vendors found</h3>
+                        <p>Try changing your search or filter options.</p>
+                    </div>
+
+                </div>
+
+                <!-- TABLE FOOTER -->
+                <div class="vendor-table-footer">
+                    <span id="paginationInfo">Showing 0 vendors</span>
+
+                    <div class="vendor-pagination">
+                        <button id="prevPage" disabled>← Previous</button>
+                        <span id="pageNumber">1 / 1</span>
+                        <button id="nextPage" disabled>Next →</button>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- VERIFICATION INFORMATION -->
+            <div class="glass-card panel verification-panel">
+
+                <div class="panel-heading">
+                    <div>
+                        <div class="eyebrow">ADMINISTRATOR GUIDE</div>
+                        <h2>Vendor Verification Process</h2>
+                        <p>Recommended steps before approving a vendor.</p>
+                    </div>
+                </div>
+
+                <div class="verification-steps">
+
+                    <div class="verification-step">
+                        <span>01</span>
+                        <div>
+                            <strong>Review Application</strong>
+                            <small>Check vendor business information and contact details.</small>
+                        </div>
+                    </div>
+
+                    <div class="verification-step">
+                        <span>02</span>
+                        <div>
+                            <strong>Verify Documents</strong>
+                            <small>Check submitted identity and business documents.</small>
+                        </div>
+                    </div>
+
+                    <div class="verification-step">
+                        <span>03</span>
+                        <div>
+                            <strong>Approve or Reject</strong>
+                            <small>Make the verification decision after reviewing the application.</small>
+                        </div>
+                    </div>
+
+                    <div class="verification-step">
+                        <span>04</span>
+                        <div>
+                            <strong>Monitor Account</strong>
+                            <small>Track vendor activity and account status.</small>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <footer class="page-footer">
+                <span>© 2026 YAAVUM. All rights reserved.</span>
+                <span>
+                    <i class="footer-status"></i>
+                    Admin Panel
+                </span>
+            </footer>
+
+        </section>
+
+    </main>
+
+</div>
+
+<!-- VENDOR DETAILS MODAL -->
+<div class="vendor-modal-overlay" id="vendorModal" hidden>
+
+    <div class="vendor-modal">
+
+        <div class="vendor-modal-header">
+            <div>
+                <div class="eyebrow">VENDOR INFORMATION</div>
+                <h2 id="modalVendorName">Vendor Details</h2>
+            </div>
+
+            <button class="icon-button" id="closeVendorModal"
+                aria-label="Close">✕</button>
+        </div>
+
+        <div id="vendorModalContent"></div>
+
+        <div class="vendor-modal-actions">
+            <button class="secondary-button" id="closeModalButton">
+                Close
+            </button>
+        </div>
+
+    </div>
+
+</div>
+
+<!-- NOTIFICATION -->
+<div class="toast" id="vendorToast" role="status"></div>
+
+<script src="../../js/admin/vendors.js"></script>
+
+</body>
+</html>

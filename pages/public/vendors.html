@@ -1,0 +1,462 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Find Vendors | YAAVUM</title>
+
+    <meta
+      name="description"
+      content="Discover trusted event professionals and service providers across Tamil Nadu with YAAVUM."
+    />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&family=Noto+Sans+Tamil:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Shared homepage styles -->
+    <link rel="stylesheet" href="../../css/public/home.css" />
+
+    <!-- Vendors page styles -->
+    <link rel="stylesheet" href="../../css/public/vendors.css" />
+  </head>
+
+  <body>
+    <!-- =====================================
+         ANNOUNCEMENT BAR
+    ====================================== -->
+    <div class="announcement-bar">
+      <p>
+        <span data-i18n="announcement">
+          Discover trusted professionals for every celebration across Tamil
+          Nadu.
+        </span>
+
+        <a href="how-it-works.html" data-i18n="exploreHow">
+          Explore how it works
+        </a>
+      </p>
+    </div>
+
+    <!-- =====================================
+         HOMEPAGE-MATCHING NAVIGATION
+    ====================================== -->
+    <header class="navbar">
+      <div class="nav-container">
+        <a href="../../index.html" class="brand">
+          <img
+            src="../../assets/images/logo/YAAVUM_logo.jpeg"
+            alt="YAAVUM Logo"
+          />
+        </a>
+
+        <nav class="nav-links" id="navLinks">
+          <a href="../../index.html" data-i18n="home">Home</a>
+
+          <a href="events.html" data-i18n="exploreEvents"> Explore Events </a>
+
+          <a href="services.html" data-i18n="services">Services</a>
+
+          <a href="vendors.html" class="active" data-i18n="findVendors">
+            Find Vendors
+          </a>
+
+          <a href="about.html" data-i18n="about">About Us</a>
+
+          <a href="contact.html" data-i18n="contact">Contact</a>
+
+          <!-- MOBILE AUTHENTICATION -->
+          <div class="mobile-auth">
+            <a href="../authentication/login.html" class="login-link">
+              Login
+            </a>
+
+            <a href="../authentication/register.html" class="btn btn-primary">
+              Register
+            </a>
+
+            <a
+              href="become-vendor.html"
+              class="btn btn-primary"
+              data-i18n="becomeVendor"
+            >
+              Become a Vendor
+            </a>
+
+            <button
+              class="language-toggle mobile-language-toggle"
+              id="mobileLanguageToggle"
+              type="button"
+              aria-label="Change website language"
+            >
+              தமிழ்
+            </button>
+          </div>
+        </nav>
+
+        <div class="nav-actions">
+          <a
+            href="../authentication/login.html"
+            class="login-link desktop-login"
+          >
+            Login
+          </a>
+
+          <a
+            href="../authentication/register.html"
+            class="btn btn-primary desktop-register"
+          >
+            Register
+          </a>
+
+          <a
+            href="become-vendor.html"
+            class="btn btn-primary desktop-vendor"
+            data-i18n="becomeVendor"
+          >
+            Become a Vendor
+          </a>
+
+          <button
+            class="language-toggle"
+            id="languageToggle"
+            type="button"
+            aria-label="Change website language"
+          >
+            தமிழ்
+          </button>
+
+          <button
+            class="menu-toggle"
+            id="menuToggle"
+            type="button"
+            aria-label="Open navigation"
+            aria-expanded="false"
+          >
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <!-- ================= HERO SECTION ================= -->
+      <section class="vendors-hero">
+        <div class="vendors-hero-overlay"></div>
+
+        <div class="vendors-hero-content">
+          <span class="vendors-eyebrow">THE YAAVUM DIRECTORY</span>
+
+          <h1>
+            Find the right people
+            <span>for every occasion.</span>
+          </h1>
+
+          <p>
+            Discover trusted local professionals and service providers for
+            celebrations, ceremonies and meaningful moments across Tamil Nadu.
+          </p>
+
+          <form class="vendors-search" id="searchForm">
+            <div class="search-input-wrapper">
+              <span class="search-icon">⌕</span>
+
+              <input
+                type="search"
+                id="searchInput"
+                placeholder="Search vendors, services or categories..."
+                autocomplete="off"
+              />
+            </div>
+
+            <div class="search-location-wrapper">
+              <span>⌖</span>
+
+              <select id="locationFilter">
+                <option value="all">All Tamil Nadu Districts</option>
+              </select>
+            </div>
+
+            <button type="submit" class="vendors-search-btn">
+              Search <span>→</span>
+            </button>
+          </form>
+
+          <div class="vendors-hero-points">
+            <span>✓ Local professionals</span>
+            <span>✓ Compare your choices</span>
+            <span>✓ Connect directly</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= DIRECTORY ================= -->
+      <section class="vendors-directory section-container">
+        <div class="vendors-heading">
+          <div>
+            <span class="vendors-section-label">EXPLORE OUR DIRECTORY</span>
+
+            <h2>Vendors for <span>every need.</span></h2>
+
+            <p>
+              Browse categories, compare service providers and discover
+              professionals near your location.
+            </p>
+          </div>
+
+          <div class="vendors-result-count" id="resultCount">
+            Loading vendors...
+          </div>
+        </div>
+
+        <div class="vendors-layout">
+          <!-- ================= SIDEBAR ================= -->
+          <aside class="vendors-sidebar" id="vendorsSidebar">
+            <div class="sidebar-heading">
+              <h3>Filters</h3>
+
+              <button type="button" id="clearFilters" class="clear-filter-btn">
+                Clear all
+              </button>
+            </div>
+
+            <div class="filter-section">
+              <h4>Categories</h4>
+
+              <button
+                class="category-option selected"
+                data-category="all"
+                type="button"
+              >
+                <span>All vendors</span>
+                <b id="allCount">0</b>
+              </button>
+
+              <div id="categoryList"></div>
+            </div>
+
+            <div class="filter-section">
+              <h4>Price range</h4>
+
+              <div class="price-inputs">
+                <div>
+                  <label for="minPrice">Minimum</label>
+                  <input
+                    type="number"
+                    id="minPrice"
+                    placeholder="₹ Min"
+                    min="0"
+                  />
+                </div>
+
+                <div>
+                  <label for="maxPrice">Maximum</label>
+                  <input
+                    type="number"
+                    id="maxPrice"
+                    placeholder="₹ Max"
+                    min="0"
+                  />
+                </div>
+              </div>
+
+              <button type="button" id="applyPrice" class="apply-filter-btn">
+                Apply price
+              </button>
+            </div>
+
+            <div class="filter-section">
+              <h4>Minimum rating</h4>
+
+              <select id="ratingFilter" class="sidebar-select">
+                <option value="0">All ratings</option>
+                <option value="4">4.0+ stars</option>
+                <option value="4.5">4.5+ stars</option>
+                <option value="4.8">4.8+ stars</option>
+              </select>
+            </div>
+
+            <div class="filter-section">
+              <label class="verified-filter">
+                <input type="checkbox" id="verifiedFilter" />
+                <span>Verified vendors only</span>
+              </label>
+            </div>
+          </aside>
+
+          <!-- ================= RESULTS ================= -->
+          <div class="vendors-results">
+            <div class="vendors-toolbar">
+              <div class="active-filter" id="activeFilter">All vendors</div>
+
+              <div class="toolbar-controls">
+                <label class="sort-label">
+                  Sort by
+
+                  <select id="sortSelect">
+                    <option value="recommended">Recommended</option>
+                    <option value="rating">Highest rated</option>
+                    <option value="reviews">Most reviewed</option>
+                    <option value="price-low">Price: Low to High</option>
+                    <option value="price-high">Price: High to Low</option>
+                    <option value="name">Name: A to Z</option>
+                  </select>
+                </label>
+
+                <button
+                  type="button"
+                  class="mobile-filter-btn"
+                  id="mobileFilter"
+                >
+                  ☷ Filters
+                </button>
+              </div>
+            </div>
+
+            <div class="quick-categories" id="quickCategories"></div>
+
+            <div class="vendors-grid" id="vendorsGrid"></div>
+
+            <div class="vendors-empty-state" id="emptyState" hidden>
+              <div class="empty-icon">⌕</div>
+
+              <h3>No vendors found</h3>
+
+              <p>
+                We couldn't find vendors matching your filters. Try changing
+                your search criteria.
+              </p>
+
+              <button type="button" id="resetSearch" class="vendors-search-btn">
+                Reset filters
+              </button>
+            </div>
+
+            <div class="load-more-container">
+              <button type="button" class="load-more-btn" id="loadMore">
+                Load more vendors <span>↓</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= VENDOR CTA ================= -->
+      <section class="vendors-cta">
+        <div class="vendors-cta-content">
+          <div>
+            <span class="vendors-section-label">GROW WITH YAAVUM</span>
+
+            <h2>Are you a service provider?</h2>
+
+            <p>
+              Showcase your business, reach more customers and connect directly
+              with people planning their next occasion.
+            </p>
+          </div>
+
+          <a href="become-vendor.html" class="vendors-cta-button">
+            List your business <span>→</span>
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <!-- =====================================
+         HOMEPAGE-MATCHING FOOTER
+    ====================================== -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <a href="../../index.html" class="brand">
+              <img
+                src="../../assets/images/logo/YAAVUM_logo.jpeg"
+                alt="YAAVUM Logo"
+              />
+            </a>
+
+            <p data-i18n="footerDescription">
+              Every Celebration Finds Its Experts. Connecting customers with
+              independent event professionals across Tamil Nadu.
+            </p>
+          </div>
+
+          <div class="footer-column">
+            <h3 data-i18n="footerExplore">Explore</h3>
+
+            <a href="events.html" data-i18n="exploreEvents">Events</a>
+            <a href="services.html" data-i18n="services">Services</a>
+            <a href="vendors.html" data-i18n="findVendors">Find Vendors</a>
+            <a href="how-it-works.html" data-i18n="exploreHow">
+              How It Works
+            </a>
+          </div>
+
+          <div class="footer-column">
+            <h3 data-i18n="footerCompany">Company</h3>
+
+            <a href="about.html" data-i18n="about">About Us</a>
+            <a href="contact.html" data-i18n="contact">Contact Us</a>
+            <a href="faq.html" data-i18n="helpFaq">Help &amp; FAQ</a>
+            <a href="become-vendor.html" data-i18n="becomeVendor">
+              Become a Vendor
+            </a>
+          </div>
+
+          <div class="footer-column">
+            <h3 data-i18n="footerLegal">Legal</h3>
+
+            <a href="../legal/privacy.html" data-i18n="privacy">
+              Privacy Policy
+            </a>
+            <a href="../legal/terms.html" data-i18n="terms">
+              Terms &amp; Conditions
+            </a>
+            <a href="../legal/vendor-guidelines.html" data-i18n="guidelines">
+              Vendor Guidelines
+            </a>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p>
+            © <span id="currentYear"></span> YAAVUM.
+            <span data-i18n="allRights">All rights reserved.</span>
+          </p>
+
+          <p data-i18n="footerTagline">Every Celebration Finds Its Experts.</p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- ================= VENDOR DETAILS MODAL ================= -->
+    <div class="vendor-modal" id="vendorModal" aria-hidden="true">
+      <div class="vendor-modal-backdrop" data-close></div>
+
+      <div
+        class="vendor-modal-card"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="modalTitle"
+      >
+        <button type="button" class="modal-close" data-close aria-label="Close">
+          ×
+        </button>
+
+        <div id="modalContent"></div>
+      </div>
+    </div>
+
+    <!-- ================= SCRIPTS ================= -->
+    <script src="../../data/vendors.js"></script>
+    <script src="../../js/public/vendors.js"></script>
+  </body>
+</html>

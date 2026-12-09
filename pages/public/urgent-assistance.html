@@ -1,0 +1,643 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#65005B" />
+
+    <meta
+      name="description"
+      content="Request urgent event and funeral assistance from YAAVUM. Get support for important arrangements across Tamil Nadu."
+    />
+
+    <title>Urgent Assistance | YAAVUM</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&family=Noto+Sans+Tamil:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Common YAAVUM Styles -->
+    <link rel="stylesheet" href="../../css/public/home.css" />
+
+    <!-- Urgent Assistance Styles -->
+    <link rel="stylesheet" href="../../css/public/urgent-assistance.css" />
+
+    <!-- Common and Page Scripts -->
+    <script src="../../js/public/home.js" defer></script>
+    <script src="../../js/public/urgent-assistance.js" defer></script>
+  </head>
+
+  <body class="emergency-page">
+    <!-- ========================================
+       HEADER
+  ========================================= -->
+
+    <header class="site-header">
+      <!-- Announcement Bar -->
+      <div class="announcement-bar">
+        <p
+          data-en="Discover trusted event professionals across Tamil Nadu"
+          data-ta="தமிழ்நாடு முழுவதும் நம்பகமான நிகழ்வு சேவை நிபுணர்களைக் கண்டறியுங்கள்"
+        >
+          Discover trusted event professionals across Tamil Nadu
+        </p>
+      </div>
+
+      <!-- Main Navigation -->
+      <div class="navbar-container">
+        <div class="navbar">
+          <!-- Logo -->
+          <a href="../../index.html" class="logo" aria-label="YAAVUM Home">
+            <img
+              src="../../assets/images/logo/YAAVUM_logo.jpeg"
+              alt="YAAVUM Logo"
+            />
+          </a>
+
+          <!-- Desktop Navigation -->
+          <nav class="nav-links" id="navLinks" aria-label="Main navigation">
+            <a href="../../index.html" data-en="Home" data-ta="முகப்பு">
+              Home
+            </a>
+
+            <a
+              href="../../index.html#events"
+              data-en="Explore Events"
+              data-ta="நிகழ்வுகளைக் காண்க"
+            >
+              Explore Events
+            </a>
+
+            <a
+              href="../../index.html#services"
+              data-en="Services"
+              data-ta="சேவைகள்"
+            >
+              Services
+            </a>
+
+            <a
+              href="../../index.html#vendors"
+              data-en="Find Vendors"
+              data-ta="சேவை வழங்குநர்கள்"
+            >
+              Find Vendors
+            </a>
+
+            <a
+              href="../../index.html#about"
+              data-en="About Us"
+              data-ta="எங்களைப் பற்றி"
+            >
+              About Us
+            </a>
+
+            <a
+              href="../../index.html#contact"
+              data-en="Contact"
+              data-ta="தொடர்பு"
+            >
+              Contact
+            </a>
+          </nav>
+
+          <!-- Navigation Actions -->
+          <div class="nav-actions">
+            <a
+              href="../authentication/login.html"
+              class="login-btn"
+              data-en="Login"
+              data-ta="உள்நுழைய"
+            >
+              Login
+            </a>
+
+            <a
+              href="../vendor/become-vendor.html"
+              class="vendor-btn"
+              data-en="Become a Vendor"
+              data-ta="விற்பனையாளராக சேருங்கள்"
+            >
+              Become a Vendor
+            </a>
+
+            <!-- Language Switch -->
+            <button
+              class="language-toggle"
+              id="languageToggle"
+              type="button"
+              aria-label="Switch language"
+            >
+              தமிழ்
+            </button>
+
+            <!-- Mobile Menu -->
+            <button
+              class="menu-toggle"
+              id="menuToggle"
+              type="button"
+              aria-label="Open navigation menu"
+              aria-expanded="false"
+            >
+              <span></span>
+              <span></span>
+              <span></span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- ========================================
+       MAIN CONTENT
+  ========================================= -->
+
+    <main>
+      <!-- Emergency Hero -->
+      <section class="emergency-hero">
+        <span class="eyebrow">YAAVUM PRIORITY SUPPORT</span>
+
+        <h1>Urgent Assistance</h1>
+
+        <p>
+          Choose the emergency situation and select how you would like to
+          contact YAAVUM.
+        </p>
+
+        <div class="care-note">
+          <span aria-hidden="true">♡</span>
+
+          <span>
+            We understand that this may be a stressful or emotional moment.
+            We'll treat your request with care and respect.
+          </span>
+        </div>
+      </section>
+
+      <!-- Emergency Content -->
+      <section class="emergency-content">
+        <!-- Step 01 -->
+        <div class="section-heading">
+          <span class="eyebrow">STEP 01 · WHAT'S HAPPENING?</span>
+
+          <h2>Choose the situation that best describes your need</h2>
+
+          <p>If none of these match, choose “Other urgent situation”.</p>
+        </div>
+
+        <!-- Emergency Options -->
+        <div class="emergency-options" id="emergencyOptions">
+          <button class="emergency-option" type="button" data-type="funeral">
+            <span class="option-symbol">✿</span>
+
+            <strong>Funeral &amp; last rites</strong>
+
+            <small>
+              Hearse, cremation or burial coordination, flowers, rituals and
+              related arrangements.
+            </small>
+          </button>
+
+          <button class="emergency-option" type="button" data-type="religious">
+            <span class="option-symbol">✦</span>
+
+            <strong>Immediate religious ceremony</strong>
+
+            <small>
+              Urgent pooja, prayer, rites or a time-sensitive religious
+              gathering.
+            </small>
+          </button>
+
+          <button class="emergency-option" type="button" data-type="family">
+            <span class="option-symbol">⌂</span>
+
+            <strong>Urgent family gathering</strong>
+
+            <small>
+              Help arranging a family gathering at short notice due to an
+              unexpected situation.
+            </small>
+          </button>
+
+          <button class="emergency-option" type="button" data-type="vendor">
+            <span class="option-symbol">↻</span>
+
+            <strong>Vendor cancelled / did not arrive</strong>
+
+            <small>
+              Urgent replacement for catering, photography, decoration, sound or
+              another booked service.
+            </small>
+          </button>
+
+          <button class="emergency-option" type="button" data-type="venue">
+            <span class="option-symbol">⌖</span>
+
+            <strong>Urgent venue or event setup</strong>
+
+            <small>
+              Last-minute venue, seating, tent, catering or essential event
+              arrangements.
+            </small>
+          </button>
+
+          <button class="emergency-option" type="button" data-type="memorial">
+            <span class="option-symbol">♡</span>
+
+            <strong>Memorial / prayer meeting</strong>
+
+            <small>
+              Support with a remembrance gathering, prayer meeting or condolence
+              arrangements.
+            </small>
+          </button>
+
+          <button class="emergency-option" type="button" data-type="other">
+            <span class="option-symbol">…</span>
+
+            <strong>Other urgent situation</strong>
+
+            <small>
+              Tell us what has happened and what kind of support would help.
+            </small>
+          </button>
+        </div>
+
+        <!-- Step 02: Contact Methods -->
+        <section
+          class="contact-methods hidden"
+          id="contactMethods"
+          aria-live="polite"
+        >
+          <div class="section-heading contact-heading">
+            <span class="eyebrow">STEP 02 · HOW CAN WE HELP?</span>
+
+            <h2>Choose how you would like to reach us</h2>
+
+            <p>
+              You can submit the form or a voice message even if your call does
+              not connect.
+            </p>
+          </div>
+
+          <div class="contact-method-grid">
+            <!-- Call -->
+            <article class="contact-method-card">
+              <span class="option-symbol">☎</span>
+
+              <h3>Call YAAVUM</h3>
+
+              <p>Speak directly with our support team.</p>
+
+              <a
+                class="primary-button call-support disabled-call"
+                id="callYaavum"
+                aria-disabled="true"
+                href="#"
+              >
+                Support number to be added
+              </a>
+            </article>
+
+            <!-- Quick Form -->
+            <article class="contact-method-card">
+              <span class="option-symbol">▤</span>
+
+              <h3>Quick Emergency Form</h3>
+
+              <p>Share your contact number, location and a few details.</p>
+
+              <button class="primary-button" id="openQuickForm" type="button">
+                Fill quick form
+              </button>
+            </article>
+
+            <!-- Voice Message -->
+            <article class="contact-method-card">
+              <span class="option-symbol">🎙</span>
+
+              <h3>Voice Message</h3>
+
+              <p>
+                Record a short message if typing is difficult. You can include
+                it with the form.
+              </p>
+
+              <button class="primary-button" id="openVoiceForm" type="button">
+                Record a message
+              </button>
+            </article>
+          </div>
+        </section>
+
+        <!-- Step 03: Emergency Form -->
+        <section
+          class="urgent-form-panel hidden"
+          id="urgentFormPanel"
+          aria-live="polite"
+        >
+          <div class="form-panel-heading">
+            <div>
+              <span class="eyebrow">STEP 03 · YOUR REQUEST</span>
+
+              <h2 id="selectedSituationTitle">Share a few details</h2>
+
+              <p>You can leave anything blank if you do not know it yet.</p>
+            </div>
+
+            <button class="text-button" id="changeSituation" type="button">
+              Change situation
+            </button>
+          </div>
+
+          <!-- Request Form -->
+          <form id="urgentRequestForm">
+            <div class="form-two-col">
+              <div>
+                <label for="urgentName"> Your name (optional) </label>
+
+                <input
+                  id="urgentName"
+                  name="name"
+                  autocomplete="name"
+                  placeholder="Your name"
+                />
+              </div>
+
+              <div>
+                <label for="urgentPhone"> Contact number * </label>
+
+                <input
+                  id="urgentPhone"
+                  name="phone"
+                  type="tel"
+                  autocomplete="tel"
+                  required
+                  placeholder="Number we can reach you on"
+                />
+              </div>
+
+              <div>
+                <label for="urgentLocation"> Where is help needed? * </label>
+
+                <input
+                  id="urgentLocation"
+                  name="location"
+                  required
+                  placeholder="Area / Village / City / District"
+                />
+              </div>
+
+              <div>
+                <label for="urgentWhen"> When is assistance needed? </label>
+
+                <select id="urgentWhen" name="when">
+                  <option value="As soon as possible">
+                    As soon as possible
+                  </option>
+
+                  <option value="Within a few hours">Within a few hours</option>
+
+                  <option value="Today">Today</option>
+
+                  <option value="Tomorrow">Tomorrow</option>
+
+                  <option value="Other / not sure">Other / not sure</option>
+                </select>
+              </div>
+            </div>
+
+            <label for="urgentDetails">
+              What support do you need? (optional)
+            </label>
+
+            <textarea
+              id="urgentDetails"
+              name="details"
+              rows="4"
+              placeholder="Share any details you can. For example, services needed, timing, venue or special arrangements."
+            ></textarea>
+
+            <!-- Voice Recording -->
+            <div class="voice-card">
+              <div class="voice-card-copy">
+                <strong> Prefer to speak instead of typing? </strong>
+
+                <p>
+                  Record a short voice message explaining what you need. You can
+                  listen to it before submitting.
+                </p>
+              </div>
+
+              <div class="record-controls">
+                <button class="record-button" id="startRecording" type="button">
+                  <span>●</span> Start recording
+                </button>
+
+                <button
+                  class="outline-button"
+                  id="stopRecording"
+                  type="button"
+                  disabled
+                >
+                  Stop recording
+                </button>
+
+                <span
+                  id="recordingStatus"
+                  class="recording-status"
+                  role="status"
+                >
+                  No voice message recorded
+                </span>
+              </div>
+
+              <audio
+                id="voicePlayback"
+                class="voice-playback hidden"
+                controls
+              ></audio>
+
+              <button
+                class="text-button remove-audio hidden"
+                id="removeRecording"
+                type="button"
+              >
+                Remove voice message
+              </button>
+
+              <p class="form-note">
+                Your browser may ask for microphone permission. Voice recording
+                works on localhost (Live Server) or a secure HTTPS website.
+              </p>
+            </div>
+
+            <!-- Consent -->
+            <label class="consent-line">
+              <input type="checkbox" id="urgentConsent" required />
+
+              I agree that YAAVUM may use these details to contact me about this
+              request.
+            </label>
+
+            <button class="primary-button submit-urgent" type="submit">
+              Send urgent assistance request →
+            </button>
+
+            <p class="form-note">
+              Prototype only: this page demonstrates the request flow. It does
+              not send your details or voice recording to YAAVUM yet.
+            </p>
+          </form>
+        </section>
+
+        <!-- Confirmation -->
+        <section
+          class="confirmation-panel hidden"
+          id="urgentConfirmation"
+          aria-live="polite"
+        >
+          <div class="confirmation-heart">♡</div>
+
+          <span class="eyebrow"> YOUR REQUEST HAS BEEN PREPARED </span>
+
+          <h2>Thank you for contacting YAAVUM.</h2>
+
+          <p>
+            We have your request. Our team will contact you as soon as possible.
+          </p>
+
+          <p class="confirmation-small">
+            This is a front-end demo. Your request has not been sent to the
+            YAAVUM team yet.
+          </p>
+
+          <a class="primary-button" href="../../index.html">
+            Return to YAAVUM home
+          </a>
+        </section>
+      </section>
+    </main>
+
+    <!-- ========================================
+       FOOTER
+  ========================================= -->
+
+    <footer class="site-footer">
+      <div class="footer-container">
+        <!-- Footer Brand -->
+        <div class="footer-brand-section">
+          <a
+            href="../../index.html"
+            class="footer-logo"
+            aria-label="YAAVUM Home"
+          >
+            <img
+              src="../../assets/images/logo/YAAVUM_logo.jpeg"
+              alt="YAAVUM Logo"
+            />
+          </a>
+
+          <p>
+            Every celebration finds its experts. Discover trusted event
+            professionals and services across Tamil Nadu.
+          </p>
+        </div>
+
+        <!-- Explore -->
+        <div class="footer-links">
+          <h3>Explore</h3>
+
+          <a href="../../index.html#events">Explore Events</a>
+
+          <a href="../../index.html#services">Our Services</a>
+
+          <a href="../../index.html#vendors">Find Vendors</a>
+
+          <a href="../../index.html#assistance">Urgent Assistance</a>
+        </div>
+
+        <!-- Company -->
+        <div class="footer-links">
+          <h3>Company</h3>
+
+          <a href="../../index.html#about">About Us</a>
+
+          <a href="../../index.html#contact">Contact Us</a>
+
+          <a href="../vendor/become-vendor.html">Become a Vendor</a>
+        </div>
+
+        <!-- Legal -->
+        <div class="footer-links">
+          <h3>Legal</h3>
+
+          <a href="../legal/privacy-policy.html">Privacy Policy</a>
+
+          <a href="../legal/terms-and-conditions.html"
+            >Terms &amp; Conditions</a
+          >
+
+          <a href="../legal/refund-policy.html">Refund Policy</a>
+        </div>
+      </div>
+
+      <!-- Footer Bottom -->
+      <div class="footer-bottom">
+        <p>© <span id="currentYear">2026</span> YAAVUM. All rights reserved.</p>
+
+        <p>Every situation deserves care. Every tradition deserves respect.</p>
+      </div>
+    </footer>
+
+    <!-- ========================================
+       LANGUAGE SWITCH
+  ========================================= -->
+
+    <script>
+      document.addEventListener("DOMContentLoaded", () => {
+        const languageToggle = document.getElementById("languageToggle");
+        const currentYear = document.getElementById("currentYear");
+
+        if (currentYear) {
+          currentYear.textContent = new Date().getFullYear();
+        }
+
+        if (!languageToggle) return;
+
+        let currentLanguage = localStorage.getItem("yaavumLanguage") || "en";
+
+        function updateLanguage(language) {
+          currentLanguage = language;
+
+          document.documentElement.lang = language;
+
+          document.querySelectorAll("[data-en][data-ta]").forEach((element) => {
+            const translation = element.getAttribute(
+              language === "ta" ? "data-ta" : "data-en",
+            );
+
+            if (translation) {
+              element.textContent = translation;
+            }
+          });
+
+          languageToggle.textContent = language === "en" ? "தமிழ்" : "English";
+
+          localStorage.setItem("yaavumLanguage", language);
+        }
+
+        languageToggle.addEventListener("click", () => {
+          updateLanguage(currentLanguage === "en" ? "ta" : "en");
+        });
+
+        updateLanguage(currentLanguage);
+      });
+    </script>
+  </body>
+</html>

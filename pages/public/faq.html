@@ -1,0 +1,485 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Help & FAQ | YAAVUM</title>
+
+    <meta
+      name="description"
+      content="Find answers to frequently asked questions about YAAVUM, customer registration, vendor registration, enquiries and finding event professionals across Tamil Nadu."
+    />
+
+    <!-- GOOGLE FONTS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700;800&family=Noto+Sans+Tamil:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- HOMEPAGE CSS -->
+    <link rel="stylesheet" href="../../css/public/home.css" />
+
+    <!-- FAQ CSS -->
+    <link rel="stylesheet" href="../../css/public/faq.css" />
+  </head>
+
+  <body>
+    <!-- =====================================
+         ANNOUNCEMENT BAR
+    ====================================== -->
+
+    <div class="announcement-bar">
+      <p>
+        <span data-i18n="announcement">
+          Discover trusted professionals for every celebration across Tamil
+          Nadu.
+        </span>
+
+        <a href="how-it-works.html" data-i18n="exploreHow">
+          Explore how it works
+        </a>
+      </p>
+    </div>
+
+    <!-- =====================================
+         NAVIGATION BAR
+    ====================================== -->
+
+    <header class="navbar">
+      <div class="nav-container">
+        <!-- LOGO -->
+
+        <a href="../../index.html" class="brand">
+          <img
+            src="../../assets/images/logo/YAAVUM_logo.jpeg"
+            alt="YAAVUM Logo"
+          />
+        </a>
+
+        <!-- NAVIGATION LINKS -->
+
+        <nav class="nav-links" id="navLinks">
+          <a href="../../index.html" data-i18n="home"> Home </a>
+
+          <a href="events.html" data-i18n="exploreEvents"> Explore Events </a>
+
+          <a href="services.html" data-i18n="services"> Services </a>
+
+          <a href="vendors.html" data-i18n="findVendors"> Find Vendors </a>
+
+          <a href="about.html" data-i18n="about"> About Us </a>
+
+          <a href="contact.html" data-i18n="contact"> Contact </a>
+
+          <!-- MOBILE AUTHENTICATION -->
+
+          <div class="mobile-auth">
+            <a
+              href="../authentication/login.html"
+              class="login-link"
+              data-i18n="login"
+            >
+              Login
+            </a>
+
+            <a
+              href="become-vendor.html"
+              class="btn btn-primary"
+              data-i18n="becomeVendor"
+            >
+              Become a Vendor
+            </a>
+
+            <button
+              class="language-toggle mobile-language-toggle"
+              id="mobileLanguageToggle"
+              type="button"
+              aria-label="Change website language"
+            >
+              தமிழ்
+            </button>
+          </div>
+        </nav>
+
+        <!-- DESKTOP NAVIGATION ACTIONS -->
+
+        <div class="nav-actions">
+          <a
+            href="../authentication/login.html"
+            class="login-link desktop-login"
+            data-i18n="login"
+          >
+            Login
+          </a>
+
+          <a
+            href="become-vendor.html"
+            class="btn btn-primary desktop-vendor"
+            data-i18n="becomeVendor"
+          >
+            Become a Vendor
+          </a>
+
+          <!-- LANGUAGE SWITCH -->
+
+          <button
+            class="language-toggle"
+            id="languageToggle"
+            type="button"
+            aria-label="Change website language"
+          >
+            தமிழ்
+          </button>
+
+          <!-- MOBILE MENU -->
+
+          <button
+            class="menu-toggle"
+            id="menuToggle"
+            type="button"
+            aria-label="Open navigation"
+            aria-expanded="false"
+          >
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- =====================================
+         FAQ HERO SECTION
+    ====================================== -->
+
+    <section class="faq-hero">
+      <div class="container">
+        <div class="faq-hero-content">
+          <span class="section-label" data-i18n="faqLabel"> HELP CENTRE </span>
+
+          <h1 data-i18n="faqTitle">How can we <span>help you?</span></h1>
+
+          <p data-i18n="faqDescription">
+            Find answers to common questions about discovering vendors,
+            registering your account and connecting with professionals through
+            YAAVUM.
+          </p>
+
+          <!-- SEARCH -->
+
+          <div class="faq-search">
+            <span class="faq-search-icon">⌕</span>
+
+            <input
+              type="search"
+              id="faqSearch"
+              placeholder="Search your questions..."
+              data-i18n-placeholder="faqSearchPlaceholder"
+              autocomplete="off"
+            />
+
+            <button type="button" id="faqSearchButton" data-i18n="searchButton">
+              Search
+            </button>
+          </div>
+
+          <div class="faq-search-hint">
+            <span data-i18n="popularQuestions"> Popular searches: </span>
+
+            <button
+              type="button"
+              class="search-suggestion"
+              data-search="registration"
+            >
+              Registration
+            </button>
+
+            <button
+              type="button"
+              class="search-suggestion"
+              data-search="vendor"
+            >
+              Vendors
+            </button>
+
+            <button
+              type="button"
+              class="search-suggestion"
+              data-search="booking"
+            >
+              Booking
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================
+         FAQ CATEGORY SECTION
+    ====================================== -->
+
+    <section class="faq-section">
+      <div class="container">
+        <!-- SECTION HEADING -->
+
+        <div class="faq-heading">
+          <span class="section-label" data-i18n="faqSectionLabel">
+            FIND YOUR ANSWERS
+          </span>
+
+          <h2 data-i18n="faqSectionTitle">
+            Frequently Asked <span>Questions</span>
+          </h2>
+
+          <p data-i18n="faqSectionDescription">
+            Select a topic to find the information you need.
+          </p>
+        </div>
+
+        <!-- FAQ LAYOUT -->
+
+        <div class="faq-layout">
+          <!-- SIDEBAR -->
+
+          <aside class="faq-sidebar">
+            <h3 data-i18n="faqTopics">Help Topics</h3>
+
+            <button class="faq-category active" data-category="all">
+              <span class="faq-category-icon">✦</span>
+
+              <span data-i18n="allQuestions"> All Questions </span>
+
+              <span class="faq-category-count" id="allCount"> 0 </span>
+            </button>
+
+            <button class="faq-category" data-category="general">
+              <span class="faq-category-icon">◎</span>
+
+              <span data-i18n="generalQuestions"> General Questions </span>
+            </button>
+
+            <button class="faq-category" data-category="customer">
+              <span class="faq-category-icon">♙</span>
+
+              <span data-i18n="customerQuestions"> Customer Help </span>
+            </button>
+
+            <button class="faq-category" data-category="vendor">
+              <span class="faq-category-icon">▣</span>
+
+              <span data-i18n="vendorQuestions"> Vendor Help </span>
+            </button>
+
+            <button class="faq-category" data-category="registration">
+              <span class="faq-category-icon">✎</span>
+
+              <span data-i18n="registrationQuestions"> Registration </span>
+            </button>
+
+            <button class="faq-category" data-category="enquiry">
+              <span class="faq-category-icon">↗</span>
+
+              <span data-i18n="enquiryQuestions"> Enquiries & Bookings </span>
+            </button>
+          </aside>
+
+          <!-- FAQ CONTENT -->
+
+          <div class="faq-content">
+            <!-- RESULT INFORMATION -->
+
+            <div class="faq-result-header">
+              <div>
+                <h3 id="faqCategoryTitle" data-i18n="allQuestions">
+                  All Questions
+                </h3>
+
+                <p id="faqResultCount">
+                  Browse all frequently asked questions.
+                </p>
+              </div>
+
+              <button
+                class="faq-expand-all"
+                id="expandAll"
+                type="button"
+                data-i18n="expandAll"
+              >
+                Expand All
+              </button>
+            </div>
+
+            <!-- QUESTIONS -->
+
+            <div class="faq-list" id="faqList">
+              <!-- QUESTIONS GENERATED USING JAVASCRIPT -->
+            </div>
+
+            <!-- EMPTY STATE -->
+
+            <div class="faq-empty" id="faqEmpty" hidden>
+              <div class="faq-empty-icon">⌕</div>
+
+              <h3 data-i18n="noQuestionsFound">No questions found</h3>
+
+              <p data-i18n="noQuestionsDescription">
+                Try another keyword or select a different category.
+              </p>
+
+              <button type="button" class="btn btn-primary" id="resetFaq">
+                <span data-i18n="clearSearch"> Clear Search </span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================
+         CONTACT SUPPORT SECTION
+    ====================================== -->
+
+    <section class="faq-support-section">
+      <div class="container">
+        <div class="faq-support-card">
+          <div class="faq-support-content">
+            <span class="faq-support-label" data-i18n="supportLabel">
+              STILL NEED HELP?
+            </span>
+
+            <h2 data-i18n="supportTitle">Couldn't find your answer?</h2>
+
+            <p data-i18n="supportDescription">
+              Our team can help you understand how YAAVUM works. Get in touch
+              with us for further assistance.
+            </p>
+
+            <div class="faq-support-actions">
+              <a
+                href="contact.html"
+                class="btn btn-white"
+                data-i18n="contactSupport"
+              >
+                Contact Support
+              </a>
+
+              <a
+                href="how-it-works.html"
+                class="faq-support-link"
+                data-i18n="learnHow"
+              >
+                Learn How It Works →
+              </a>
+            </div>
+          </div>
+
+          <div class="faq-support-decoration">
+            <div class="support-circle support-circle-one"></div>
+
+            <div class="support-circle support-circle-two"></div>
+
+            <div class="support-symbol">?</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================
+         HOMEPAGE FOOTER
+    ====================================== -->
+
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-grid">
+          <!-- FOOTER BRAND -->
+
+          <div class="footer-brand">
+            <img
+              src="../../assets/images/logo/YAAVUM_logo.jpeg"
+              alt="YAAVUM Logo"
+            />
+
+            <p data-i18n="footerDescription">
+              Every Celebration Finds Its Experts. Connecting customers with
+              independent event professionals across Tamil Nadu.
+            </p>
+          </div>
+
+          <!-- EXPLORE LINKS -->
+
+          <div class="footer-column">
+            <h3 data-i18n="footerExplore">Explore</h3>
+
+            <a href="events.html" data-i18n="exploreEvents"> Events </a>
+
+            <a href="services.html" data-i18n="services"> Services </a>
+
+            <a href="vendors.html" data-i18n="findVendors"> Find Vendors </a>
+
+            <a href="how-it-works.html" data-i18n="exploreHow">
+              How It Works
+            </a>
+          </div>
+
+          <!-- COMPANY LINKS -->
+
+          <div class="footer-column">
+            <h3 data-i18n="footerCompany">Company</h3>
+
+            <a href="about.html" data-i18n="about"> About Us </a>
+
+            <a href="contact.html" data-i18n="contact"> Contact Us </a>
+
+            <a href="faq.html" data-i18n="helpFaq"> Help & FAQ </a>
+
+            <a href="become-vendor.html" data-i18n="becomeVendor">
+              Become a Vendor
+            </a>
+          </div>
+
+          <!-- LEGAL LINKS -->
+
+          <div class="footer-column">
+            <h3 data-i18n="footerLegal">Legal</h3>
+
+            <a href="../legal/privacy.html" data-i18n="privacy">
+              Privacy Policy
+            </a>
+
+            <a href="../legal/terms.html" data-i18n="terms">
+              Terms & Conditions
+            </a>
+
+            <a href="../legal/vendor-guidelines.html" data-i18n="guidelines">
+              Vendor Guidelines
+            </a>
+          </div>
+        </div>
+
+        <!-- FOOTER BOTTOM -->
+
+        <div class="footer-bottom">
+          <p>
+            ©
+
+            <span id="currentYear"></span>
+
+            YAAVUM.
+
+            <span data-i18n="allRights"> All rights reserved. </span>
+          </p>
+
+          <p data-i18n="footerTagline">Every Celebration Finds Its Experts.</p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- FAQ JAVASCRIPT -->
+
+    <script src="../../js/public/faq.js"></script>
+  </body>
+</html>

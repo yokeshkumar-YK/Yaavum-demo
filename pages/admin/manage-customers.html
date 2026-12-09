@@ -1,0 +1,487 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Manage Customers | YAAVUM Admin</title>
+
+    <!-- Existing Dashboard CSS -->
+    <link rel="stylesheet" href="../../css/admin/admin-dashboard.css" />
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+  </head>
+
+  <body>
+    <div class="dashboard-shell">
+      <!-- SIDEBAR -->
+      <aside class="sidebar" id="sidebar">
+        <div class="brand">
+          <div class="brand-mark">Y</div>
+
+          <div class="brand-copy">
+            <strong>YAAVUM</strong>
+            <small>ADMINISTRATION</small>
+          </div>
+        </div>
+
+        <div class="sidebar-label">MAIN MENU</div>
+
+        <nav class="side-nav">
+          <a href="admin-dashboard.html" class="nav-link">
+            <i data-lucide="layout-dashboard"></i>
+            <span>Dashboard</span>
+          </a>
+
+          <a href="manage-vendors.html" class="nav-link">
+            <i data-lucide="store"></i>
+            <span>Manage Vendors</span>
+          </a>
+
+          <a href="manage-customers.html" class="nav-link active">
+            <i data-lucide="users"></i>
+            <span>Manage Customers</span>
+          </a>
+
+          <a href="manage-events.html" class="nav-link">
+            <i data-lucide="calendar-days"></i>
+            <span>Manage Events</span>
+          </a>
+
+          <a href="admin-services.html" class="nav-link">
+            <i data-lucide="briefcase-business"></i>
+            <span>Manage Services</span>
+          </a>
+
+          <a href="admin-enquiries.html" class="nav-link">
+            <i data-lucide="message-square"></i>
+            <span>Enquiries</span>
+          </a>
+
+          <a href="admin-bookings.html" class="nav-link">
+            <i data-lucide="clipboard-list"></i>
+            <span>Bookings</span>
+          </a>
+
+          <a href="manage-reviews.html" class="nav-link">
+            <i data-lucide="star"></i>
+            <span>Reviews</span>
+          </a>
+
+          <a href="admin-reports.html" class="nav-link">
+            <i data-lucide="chart-no-axes-combined"></i>
+            <span>Reports</span>
+          </a>
+
+          <a href="admin-settings.html" class="nav-link">
+            <i data-lucide="settings"></i>
+            <span>Settings</span>
+          </a>
+        </nav>
+
+        <div class="sidebar-bottom">
+          <div class="sidebar-help">
+            <div class="help-icon">
+              <i data-lucide="headset"></i>
+            </div>
+
+            <div>
+              <strong>Need Help?</strong>
+              <small>Contact support team</small>
+            </div>
+
+            <a href="mailto:support@yaavum.in">
+              <i data-lucide="arrow-up-right"></i>
+            </a>
+          </div>
+
+          <div class="sidebar-user">
+            <div class="avatar avatar-gold">AD</div>
+
+            <div class="user-meta">
+              <strong>YAAVUM Admin</strong>
+              <small>Super Administrator</small>
+            </div>
+
+            <button class="icon-button user-menu" id="logoutBtn" title="Logout">
+              <i data-lucide="log-out"></i>
+            </button>
+          </div>
+        </div>
+      </aside>
+
+      <div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+      <!-- MAIN CONTENT -->
+      <main class="main-content">
+        <!-- TOPBAR -->
+        <header class="topbar">
+          <div class="topbar-left">
+            <button class="icon-button menu-toggle" id="menuToggle">
+              <i data-lucide="menu"></i>
+            </button>
+
+            <div class="breadcrumb">
+              <span>Admin</span>
+              <i data-lucide="chevron-right"></i>
+              <strong>Manage Customers</strong>
+            </div>
+          </div>
+
+          <div class="topbar-actions">
+            <label class="search-box">
+              <i data-lucide="search"></i>
+              <input
+                type="text"
+                id="globalSearch"
+                placeholder="Search customers..."
+              />
+            </label>
+
+            <button
+              class="icon-button notification-button"
+              title="Notifications"
+            >
+              <i data-lucide="bell"></i>
+              <span class="notification-dot"></span>
+            </button>
+
+            <div class="topbar-divider"></div>
+
+            <div class="top-user">
+              <div class="avatar avatar-teal">AD</div>
+
+              <div>
+                <strong>Admin</strong>
+                <small>Administrator</small>
+              </div>
+            </div>
+          </div>
+        </header>
+
+        <!-- PAGE CONTENT -->
+        <section class="page-content">
+          <!-- PAGE HEADING -->
+          <div class="welcome-row">
+            <div>
+              <div class="eyebrow">
+                <span class="live-dot"></span>
+                CUSTOMER MANAGEMENT
+              </div>
+
+              <h1>Manage Customers</h1>
+
+              <p>
+                View customer accounts, monitor registrations and manage
+                customer account status.
+              </p>
+            </div>
+
+            <div class="welcome-actions">
+              <button
+                class="secondary-button customer-export"
+                id="exportCustomers"
+              >
+                <i data-lucide="download"></i>
+                Export Customers
+              </button>
+
+              <button class="primary-button" id="addCustomerBtn">
+                <i data-lucide="user-plus"></i>
+                Add Customer
+              </button>
+            </div>
+          </div>
+
+          <!-- STATISTICS -->
+          <div class="stat-grid customer-stat-grid">
+            <article class="glass-card stat-card">
+              <div class="stat-top">
+                <div class="stat-icon icon-teal">
+                  <i data-lucide="users"></i>
+                </div>
+              </div>
+
+              <p class="stat-label">Total Customers</p>
+              <div class="stat-value" id="totalCustomers">0</div>
+
+              <div class="stat-foot">
+                <span>All registered customers</span>
+              </div>
+            </article>
+
+            <article class="glass-card stat-card">
+              <div class="stat-top">
+                <div class="stat-icon icon-gold">
+                  <i data-lucide="user-check"></i>
+                </div>
+              </div>
+
+              <p class="stat-label">Active Customers</p>
+              <div class="stat-value" id="activeCustomers">0</div>
+
+              <div class="stat-foot">
+                <span>Currently active accounts</span>
+              </div>
+            </article>
+
+            <article class="glass-card stat-card">
+              <div class="stat-top">
+                <div class="stat-icon icon-blue">
+                  <i data-lucide="user-plus"></i>
+                </div>
+              </div>
+
+              <p class="stat-label">New Registrations</p>
+              <div class="stat-value" id="newCustomers">0</div>
+
+              <div class="stat-foot">
+                <span>Registered this month</span>
+              </div>
+            </article>
+
+            <article class="glass-card stat-card">
+              <div class="stat-top">
+                <div class="stat-icon icon-purple">
+                  <i data-lucide="user-round-x"></i>
+                </div>
+              </div>
+
+              <p class="stat-label">Blocked Customers</p>
+              <div class="stat-value" id="blockedCustomers">0</div>
+
+              <div class="stat-foot">
+                <span>Blocked accounts</span>
+              </div>
+            </article>
+          </div>
+
+          <!-- CUSTOMER DIRECTORY -->
+          <section class="glass-card panel customer-directory">
+            <div class="panel-heading customer-heading">
+              <div>
+                <div class="eyebrow">CUSTOMER DATABASE</div>
+                <h2>Customer Directory</h2>
+                <p>View and manage all registered YAAVUM customers.</p>
+              </div>
+
+              <button
+                class="icon-button small-icon"
+                id="refreshCustomers"
+                title="Refresh"
+              >
+                <i data-lucide="refresh-cw"></i>
+              </button>
+            </div>
+
+            <!-- FILTERS -->
+            <div class="customer-toolbar">
+              <div class="customer-search">
+                <i data-lucide="search"></i>
+                <input
+                  type="text"
+                  id="customerSearch"
+                  placeholder="Search name, email or phone..."
+                />
+              </div>
+
+              <select id="statusFilter" class="customer-filter">
+                <option value="all">All Status</option>
+                <option value="Active">Active</option>
+                <option value="Blocked">Blocked</option>
+              </select>
+
+              <select id="sortFilter" class="customer-filter">
+                <option value="newest">Newest First</option>
+                <option value="oldest">Oldest First</option>
+                <option value="name">Name A - Z</option>
+              </select>
+            </div>
+
+            <!-- TABLE -->
+            <div class="customer-table-wrap">
+              <table class="customer-table">
+                <thead>
+                  <tr>
+                    <th>CUSTOMER</th>
+                    <th>CUSTOMER ID</th>
+                    <th>PHONE NUMBER</th>
+                    <th>LOCATION</th>
+                    <th>REGISTERED DATE</th>
+                    <th>STATUS</th>
+                    <th>ACTIONS</th>
+                  </tr>
+                </thead>
+
+                <tbody id="customerTableBody">
+                  <!-- Dynamic customer rows -->
+                </tbody>
+              </table>
+            </div>
+
+            <!-- TABLE FOOTER -->
+            <div class="customer-table-footer">
+              <span id="customerResultCount"> Showing 0 customers </span>
+
+              <div class="customer-pagination" id="customerPagination"></div>
+            </div>
+          </section>
+
+          <!-- INFORMATION PANEL -->
+          <section class="glass-card panel customer-info-panel">
+            <div class="panel-heading">
+              <div>
+                <div class="eyebrow">ACCOUNT MANAGEMENT</div>
+                <h2>Customer Account Guidelines</h2>
+                <p>Important actions for maintaining customer accounts.</p>
+              </div>
+            </div>
+
+            <div class="customer-guidelines">
+              <div>
+                <span class="guideline-icon guideline-active">
+                  <i data-lucide="user-check"></i>
+                </span>
+                <div>
+                  <strong>Active Account</strong>
+                  <p>Customer can access their YAAVUM account.</p>
+                </div>
+              </div>
+
+              <div>
+                <span class="guideline-icon guideline-blocked">
+                  <i data-lucide="user-x"></i>
+                </span>
+                <div>
+                  <strong>Blocked Account</strong>
+                  <p>Customer access is restricted by the administrator.</p>
+                </div>
+              </div>
+
+              <div>
+                <span class="guideline-icon guideline-view">
+                  <i data-lucide="eye"></i>
+                </span>
+                <div>
+                  <strong>Customer Details</strong>
+                  <p>
+                    Review customer information before taking account actions.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <!-- FOOTER -->
+          <footer class="page-footer">
+            <span>© 2026 YAAVUM. All rights reserved.</span>
+
+            <span>
+              <i class="footer-status"></i>
+              Admin Panel
+            </span>
+          </footer>
+        </section>
+      </main>
+    </div>
+
+    <!-- CUSTOMER MODAL -->
+    <div class="customer-modal-overlay" id="customerModal">
+      <div class="customer-modal">
+        <div class="customer-modal-header">
+          <div>
+            <div class="eyebrow">CUSTOMER INFORMATION</div>
+            <h2 id="modalTitle">Customer Details</h2>
+          </div>
+
+          <button class="icon-button" id="closeCustomerModal">
+            <i data-lucide="x"></i>
+          </button>
+        </div>
+
+        <form id="customerForm">
+          <input type="hidden" id="customerId" />
+
+          <div class="customer-form-grid">
+            <div class="customer-form-field">
+              <label for="customerName">Full Name *</label>
+              <input
+                type="text"
+                id="customerName"
+                required
+                maxlength="80"
+                placeholder="Enter customer name"
+              />
+            </div>
+
+            <div class="customer-form-field">
+              <label for="customerEmail">Email Address *</label>
+              <input
+                type="email"
+                id="customerEmail"
+                required
+                maxlength="120"
+                placeholder="Enter email address"
+              />
+            </div>
+
+            <div class="customer-form-field">
+              <label for="customerPhone">Phone Number *</label>
+              <input
+                type="tel"
+                id="customerPhone"
+                required
+                maxlength="15"
+                placeholder="Enter phone number"
+              />
+            </div>
+
+            <div class="customer-form-field">
+              <label for="customerLocation">Location</label>
+              <input
+                type="text"
+                id="customerLocation"
+                maxlength="100"
+                placeholder="City, Tamil Nadu"
+              />
+            </div>
+
+            <div class="customer-form-field">
+              <label for="customerStatus">Account Status</label>
+              <select id="customerStatus">
+                <option value="Active">Active</option>
+                <option value="Blocked">Blocked</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="customer-modal-actions">
+            <button type="button" class="secondary-button" id="cancelCustomer">
+              Cancel
+            </button>
+
+            <button type="submit" class="primary-button" id="saveCustomerBtn">
+              <i data-lucide="save"></i>
+              Save Customer
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <!-- TOAST -->
+    <div class="toast" id="customerToast"></div>
+
+    <!-- CUSTOMER JS -->
+    <script src="../../js/admin/customers.js"></script>
+  </body>
+</html>
