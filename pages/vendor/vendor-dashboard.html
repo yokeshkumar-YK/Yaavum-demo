@@ -1,0 +1,624 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>YAAVUM | Vendor Dashboard</title>
+
+    <meta
+      name="description"
+      content="Manage your business, customer enquiries and performance through the YAAVUM vendor dashboard."
+    />
+
+    <!-- GOOGLE FONTS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&family=Noto+Sans+Tamil:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- SAME HOMEPAGE CSS -->
+    <link rel="stylesheet" href="../../css/public/home.css" />
+
+    <!-- VENDOR DASHBOARD CSS -->
+    <link rel="stylesheet" href="../../css/vendor/vendor-dashboard.css" />
+
+    <!-- SAME HOMEPAGE JAVASCRIPT -->
+    <script src="../../home.js" defer></script>
+
+    <!-- VENDOR DASHBOARD JAVASCRIPT -->
+    <script src="../../js/vendor/vendor-dashboard.js"></script>
+  </head>
+
+  <body>
+    <!-- =====================================
+         ANNOUNCEMENT BAR - SAME AS INDEX.HTML
+    ====================================== -->
+
+    <div class="announcement-bar">
+      <p>
+        <span data-i18n="announcement">
+          Discover trusted professionals for every celebration across Tamil
+          Nadu.
+        </span>
+
+        <a href="how-it-works.html" data-i18n="exploreHow">
+          Explore how it works
+        </a>
+      </p>
+    </div>
+
+    <!-- =====================================
+         HEADER - SAME AS INDEX.HTML
+    ====================================== -->
+
+    <header class="navbar">
+      <div class="nav-container">
+        <!-- LOGO -->
+        <a href="../../index.html" class="brand">
+          <img
+            src="../../assets/images/logo/YAAVUM_logo.jpeg"
+            alt="YAAVUM Logo"
+          />
+        </a>
+
+        <!-- NAVIGATION LINKS -->
+        <nav class="nav-links" id="navLinks">
+          <a href="../../index.html" data-i18n="home"> Home </a>
+
+          <a href="events.html" data-i18n="exploreEvents"> Explore Events </a>
+
+          <a href="services.html" data-i18n="services"> Services </a>
+
+          <a href="vendors.html" data-i18n="findVendors"> Find Vendors </a>
+
+          <a href="about.html" data-i18n="about"> About Us </a>
+
+          <a href="contact.html" data-i18n="contact"> Contact </a>
+
+          <!-- MOBILE AUTHENTICATION -->
+          <div class="mobile-auth">
+            <a
+              href="../authentication/login.html"
+              class="login-link"
+              data-i18n="login"
+            >
+              Login
+            </a>
+
+            <a
+              href="become-vendor.html"
+              class="btn btn-primary"
+              data-i18n="becomeVendor"
+            >
+              Become a Vendor
+            </a>
+
+            <button
+              class="language-toggle mobile-language-toggle"
+              id="mobileLanguageToggle"
+              type="button"
+              aria-label="Change website language"
+            >
+              தமிழ்
+            </button>
+          </div>
+        </nav>
+
+        <!-- DESKTOP NAVIGATION ACTIONS -->
+        <div class="nav-actions">
+          <a
+            href="../authentication/login.html"
+            class="login-link desktop-login"
+            data-i18n="login"
+          >
+            Login
+          </a>
+
+          <a
+            href="become-vendor.html"
+            class="btn btn-primary desktop-vendor"
+            data-i18n="becomeVendor"
+          >
+            Become a Vendor
+          </a>
+
+          <!-- LANGUAGE SWITCH -->
+          <button
+            class="language-toggle"
+            id="languageToggle"
+            type="button"
+            aria-label="Change website language"
+          >
+            தமிழ்
+          </button>
+
+          <!-- MOBILE MENU -->
+          <button
+            class="menu-toggle"
+            id="menuToggle"
+            type="button"
+            aria-label="Open navigation"
+            aria-expanded="false"
+          >
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- =====================================
+         MAIN CONTENT
+         VENDOR DASHBOARD
+    ====================================== -->
+
+    <main class="vendor-dashboard">
+      <div class="dashboard-container">
+        <!-- DASHBOARD WELCOME -->
+        <section class="dashboard-welcome">
+          <div>
+            <span class="dashboard-label"> VENDOR CONTROL PANEL </span>
+
+            <h1>Welcome Back, <span>Vendor!</span></h1>
+
+            <p>
+              Manage your business, track customer enquiries and monitor your
+              performance with YAAVUM.
+            </p>
+          </div>
+
+          <a href="vendor-profile.html" class="dashboard-profile-btn">
+            View Business Profile →
+          </a>
+        </section>
+
+        <!-- =====================================
+                 BUSINESS OVERVIEW
+            ====================================== -->
+
+        <section class="business-overview">
+          <div class="business-card">
+            <div class="business-icon">✦</div>
+
+            <div class="business-details">
+              <span class="overview-caption"> YOUR BUSINESS </span>
+
+              <h2>ABC Event Photography</h2>
+
+              <p>Photography Services</p>
+
+              <span class="business-location"> Coimbatore, Tamil Nadu </span>
+            </div>
+
+            <span class="business-status"> Active </span>
+          </div>
+        </section>
+
+        <!-- =====================================
+                 DASHBOARD STATISTICS
+            ====================================== -->
+
+        <section class="dashboard-stats">
+          <div class="stat-card">
+            <div class="stat-icon">✉</div>
+
+            <div>
+              <p>Total Enquiries</p>
+              <h2 id="totalEnquiries">24</h2>
+              <span>All customer enquiries</span>
+            </div>
+          </div>
+
+          <div class="stat-card">
+            <div class="stat-icon pending-icon">◷</div>
+
+            <div>
+              <p>Pending Enquiries</p>
+              <h2 id="pendingEnquiries">08</h2>
+              <span>Awaiting your response</span>
+            </div>
+          </div>
+
+          <div class="stat-card">
+            <div class="stat-icon accepted-icon">✓</div>
+
+            <div>
+              <p>Accepted Enquiries</p>
+              <h2 id="acceptedEnquiries">12</h2>
+              <span>Successfully accepted</span>
+            </div>
+          </div>
+
+          <div class="stat-card">
+            <div class="stat-icon views-icon">◉</div>
+
+            <div>
+              <p>Profile Views</p>
+              <h2 id="profileViews">156</h2>
+              <span>Total business views</span>
+            </div>
+          </div>
+        </section>
+
+        <!-- =====================================
+                 RECENT ENQUIRIES
+            ====================================== -->
+
+        <section class="dashboard-panel enquiries-panel">
+          <div class="panel-heading">
+            <div>
+              <span class="dashboard-label"> CUSTOMER CONNECTIONS </span>
+
+              <h2>Recent Enquiries</h2>
+
+              <p>View and manage enquiries received from customers.</p>
+            </div>
+
+            <div class="enquiry-filter">
+              <label for="enquiryFilter"> Filter: </label>
+
+              <select id="enquiryFilter">
+                <option value="all">All Enquiries</option>
+
+                <option value="Pending">Pending</option>
+
+                <option value="Accepted">Accepted</option>
+
+                <option value="Rejected">Rejected</option>
+              </select>
+            </div>
+          </div>
+
+          <!-- ENQUIRY TABLE -->
+          <div class="table-responsive">
+            <table class="enquiry-table">
+              <thead>
+                <tr>
+                  <th>Customer</th>
+                  <th>Event Type</th>
+                  <th>Event Date</th>
+                  <th>Location</th>
+                  <th>Budget</th>
+                  <th>Status</th>
+                  <th>Action</th>
+                </tr>
+              </thead>
+
+              <tbody id="enquiryTableBody">
+                <tr data-status="Pending">
+                  <td>
+                    <strong>Priya S</strong>
+                    <small>priya@email.com</small>
+                  </td>
+
+                  <td>Wedding</td>
+
+                  <td>20 Jan 2027</td>
+
+                  <td>Coimbatore</td>
+
+                  <td>₹50,000</td>
+
+                  <td>
+                    <span class="status-badge pending"> Pending </span>
+                  </td>
+
+                  <td class="action-cell">
+                    <button class="accept-btn" type="button">Accept</button>
+
+                    <button class="reject-btn" type="button">Reject</button>
+                  </td>
+                </tr>
+
+                <tr data-status="Accepted">
+                  <td>
+                    <strong>Arun K</strong>
+                    <small>arun@email.com</small>
+                  </td>
+
+                  <td>Birthday</td>
+
+                  <td>25 Jan 2027</td>
+
+                  <td>Tiruppur</td>
+
+                  <td>₹25,000</td>
+
+                  <td>
+                    <span class="status-badge accepted"> Accepted </span>
+                  </td>
+
+                  <td class="action-cell">
+                    <span class="action-completed"> Responded </span>
+                  </td>
+                </tr>
+
+                <tr data-status="Pending">
+                  <td>
+                    <strong>Divya R</strong>
+                    <small>divya@email.com</small>
+                  </td>
+
+                  <td>Engagement</td>
+
+                  <td>02 Feb 2027</td>
+
+                  <td>Salem</td>
+
+                  <td>₹35,000</td>
+
+                  <td>
+                    <span class="status-badge pending"> Pending </span>
+                  </td>
+
+                  <td class="action-cell">
+                    <button class="accept-btn" type="button">Accept</button>
+
+                    <button class="reject-btn" type="button">Reject</button>
+                  </td>
+                </tr>
+
+                <tr data-status="Rejected">
+                  <td>
+                    <strong>Rahul M</strong>
+                    <small>rahul@email.com</small>
+                  </td>
+
+                  <td>Reception</td>
+
+                  <td>10 Feb 2027</td>
+
+                  <td>Chennai</td>
+
+                  <td>₹60,000</td>
+
+                  <td>
+                    <span class="status-badge rejected"> Rejected </span>
+                  </td>
+
+                  <td class="action-cell">
+                    <span class="action-completed"> Responded </span>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <p class="no-enquiries" id="noEnquiries">
+            No enquiries found for this filter.
+          </p>
+        </section>
+
+        <!-- =====================================
+                 PERFORMANCE OVERVIEW
+            ====================================== -->
+
+        <section class="performance-section">
+          <div class="panel-heading">
+            <div>
+              <span class="dashboard-label"> BUSINESS INSIGHTS </span>
+
+              <h2>Performance Overview</h2>
+
+              <p>Track your business activity on YAAVUM.</p>
+            </div>
+          </div>
+
+          <div class="performance-grid">
+            <!-- PROFILE PERFORMANCE -->
+            <div class="performance-card">
+              <div class="performance-card-heading">
+                <div>
+                  <h3>Profile Performance</h3>
+                  <p>Business profile activity</p>
+                </div>
+
+                <span class="performance-symbol"> ◉ </span>
+              </div>
+
+              <div class="performance-number">156</div>
+
+              <p class="performance-description">Total profile views</p>
+
+              <div class="progress-track">
+                <div class="progress-fill profile-progress"></div>
+              </div>
+
+              <span class="performance-note">
+                Profile visibility on YAAVUM
+              </span>
+            </div>
+
+            <!-- ENQUIRY PERFORMANCE -->
+            <div class="performance-card">
+              <div class="performance-card-heading">
+                <div>
+                  <h3>Enquiry Performance</h3>
+                  <p>Customer enquiry activity</p>
+                </div>
+
+                <span class="performance-symbol"> ✉ </span>
+              </div>
+
+              <div class="performance-number">24</div>
+
+              <p class="performance-description">Total enquiries received</p>
+
+              <div class="progress-track">
+                <div class="progress-fill enquiry-progress"></div>
+              </div>
+
+              <span class="performance-note">
+                Customer interest in your services
+              </span>
+            </div>
+
+            <!-- ACCEPTANCE PERFORMANCE -->
+            <div class="performance-card">
+              <div class="performance-card-heading">
+                <div>
+                  <h3>Accepted Enquiries</h3>
+                  <p>Enquiries responded to positively</p>
+                </div>
+
+                <span class="performance-symbol"> ✓ </span>
+              </div>
+
+              <div class="performance-number">12</div>
+
+              <p class="performance-description">Accepted customer enquiries</p>
+
+              <div class="progress-track">
+                <div class="progress-fill accepted-progress"></div>
+              </div>
+
+              <span class="performance-note">
+                Keep responding to customers
+              </span>
+            </div>
+          </div>
+        </section>
+
+        <!-- =====================================
+                 DASHBOARD QUICK ACTIONS
+            ====================================== -->
+
+        <section class="quick-actions-section">
+          <div class="panel-heading">
+            <div>
+              <span class="dashboard-label"> QUICK ACCESS </span>
+
+              <h2>Manage Your Business</h2>
+            </div>
+          </div>
+
+          <div class="quick-actions-grid">
+            <a href="vendor-profile.html" class="quick-action-card">
+              <span>▣</span>
+
+              <div>
+                <h3>Business Profile</h3>
+
+                <p>View and update your business details.</p>
+              </div>
+
+              <strong>→</strong>
+            </a>
+
+            <a href="vendor-services.html" class="quick-action-card">
+              <span>✦</span>
+
+              <div>
+                <h3>Manage Services</h3>
+
+                <p>Manage the services offered by your business.</p>
+              </div>
+
+              <strong>→</strong>
+            </a>
+
+            <a href="vendor-enquiries.html" class="quick-action-card">
+              <span>✉</span>
+
+              <div>
+                <h3>View All Enquiries</h3>
+
+                <p>Review customer enquiries and responses.</p>
+              </div>
+
+              <strong>→</strong>
+            </a>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <!-- =====================================
+         FOOTER - SAME AS INDEX.HTML
+    ====================================== -->
+
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-grid">
+          <!-- FOOTER BRAND -->
+          <div class="footer-brand">
+            <img
+              src="../../assets/images/logo/YAAVUM_logo.jpeg"
+              alt="YAAVUM Logo"
+            />
+
+            <p data-i18n="footerDescription">
+              Every Celebration Finds Its Experts. Connecting customers with
+              independent event professionals across Tamil Nadu.
+            </p>
+          </div>
+
+          <!-- EXPLORE LINKS -->
+          <div class="footer-column">
+            <h3 data-i18n="footerExplore">Explore</h3>
+
+            <a href="events.html" data-i18n="exploreEvents"> Events </a>
+
+            <a href="services.html" data-i18n="services"> Services </a>
+
+            <a href="vendors.html" data-i18n="findVendors"> Find Vendors </a>
+
+            <a href="how-it-works.html" data-i18n="exploreHow">
+              How It Works
+            </a>
+          </div>
+
+          <!-- COMPANY LINKS -->
+          <div class="footer-column">
+            <h3 data-i18n="footerCompany">Company</h3>
+
+            <a href="about.html" data-i18n="about"> About Us </a>
+
+            <a href="contact.html" data-i18n="contact"> Contact Us </a>
+
+            <a href="faq.html" data-i18n="helpFaq"> Help & FAQ </a>
+
+            <a href="become-vendor.html" data-i18n="becomeVendor">
+              Become a Vendor
+            </a>
+          </div>
+
+          <!-- LEGAL LINKS -->
+          <div class="footer-column">
+            <h3 data-i18n="footerLegal">Legal</h3>
+
+            <a href="../legal/privacy.html" data-i18n="privacy">
+              Privacy Policy
+            </a>
+
+            <a href="../legal/terms.html" data-i18n="terms">
+              Terms & Conditions
+            </a>
+
+            <a href="../legal/vendor-guidelines.html" data-i18n="guidelines">
+              Vendor Guidelines
+            </a>
+          </div>
+        </div>
+
+        <!-- FOOTER BOTTOM -->
+        <div class="footer-bottom">
+          <p>
+            ©
+            <span id="currentYear"></span>
+            YAAVUM.
+
+            <span data-i18n="allRights"> All rights reserved. </span>
+          </p>
+
+          <p data-i18n="footerTagline">Every Celebration Finds Its Experts.</p>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

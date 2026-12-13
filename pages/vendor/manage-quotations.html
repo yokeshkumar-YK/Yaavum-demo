@@ -1,0 +1,466 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#65005B" />
+    <meta
+      name="description"
+      content="Prepare, send and track customer quotations on YAAVUM."
+    />
+    <title>Manage Quotations | YAAVUM</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&family=Noto+Sans+Tamil:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../../css/vendor/manage-quotations.css" />
+  </head>
+  <body>
+    <!-- ANNOUNCEMENT BAR -->
+    <div class="announcement-bar">
+      <p>
+        Manage customer quotations with clarity and confidence.
+        <a href="../public/how-it-works.html">Learn how YAAVUM works</a>
+      </p>
+    </div>
+
+    <!-- HEADER -->
+    <header class="navbar">
+      <div class="nav-container">
+        <a href="../../index.html" class="brand" aria-label="YAAVUM home">
+          <img
+            src="../../assets/images/logo/YAAVUM_logo.jpeg"
+            alt="YAAVUM Logo"
+          />
+        </a>
+
+        <nav class="nav-links" id="navLinks">
+          <a href="../../index.html">Home</a>
+          <a href="vendor-dashboard.html">Dashboard</a>
+          <a href="manage-enquiries.html">Enquiries</a>
+          <a href="manage-quotations.html" class="active" aria-current="page"
+            >Quotations</a
+          >
+          <a href="vendor-profile.html">My Profile</a>
+          <div class="mobile-auth">
+            <a href="../authentication/login.html" class="login-link">Logout</a>
+          </div>
+        </nav>
+
+        <div class="nav-actions">
+          <a
+            href="../authentication/login.html"
+            class="login-link desktop-login"
+            >Logout</a
+          >
+          <button
+            class="menu-toggle"
+            id="menuToggle"
+            type="button"
+            aria-label="Open navigation"
+            aria-expanded="false"
+            aria-controls="navLinks"
+          >
+            <span></span><span></span><span></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main class="quotations-page">
+      <div class="page-container">
+        <div class="breadcrumb">
+          <a href="vendor-dashboard.html">Vendor Dashboard</a><span>/</span
+          ><span>Manage Quotations</span>
+        </div>
+
+        <section class="page-heading">
+          <div>
+            <span class="eyebrow">VENDOR WORKSPACE</span>
+            <h1>Manage <span>Quotations</span></h1>
+            <p>
+              Create clear price proposals, share them with customers and follow
+              every response.
+            </p>
+          </div>
+          <button class="btn btn-primary" id="createQuotationBtn" type="button">
+            <span aria-hidden="true">＋</span> Create Quotation
+          </button>
+        </section>
+
+        <section class="stats-grid" aria-label="Quotation summary">
+          <article class="stat-card">
+            <span class="stat-icon purple">▤</span>
+            <div>
+              <p>Total Quotations</p>
+              <strong id="statTotal">0</strong
+              ><small>All saved quotations</small>
+            </div>
+          </article>
+          <article class="stat-card">
+            <span class="stat-icon orange">◷</span>
+            <div>
+              <p>Awaiting Response</p>
+              <strong id="statPending">0</strong
+              ><small>Sent to customers</small>
+            </div>
+          </article>
+          <article class="stat-card">
+            <span class="stat-icon green">✓</span>
+            <div>
+              <p>Accepted</p>
+              <strong id="statAccepted">0</strong
+              ><small>Customer approved</small>
+            </div>
+          </article>
+          <article class="stat-card">
+            <span class="stat-icon rose">₹</span>
+            <div>
+              <p>Draft Value</p>
+              <strong id="statDraftValue">₹0</strong
+              ><small>Unsent proposals</small>
+            </div>
+          </article>
+        </section>
+
+        <section class="workspace-card">
+          <div class="section-top">
+            <div>
+              <h2>Your Quotations</h2>
+              <p>Search, filter and manage your quotation records.</p>
+            </div>
+            <label class="search-box"
+              ><span aria-hidden="true">⌕</span
+              ><input
+                id="quotationSearch"
+                type="search"
+                placeholder="Search quotation or customer..."
+                aria-label="Search quotations"
+            /></label>
+          </div>
+
+          <div class="filter-row">
+            <div class="filter-tabs" role="group" aria-label="Filter by status">
+              <button class="filter-tab active" data-filter="all" type="button">
+                All <span id="countAll">0</span>
+              </button>
+              <button class="filter-tab" data-filter="draft" type="button">
+                Draft
+              </button>
+              <button class="filter-tab" data-filter="sent" type="button">
+                Sent
+              </button>
+              <button class="filter-tab" data-filter="accepted" type="button">
+                Accepted
+              </button>
+              <button class="filter-tab" data-filter="rejected" type="button">
+                Rejected
+              </button>
+              <button class="filter-tab" data-filter="withdrawn" type="button">
+                Withdrawn
+              </button>
+            </div>
+            <select
+              id="sortQuotations"
+              class="sort-select"
+              aria-label="Sort quotations"
+            >
+              <option value="newest">Newest first</option>
+              <option value="oldest">Oldest first</option>
+              <option value="amount-high">Amount: high to low</option>
+              <option value="amount-low">Amount: low to high</option>
+            </select>
+          </div>
+
+          <div class="table-wrap">
+            <table class="quotation-table">
+              <thead>
+                <tr>
+                  <th>QUOTATION</th>
+                  <th>CUSTOMER / ENQUIRY</th>
+                  <th>ISSUED DATE</th>
+                  <th>VALID UNTIL</th>
+                  <th>AMOUNT</th>
+                  <th>STATUS</th>
+                  <th>ACTION</th>
+                </tr>
+              </thead>
+              <tbody id="quotationTableBody"></tbody>
+            </table>
+            <div class="empty-state" id="emptyState" hidden>
+              <span>▤</span>
+              <h3>No quotations found</h3>
+              <p>Create a quotation or change your search and filters.</p>
+              <button class="btn btn-primary" id="emptyCreateBtn" type="button">
+                Create your first quotation
+              </button>
+            </div>
+          </div>
+          <div class="table-footer">
+            <span id="resultCount">Showing 0 quotations</span
+            ><span>Quotation data is stored in this browser demo.</span>
+          </div>
+        </section>
+
+        <section class="help-strip">
+          <div class="help-icon">i</div>
+          <div>
+            <strong>Keep your quotations easy to understand</strong>
+            <p>
+              List inclusions, exclusions, payment terms and a clear validity
+              date before sending a proposal.
+            </p>
+          </div>
+          <a href="../public/faq.html">View help & FAQ <span>↗</span></a>
+        </section>
+      </div>
+    </main>
+
+    <!-- CREATE / EDIT QUOTATION MODAL -->
+    <div class="modal-backdrop" id="quotationModal" hidden>
+      <section
+        class="quotation-modal"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="editorTitle"
+      >
+        <div class="modal-header">
+          <div>
+            <span class="eyebrow">QUOTATION WORKSPACE</span>
+            <h2 id="editorTitle">Create Quotation</h2>
+            <p>Prepare an itemized proposal for your customer.</p>
+          </div>
+          <button
+            class="icon-button"
+            id="closeModalBtn"
+            type="button"
+            aria-label="Close editor"
+          >
+            ×
+          </button>
+        </div>
+
+        <form id="quotationForm">
+          <input type="hidden" id="editingId" />
+          <div class="form-section">
+            <h3>Quotation details</h3>
+            <div class="form-grid">
+              <label
+                >Quotation number<input id="quotationNumber" readonly
+              /></label>
+              <label
+                >Linked enquiry
+                <select id="enquirySelect" required>
+                  <option value="">Select an enquiry</option>
+                </select></label
+              >
+              <label
+                >Quotation date<input id="quotationDate" type="date" required
+              /></label>
+              <label
+                >Valid until<input id="validUntil" type="date" required
+              /></label>
+            </div>
+          </div>
+
+          <div class="form-section">
+            <div class="form-section-heading">
+              <div>
+                <h3>Items & services</h3>
+                <p>Add each service or cost separately.</p>
+              </div>
+              <button
+                class="btn btn-light btn-small"
+                id="addItemBtn"
+                type="button"
+              >
+                ＋ Add item
+              </button>
+            </div>
+            <div class="items-table-wrap">
+              <table class="items-table">
+                <thead>
+                  <tr>
+                    <th>DESCRIPTION</th>
+                    <th>QTY</th>
+                    <th>UNIT PRICE (₹)</th>
+                    <th>AMOUNT (₹)</th>
+                    <th></th>
+                  </tr>
+                </thead>
+                <tbody id="itemsBody"></tbody>
+              </table>
+            </div>
+            <div class="cost-grid">
+              <label
+                >Discount (%)<input
+                  id="discountPercent"
+                  type="number"
+                  min="0"
+                  max="100"
+                  step="0.01"
+                  value="0"
+              /></label>
+              <label
+                >Tax / GST (%)<input
+                  id="taxPercent"
+                  type="number"
+                  min="0"
+                  max="100"
+                  step="0.01"
+                  value="0"
+              /></label>
+              <div class="totals-box">
+                <div>
+                  <span>Subtotal</span><strong id="subtotalValue">₹0.00</strong>
+                </div>
+                <div>
+                  <span>Discount</span
+                  ><strong id="discountValue">− ₹0.00</strong>
+                </div>
+                <div><span>Tax</span><strong id="taxValue">₹0.00</strong></div>
+                <div class="grand-total">
+                  <span>Grand total</span
+                  ><strong id="grandTotalValue">₹0.00</strong>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="form-section">
+            <h3>Proposal information</h3>
+            <div class="form-grid">
+              <label class="full-field"
+                >Inclusions<textarea
+                  id="inclusions"
+                  rows="2"
+                  placeholder="What is included in this quotation?"
+                ></textarea>
+              </label>
+              <label class="full-field"
+                >Exclusions<textarea
+                  id="exclusions"
+                  rows="2"
+                  placeholder="Mention anything not included."
+                ></textarea>
+              </label>
+              <label class="full-field"
+                >Payment terms<textarea
+                  id="paymentTerms"
+                  rows="2"
+                  placeholder="Example: 50% advance, balance after service completion."
+                ></textarea>
+              </label>
+              <label class="full-field"
+                >Additional notes<textarea
+                  id="quotationNotes"
+                  rows="2"
+                  placeholder="Any additional information for the customer..."
+                ></textarea>
+              </label>
+            </div>
+          </div>
+
+          <div class="editor-footer">
+            <span class="save-message" id="formMessage" role="status"></span>
+            <div>
+              <button
+                class="btn btn-outline"
+                id="cancelEditorBtn"
+                type="button"
+              >
+                Cancel</button
+              ><button class="btn btn-light" id="saveDraftBtn" type="button">
+                Save Draft</button
+              ><button class="btn btn-primary" id="saveSendBtn" type="submit">
+                Save & Send
+              </button>
+            </div>
+          </div>
+        </form>
+      </section>
+    </div>
+
+    <!-- PREVIEW / DETAILS MODAL -->
+    <div class="modal-backdrop" id="previewModal" hidden>
+      <section
+        class="preview-modal"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="previewTitle"
+      >
+        <div class="modal-header">
+          <div>
+            <span class="eyebrow">CUSTOMER PROPOSAL</span>
+            <h2 id="previewTitle">Quotation Preview</h2>
+            <p id="previewSubtitle"></p>
+          </div>
+          <button
+            class="icon-button"
+            id="closePreviewBtn"
+            type="button"
+            aria-label="Close preview"
+          >
+            ×
+          </button>
+        </div>
+        <div id="previewContent" class="preview-content"></div>
+        <div class="history-panel">
+          <h3>Status & revision history</h3>
+          <div id="historyList"></div>
+        </div>
+        <div class="preview-actions" id="previewActions"></div>
+      </section>
+    </div>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <img
+              src="../../assets/images/logo/YAAVUM_logo.jpeg"
+              alt="YAAVUM Logo"
+            />
+            <p>
+              Every Celebration Finds Its Experts. Connecting customers with
+              independent event professionals across Tamil Nadu.
+            </p>
+          </div>
+          <div class="footer-column">
+            <h3>Explore</h3>
+            <a href="../public/events.html">Events</a
+            ><a href="../public/services.html">Services</a
+            ><a href="../public/vendors.html">Find Vendors</a
+            ><a href="../public/how-it-works.html">How It Works</a>
+          </div>
+          <div class="footer-column">
+            <h3>Vendor</h3>
+            <a href="vendor-dashboard.html">Dashboard</a
+            ><a href="manage-enquiries.html">Manage Enquiries</a
+            ><a href="manage-quotations.html">Manage Quotations</a
+            ><a href="vendor-settings.html">Settings</a>
+          </div>
+          <div class="footer-column">
+            <h3>Company</h3>
+            <a href="../public/about.html">About Us</a
+            ><a href="../public/contact.html">Contact Us</a
+            ><a href="../public/faq.html">Help & FAQ</a
+            ><a href="../legal/terms.html">Terms & Conditions</a>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>© <span id="currentYear"></span> YAAVUM. All rights reserved.</p>
+          <p>Every Celebration Finds Its Experts.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="../../js/vendor/quotations.js"></script>
+  </body>
+</html>

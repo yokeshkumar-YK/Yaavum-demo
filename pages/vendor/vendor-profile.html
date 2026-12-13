@@ -1,0 +1,738 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Vendor Profile | YAAVUM</title>
+
+    <meta
+      name="description"
+      content="Manage your business profile, specialties, service districts across Tamil Nadu, and customer contact details on YAAVUM."
+    />
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&family=Noto+Sans+Tamil:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="../../home.css" />
+    <link rel="stylesheet" href="vendor-profile.css" />
+
+    <!-- Scripts -->
+    <script src="../../home.js" defer></script>
+    <script src="vendor-profile.js" defer></script>
+  </head>
+
+  <body>
+    <!-- =====================================
+         ANNOUNCEMENT BAR
+    ====================================== -->
+
+    <div class="announcement-bar">
+      <p>
+        <span data-i18n="announcement">
+          Discover trusted professionals for every celebration across Tamil
+          Nadu.
+        </span>
+
+        <a href="how-it-works.html" data-i18n="exploreHow">
+          Explore how it works
+        </a>
+      </p>
+    </div>
+
+    <!-- =====================================
+         NAVIGATION BAR
+    ====================================== -->
+
+    <header class="navbar">
+      <div class="nav-container">
+        <!-- LOGO -->
+
+        <a href="../../index.html" class="brand">
+          <img
+            src="../../assets/images/logo/YAAVUM_logo.jpeg"
+            alt="YAAVUM Logo"
+          />
+        </a>
+
+        <!-- NAVIGATION LINKS -->
+
+        <nav class="nav-links" id="navLinks">
+          <a href="../../index.html" data-i18n="home"> Home </a>
+
+          <a href="events.html" data-i18n="exploreEvents">
+            Explore Events
+          </a>
+
+          <a href="services.html" data-i18n="services"> Services </a>
+
+          <a href="vendors.html" data-i18n="findVendors"> Find Vendors </a>
+
+          <a href="about.html" data-i18n="about"> About Us </a>
+
+          <a href="contact.html" data-i18n="contact"> Contact </a>
+
+          <!-- MOBILE AUTHENTICATION -->
+
+          <div class="mobile-auth">
+            <a
+              href="../authentication/login.html"
+              class="login-link"
+              data-i18n="login"
+            >
+              Login
+            </a>
+
+            <a
+              href="become-vendor.html"
+              class="btn btn-primary"
+              data-i18n="becomeVendor"
+            >
+              Become a Vendor
+            </a>
+
+            <button
+              class="language-toggle mobile-language-toggle"
+              id="mobileLanguageToggle"
+              type="button"
+              aria-label="Change website language"
+            >
+              தமிழ்
+            </button>
+          </div>
+        </nav>
+
+        <!-- DESKTOP NAVIGATION ACTIONS -->
+
+        <div class="nav-actions">
+          <a
+            href="../authentication/login.html"
+            class="login-link desktop-login"
+            data-i18n="login"
+          >
+            Login
+          </a>
+
+          <a
+            href="become-vendor.html"
+            class="btn btn-primary desktop-vendor"
+            data-i18n="becomeVendor"
+          >
+            Become a Vendor
+          </a>
+
+          <!-- LANGUAGE SWITCH -->
+
+          <button
+            class="language-toggle"
+            id="languageToggle"
+            type="button"
+            aria-label="Change website language"
+          >
+            தமிழ்
+          </button>
+
+          <!-- MOBILE MENU -->
+
+          <button
+            class="menu-toggle"
+            id="menuToggle"
+            type="button"
+            aria-label="Open navigation"
+            aria-expanded="false"
+          >
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- =====================================
+         MAIN CONTENT
+    ====================================== -->
+
+    <main class="vendor-profile-page">
+      <!-- BREADCRUMB & BACK LINK -->
+      <section class="breadcrumb-bar">
+        <div class="container breadcrumb-container">
+          <a href="../../index.html" class="back-link">
+            <span>←</span>
+            <span data-i18n="backToHome">Back to Home</span>
+          </a>
+
+          <nav aria-label="Breadcrumb" class="breadcrumb-trail">
+            <a href="../../index.html" data-i18n="home">Home</a>
+            <span>/</span>
+            <span data-i18n="vendorWorkspaceLabel">Vendor Workspace</span>
+            <span>/</span>
+            <span data-i18n="vendorProfileTitle">Vendor Profile</span>
+          </nav>
+        </div>
+      </section>
+
+      <!-- =====================================
+           VENDOR PROFILE SUMMARY HEADER
+      ====================================== -->
+
+      <section class="section profile-hero-section">
+        <div class="container">
+          <div class="profile-hero-card">
+            <div class="profile-cover-banner">
+              <img
+                id="profileCoverImage"
+                src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1200&q=85"
+                alt="Vendor studio showcase"
+              />
+              <div class="profile-cover-overlay"></div>
+            </div>
+
+            <div class="profile-hero-body">
+              <div class="profile-identity">
+                <div class="profile-avatar" id="profileInitials">KF</div>
+
+                <div class="profile-heading-block">
+                  <div class="profile-badges">
+                    <span class="badge verified-badge">✓ Verified Vendor</span>
+                    <span class="badge category-badge" id="profilePrimaryCategory">
+                      Photography &amp; Videography
+                    </span>
+                    <span class="badge city-badge" id="profilePrimaryCity">
+                      ⌖ Coimbatore, Tamil Nadu
+                    </span>
+                  </div>
+
+                  <h1 id="profileBusinessName">Kaveri Frames &amp; Stories</h1>
+
+                  <p class="profile-tagline" id="profileTagline">
+                    Candid &amp; Traditional South Indian Wedding Photography,
+                    Cinema &amp; Curated Albums across Tamil Nadu.
+                  </p>
+                </div>
+              </div>
+
+              <div class="profile-hero-actions">
+                <button
+                  type="button"
+                  class="btn btn-primary"
+                  id="toggleEditProfileBtn"
+                  data-i18n="editBusinessProfileBtn"
+                >
+                  Edit Profile
+                </button>
+                <a
+                  href="vendor/manage-services.html"
+                  class="btn btn-outline"
+                  data-i18n="manageServicesLink"
+                >
+                  Manage Services →
+                </a>
+              </div>
+            </div>
+
+            <div class="profile-stats-strip">
+              <div class="stat-item">
+                <strong id="statYearsExp">8+ Years</strong>
+                <span data-i18n="experienceLabel">Experience</span>
+              </div>
+              <div class="stat-item">
+                <strong id="statEventsCovered">240+ Celebrations</strong>
+                <span data-i18n="eventsCoveredLabel">Events Covered</span>
+              </div>
+              <div class="stat-item">
+                <strong id="statResponseTime">Within 2 Hours</strong>
+                <span data-i18n="responseTimeLabel">Avg. Response</span>
+              </div>
+              <div class="stat-item">
+                <strong id="statCompletion">100% Complete</strong>
+                <span data-i18n="profileHealthLabel">Profile Status</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- =====================================
+           STATUS NOTIFICATION BANNER
+      ====================================== -->
+
+      <div class="container">
+        <div
+          class="save-toast-banner"
+          id="profileSaveBanner"
+          role="status"
+          aria-live="polite"
+          hidden
+        >
+          <span id="profileSaveMessage">
+            Business information and contact details updated successfully.
+          </span>
+          <button
+            type="button"
+            id="dismissSaveBannerBtn"
+            aria-label="Dismiss notification"
+          >
+            ✕
+          </button>
+        </div>
+      </div>
+
+      <!-- =====================================
+           EDIT PROFILE FORM (TOGGLEABLE)
+      ====================================== -->
+
+      <section
+        class="section profile-editor-section"
+        id="profileEditorSection"
+        hidden
+      >
+        <div class="container">
+          <form
+            class="profile-editor-card"
+            id="vendorProfileForm"
+            novalidate
+          >
+            <div class="editor-header">
+              <div>
+                <span class="section-label" data-i18n="editProfileLabel">
+                  UPDATE PROFILE
+                </span>
+                <h2 data-i18n="editProfileHeading">
+                  Edit Business &amp; Contact Information
+                </h2>
+              </div>
+              <button
+                type="button"
+                class="close-editor-btn"
+                id="closeEditorBtn"
+                aria-label="Close profile editor"
+              >
+                ✕
+              </button>
+            </div>
+
+            <!-- SECTION A: BUSINESS DETAILS -->
+            <h3 class="form-group-title" data-i18n="businessSectionTitle">
+              1. Business Information
+            </h3>
+
+            <div class="form-grid">
+              <div class="form-field">
+                <label for="inputBusinessName" data-i18n="businessNameLabel">
+                  Business / Studio Name *
+                </label>
+                <input type="text" id="inputBusinessName" required />
+              </div>
+
+              <div class="form-field">
+                <label
+                  for="inputPrimaryCategory"
+                  data-i18n="primaryCategoryLabel"
+                >
+                  Primary Service Category *
+                </label>
+                <select id="inputPrimaryCategory" required>
+                  <option value="Photography & Videography">
+                    Photography &amp; Videography
+                  </option>
+                  <option value="Catering & Banquet Feasts">
+                    Catering &amp; Banquet Feasts
+                  </option>
+                  <option value="Stage & Floral Decoration">
+                    Stage &amp; Floral Decoration
+                  </option>
+                  <option value="Venues & Kalyana Mandapams">
+                    Venues &amp; Kalyana Mandapams
+                  </option>
+                  <option value="Bridal Makeup & Styling">
+                    Bridal Makeup &amp; Styling
+                  </option>
+                  <option value="Nadaswaram, Live Music & DJ">
+                    Nadaswaram, Live Music &amp; DJ
+                  </option>
+                  <option value="Mehendi & Henna Artists">
+                    Mehendi &amp; Henna Artists
+                  </option>
+                  <option value="Invitations & Return Gifts">
+                    Invitations &amp; Return Gifts
+                  </option>
+                  <option value="Custom Cakes & Sweet Stalls">
+                    Custom Cakes &amp; Sweet Stalls
+                  </option>
+                  <option value="Event Lighting, Audio & LED Walls">
+                    Event Lighting, Audio &amp; LED Walls
+                  </option>
+                </select>
+              </div>
+
+              <div class="form-field form-field-full">
+                <label for="inputTagline" data-i18n="taglineLabel">
+                  Short Tagline *
+                </label>
+                <input
+                  type="text"
+                  id="inputTagline"
+                  placeholder="One-line summary shown under your business name"
+                  required
+                />
+              </div>
+
+              <div class="form-field">
+                <label for="inputYearsExp" data-i18n="yearsExpInputLabel">
+                  Years of Experience
+                </label>
+                <input
+                  type="text"
+                  id="inputYearsExp"
+                  placeholder="e.g., 8+ Years"
+                />
+              </div>
+
+              <div class="form-field">
+                <label for="inputTeamSize" data-i18n="teamSizeInputLabel">
+                  Team / Crew Size
+                </label>
+                <input
+                  type="text"
+                  id="inputTeamSize"
+                  placeholder="e.g., 6 Full-Time Specialists"
+                />
+              </div>
+
+              <div class="form-field">
+                <label for="inputLanguages" data-i18n="languagesInputLabel">
+                  Languages Spoken
+                </label>
+                <input
+                  type="text"
+                  id="inputLanguages"
+                  placeholder="e.g., Tamil, English, Malayalam"
+                />
+              </div>
+
+              <div class="form-field">
+                <label for="inputGstReg" data-i18n="gstInputLabel">
+                  Business Registration / GSTIN (Optional)
+                </label>
+                <input
+                  type="text"
+                  id="inputGstReg"
+                  placeholder="e.g., 33AABCK4821M1Z5"
+                />
+              </div>
+
+              <div class="form-field form-field-full">
+                <label for="inputServiceAreas" data-i18n="serviceAreasLabel">
+                  Service Districts / Cities Covered (comma-separated) *
+                </label>
+                <input
+                  type="text"
+                  id="inputServiceAreas"
+                  placeholder="e.g., Coimbatore, Tiruppur, Erode, Pollachi, Ooty"
+                  required
+                />
+              </div>
+
+              <div class="form-field form-field-full">
+                <label for="inputAboutBusiness" data-i18n="aboutBusinessLabel">
+                  About Your Business *
+                </label>
+                <textarea
+                  id="inputAboutBusiness"
+                  rows="4"
+                  placeholder="Share your experience, style, equipment or culinary specialties, and what makes working with your team seamless..."
+                  required
+                ></textarea>
+              </div>
+            </div>
+
+            <!-- SECTION B: CONTACT DETAILS -->
+            <h3 class="form-group-title" data-i18n="contactSectionTitle">
+              2. Contact &amp; Studio Location Details
+            </h3>
+
+            <div class="form-grid">
+              <div class="form-field">
+                <label for="inputContactPerson" data-i18n="contactPersonLabel">
+                  Primary Contact Person *
+                </label>
+                <input type="text" id="inputContactPerson" required />
+              </div>
+
+              <div class="form-field">
+                <label for="inputDesignation" data-i18n="designationLabel">
+                  Role / Designation
+                </label>
+                <input
+                  type="text"
+                  id="inputDesignation"
+                  placeholder="e.g., Founder & Lead Photographer"
+                />
+              </div>
+
+              <div class="form-field">
+                <label for="inputPhone" data-i18n="primaryPhoneLabel">
+                  Primary Phone Number *
+                </label>
+                <input type="tel" id="inputPhone" required />
+              </div>
+
+              <div class="form-field">
+                <label for="inputWhatsapp" data-i18n="whatsappLabel">
+                  WhatsApp Business Number
+                </label>
+                <input type="tel" id="inputWhatsapp" />
+              </div>
+
+              <div class="form-field">
+                <label for="inputEmail" data-i18n="businessEmailLabel">
+                  Business Email Address *
+                </label>
+                <input type="email" id="inputEmail" required />
+              </div>
+
+              <div class="form-field">
+                <label for="inputWebsite" data-i18n="websiteSocialLabel">
+                  Website or Portfolio Link
+                </label>
+                <input
+                  type="text"
+                  id="inputWebsite"
+                  placeholder="e.g., www.kaveriframes.in"
+                />
+              </div>
+
+              <div class="form-field">
+                <label for="inputBaseCity" data-i18n="baseCityLabel">
+                  Base City &amp; State *
+                </label>
+                <input type="text" id="inputBaseCity" required />
+              </div>
+
+              <div class="form-field">
+                <label for="inputWorkingHours" data-i18n="workingHoursLabel">
+                  Consultation Hours
+                </label>
+                <input
+                  type="text"
+                  id="inputWorkingHours"
+                  placeholder="e.g., Mon – Sat, 10:00 AM – 7:30 PM"
+                />
+              </div>
+
+              <div class="form-field form-field-full">
+                <label for="inputAddress" data-i18n="officeAddressLabel">
+                  Studio / Office Address *
+                </label>
+                <input type="text" id="inputAddress" required />
+              </div>
+            </div>
+
+            <p class="form-error-msg" id="profileFormError" role="alert"></p>
+
+            <div class="editor-footer-actions">
+              <button
+                type="submit"
+                class="btn btn-primary"
+                id="saveProfileBtn"
+                data-i18n="saveProfileChangesBtn"
+              >
+                Save Changes
+              </button>
+              <button
+                type="button"
+                class="btn btn-outline"
+                id="cancelEditProfileBtn"
+                data-i18n="cancelBtn"
+              >
+                Cancel
+              </button>
+              <button
+                type="button"
+                class="btn btn-outline reset-btn"
+                id="resetProfileDefaultBtn"
+                data-i18n="resetProfileBtn"
+              >
+                Reset to Default
+              </button>
+            </div>
+          </form>
+        </div>
+      </section>
+
+      <!-- =====================================
+           READ-ONLY PROFILE DETAILS VIEW
+      ====================================== -->
+
+      <section class="section profile-details-section">
+        <div class="container profile-content-stack">
+          <!-- BUSINESS INFORMATION CARD -->
+          <article class="detail-card" id="businessDetailsCard">
+            <div class="detail-card-header section-header-row">
+              <div>
+                <span class="section-label" data-i18n="businessProfileLabel">
+                  BUSINESS PROFILE
+                </span>
+                <h2 data-i18n="businessProfileHeading">
+                  About &amp; Operational Details
+                </h2>
+              </div>
+
+              <button
+                type="button"
+                class="inline-edit-link"
+                data-open-editor="true"
+              >
+                Edit Section
+              </button>
+            </div>
+
+            <p class="about-business-copy" id="displayAboutBusiness">
+              Founded in Coimbatore, Kaveri Frames &amp; Stories specializes in
+              candid and traditional Tamil Nadu wedding photography, cinematic
+              highlight films, and handcrafted heirloom albums. Our team works
+              closely with families across Muhurtham rituals, engagements, and
+              milestone celebrations.
+            </p>
+
+            <div class="info-grid">
+              <div class="info-box">
+                <strong data-i18n="displayCategoryLabel">
+                  Primary Service Category
+                </strong>
+                <span id="displayCategory">Photography &amp; Videography</span>
+              </div>
+
+              <div class="info-box">
+                <strong data-i18n="displayTeamSizeLabel">Team &amp; Crew</strong>
+                <span id="displayTeamSize">6 Full-Time Specialists</span>
+              </div>
+
+              <div class="info-box">
+                <strong data-i18n="displayLanguagesLabel">
+                  Languages Spoken
+                </strong>
+                <span id="displayLanguages">Tamil, English, Malayalam</span>
+              </div>
+
+              <div class="info-box">
+                <strong data-i18n="displayGstLabel">
+                  Registration / GSTIN
+                </strong>
+                <span id="displayGstReg">33AABCK4821M1Z5</span>
+              </div>
+            </div>
+
+            <div class="service-areas-block">
+              <strong data-i18n="displayServiceAreasLabel">
+                Active Service Locations across Tamil Nadu
+              </strong>
+              <div class="area-chips-list" id="displayServiceAreas">
+                <span class="area-chip">Coimbatore</span>
+                <span class="area-chip">Tiruppur</span>
+                <span class="area-chip">Erode</span>
+                <span class="area-chip">Pollachi</span>
+                <span class="area-chip">Ooty</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- CONTACT INFORMATION CARD -->
+          <article class="detail-card" id="contactDetailsCard">
+            <div class="detail-card-header section-header-row">
+              <div>
+                <span class="section-label" data-i18n="contactInfoLabel">
+                  CONTACT &amp; LOCATION
+                </span>
+                <h2 data-i18n="contactInfoHeading">
+                  Customer Enquiry &amp; Studio Contact Details
+                </h2>
+              </div>
+
+              <button
+                type="button"
+                class="inline-edit-link"
+                data-open-editor="true"
+              >
+                Edit Section
+              </button>
+            </div>
+
+            <div class="info-grid">
+              <div class="info-box">
+                <strong data-i18n="displayContactPersonLabel">
+                  Primary Contact Person
+                </strong>
+                <span id="displayContactPerson"
+                  >Arjun Subramanian (Founder &amp; Lead Photographer)</span
+                >
+              </div>
+
+              <div class="info-box">
+                <strong data-i18n="displayPhoneLabel">Phone Number</strong>
+                <span id="displayPhone">+91 98430 52719</span>
+              </div>
+
+              <div class="info-box">
+                <strong data-i18n="displayWhatsappLabel">
+                  WhatsApp Number
+                </strong>
+                <span id="displayWhatsapp">+91 98430 52719</span>
+              </div>
+
+              <div class="info-box">
+                <strong data-i18n="displayEmailLabel">Business Email</strong>
+                <span id="displayEmail">hello@kaveriframes.in</span>
+              </div>
+
+              <div class="info-box">
+                <strong data-i18n="displayWebsiteLabel">
+                  Website / Portfolio
+                </strong>
+                <span id="displayWebsite">www.kaveriframes.in</span>
+              </div>
+
+              <div class="info-box">
+                <strong data-i18n="displayHoursLabel">
+                  Consultation Hours
+                </strong>
+                <span id="displayWorkingHours"
+                  >Mon – Sat, 10:00 AM – 7:30 PM</span
+                >
+              </div>
+
+              <div class="info-box info-box-full">
+                <strong data-i18n="displayAddressLabel">
+                  Studio / Office Address
+                </strong>
+                <span id="displayAddress"
+                  >No. 42, 2nd Floor, Bharathi Park Cross Road 3, Saibaba
+                  Colony, Coimbatore – 641011, Tamil Nadu</span
+                >
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <!-- =====================================
+         FOOTER
+    ====================================== -->
+
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-grid">
+          <!-- FOOTER BRAND -->
+
+          <div class="footer-brand">
+            <img
+              src="../../assets/images

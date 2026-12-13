@@ -1,0 +1,447 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Manage Enquiries | YAAVUM Admin</title>
+    <link rel="stylesheet" href="css/admin/admin-settings.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="dashboard">
+      <!-- SIDEBAR -->
+      <aside class="sidebar">
+        <div class="brand">
+          <div class="brand-logo">Y</div>
+          <div>
+            <h2>YAAVUM</h2>
+            <span>ADMIN CONSOLE</span>
+          </div>
+        </div>
+
+        <div class="menu-heading">WORKSPACE</div>
+
+        <nav class="sidebar-menu">
+          <a href="index.html" class="menu-item">
+            <span class="menu-icon">▦</span>
+            Dashboard
+          </a>
+
+          <a href="manage-vendors.html" class="menu-item">
+            <span class="menu-icon">▤</span>
+            Manage Vendors
+            <span class="menu-count">12</span>
+          </a>
+
+          <a href="manage-customers.html" class="menu-item">
+            <span class="menu-icon">♙</span>
+            Manage Customers
+          </a>
+
+          <a href="manage-events.html" class="menu-item">
+            <span class="menu-icon">▦</span>
+            Manage Events
+          </a>
+
+          <a href="manage-services.html" class="menu-item">
+            <span class="menu-icon">▱</span>
+            Manage Services
+          </a>
+
+          <a href="manage-enquiries.html" class="menu-item active">
+            <span class="menu-icon">▣</span>
+            Manage Enquiries
+            <span class="menu-count" id="sidebarCount">8</span>
+          </a>
+        </nav>
+
+        <div class="menu-heading preferences">PREFERENCES</div>
+
+        <a href="admin-settings.html" class="menu-item settings-link">
+          <span class="menu-icon">☷</span>
+          Admin Settings & Support
+        </a>
+
+        <div class="support-card">
+          <div class="support-icon">♧</div>
+          <div>
+            <strong>Need assistance?</strong>
+            <span>Contact YAAVUM support</span>
+          </div>
+          <span class="support-arrow">↗</span>
+        </div>
+
+        <div class="admin-profile">
+          <div class="profile-avatar">KS</div>
+          <div>
+            <strong>Administrator</strong>
+            <span>Super Admin</span>
+          </div>
+          <span class="profile-more">•••</span>
+        </div>
+      </aside>
+
+      <!-- MAIN CONTENT -->
+      <main class="main-content">
+        <!-- TOPBAR -->
+        <header class="topbar">
+          <div class="breadcrumb">
+            <span>Workspace</span>
+            <span>›</span>
+            <strong>Manage Enquiries</strong>
+          </div>
+
+          <div class="topbar-right">
+            <div class="search-dashboard">
+              <span>⌕</span>
+              <input type="text" placeholder="Search dashboard..." />
+              <small>⌘ K</small>
+            </div>
+
+            <button class="notification-btn">♧</button>
+
+            <div class="top-admin">
+              <div class="top-avatar">KS</div>
+              <div>
+                <strong>Admin</strong>
+                <span>YAAVUM Team</span>
+              </div>
+            </div>
+          </div>
+        </header>
+
+        <!-- PAGE HEADING -->
+        <section class="page-heading">
+          <div>
+            <div class="eyebrow">
+              <span class="green-dot"></span>
+              CUSTOMER MANAGEMENT
+            </div>
+
+            <h1>Manage Enquiries <span class="heading-star">✦</span></h1>
+
+            <p>
+              Allows administrators to monitor customer enquiries and vendor
+              responses.
+            </p>
+          </div>
+
+          <div class="heading-actions">
+            <button class="date-btn">▦ Last 30 days⌄</button>
+            <button class="export-btn" id="exportBtn">↓ Export</button>
+          </div>
+        </section>
+
+        <!-- STATISTICS -->
+        <section class="stats-grid">
+          <div class="stat-card">
+            <div class="stat-top">
+              <div class="stat-icon customers-icon">♙</div>
+              <span class="growth">↗ 12.8%</span>
+            </div>
+            <p>Total Enquiries</p>
+            <h2 id="totalEnquiries">2,365</h2>
+            <div class="stat-bottom">
+              <span>All customer enquiries</span>
+              <div class="mini-bars teal-bars">
+                <i></i><i></i><i></i><i></i><i></i><i></i>
+              </div>
+            </div>
+          </div>
+
+          <div class="stat-card">
+            <div class="stat-top">
+              <div class="stat-icon pending-icon">◷</div>
+              <span class="growth">Needs attention</span>
+            </div>
+            <p>Pending Enquiries</p>
+            <h2 id="pendingEnquiries">846</h2>
+            <div class="stat-bottom">
+              <span>Awaiting vendor response</span>
+              <div class="mini-bars gold-bars">
+                <i></i><i></i><i></i><i></i><i></i><i></i>
+              </div>
+            </div>
+          </div>
+
+          <div class="stat-card">
+            <div class="stat-top">
+              <div class="stat-icon responded-icon">✓</div>
+              <span class="growth">↗ 18.2%</span>
+            </div>
+            <p>Responded Enquiries</p>
+            <h2 id="respondedEnquiries">1,284</h2>
+            <div class="stat-bottom">
+              <span>Vendor responses received</span>
+              <div class="mini-bars blue-bars">
+                <i></i><i></i><i></i><i></i><i></i><i></i>
+              </div>
+            </div>
+          </div>
+
+          <div class="stat-card">
+            <div class="stat-top">
+              <div class="stat-icon closed-icon">₹</div>
+              <span class="growth">↗ 9.6%</span>
+            </div>
+            <p>Closed Enquiries</p>
+            <h2 id="closedEnquiries">235</h2>
+            <div class="stat-bottom">
+              <span>Successfully completed</span>
+              <div class="mini-bars purple-bars">
+                <i></i><i></i><i></i><i></i><i></i><i></i>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ENQUIRY OVERVIEW -->
+        <section class="overview-grid">
+          <div class="content-card enquiry-overview">
+            <div class="card-heading">
+              <div>
+                <span class="section-label">ENQUIRY OVERVIEW</span>
+                <h3>Enquiry activity</h3>
+                <p>Monitor customer enquiries and vendor responses</p>
+              </div>
+              <span class="period-label">Monthly overview</span>
+            </div>
+
+            <div class="chart-summary">
+              <div>
+                <h2>2,365</h2>
+                <span>Total enquiries</span>
+              </div>
+              <div>
+                <h2>1,284</h2>
+                <span>Vendor responses</span>
+              </div>
+            </div>
+
+            <div class="chart-container">
+              <div class="chart-y-labels">
+                <span>120</span>
+                <span>90</span>
+                <span>60</span>
+                <span>30</span>
+                <span>0</span>
+              </div>
+
+              <div class="chart-area">
+                <div class="chart-grid-lines">
+                  <i></i><i></i><i></i><i></i><i></i>
+                </div>
+
+                <svg viewBox="0 0 650 180" preserveAspectRatio="none">
+                  <defs>
+                    <linearGradient id="chartFill" x1="0" y1="0" x2="0" y2="1">
+                      <stop
+                        offset="0%"
+                        stop-color="#168b7e"
+                        stop-opacity=".20"
+                      />
+                      <stop
+                        offset="100%"
+                        stop-color="#168b7e"
+                        stop-opacity="0"
+                      />
+                    </linearGradient>
+                  </defs>
+
+                  <path
+                    d="M0 155 L65 135 L130 145 L195 112 L260 125 L325 90 L390 100 L455 65 L520 80 L585 48 L650 20 L650 180 L0 180 Z"
+                    fill="url(#chartFill)"
+                  />
+
+                  <polyline
+                    points="0,155 65,135 130,145 195,112 260,125 325,90 390,100 455,65 520,80 585,48 650,20"
+                    fill="none"
+                    stroke="#148c7e"
+                    stroke-width="3"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+
+                  <polyline
+                    points="0,165 65,155 130,160 195,150 260,140 325,145 390,125 455,130 520,115 585,100 650,85"
+                    fill="none"
+                    stroke="#d8b36b"
+                    stroke-width="3"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+
+                <div class="chart-months">
+                  <span>Jan</span><span>Feb</span><span>Mar</span>
+                  <span>Apr</span><span>May</span><span>Jun</span>
+                  <span>Jul</span><span>Aug</span><span>Sep</span>
+                  <span>Oct</span><span>Nov</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="chart-legend">
+              <span><i class="legend-teal"></i> Enquiries</span>
+              <span><i class="legend-gold"></i> Responses</span>
+            </div>
+          </div>
+
+          <!-- STATUS CARD -->
+          <div class="content-card status-card">
+            <div class="card-heading">
+              <div>
+                <span class="section-label">RESPONSE TRACKING</span>
+                <h3>Enquiry status</h3>
+                <p>Response and completion breakdown</p>
+              </div>
+              <button class="more-btn">•••</button>
+            </div>
+
+            <div class="status-content">
+              <div class="donut-chart">
+                <div class="donut-inner">
+                  <h2 id="donutTotal">2,365</h2>
+                  <span>Total enquiries</span>
+                </div>
+              </div>
+
+              <div class="status-legend">
+                <div>
+                  <i class="approved-dot"></i>
+                  <div>
+                    <span>Responded</span>
+                    <strong>1,284 <small>54%</small></strong>
+                  </div>
+                </div>
+
+                <div>
+                  <i class="pending-dot"></i>
+                  <div>
+                    <span>Pending</span>
+                    <strong>846 <small>36%</small></strong>
+                  </div>
+                </div>
+
+                <div>
+                  <i class="rejected-dot"></i>
+                  <div>
+                    <span>Closed</span>
+                    <strong>235 <small>10%</small></strong>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ENQUIRY TABLE -->
+        <section class="content-card table-card">
+          <div class="table-header">
+            <div>
+              <span class="section-label">CUSTOMER COMMUNICATION</span>
+              <h3>All Enquiries</h3>
+              <p>
+                View and monitor enquiries submitted by customers to vendors.
+              </p>
+            </div>
+
+            <button class="refresh-btn" id="refreshBtn">↻ Refresh</button>
+          </div>
+
+          <!-- FILTERS -->
+          <div class="table-toolbar">
+            <div class="table-search">
+              <span>⌕</span>
+              <input
+                type="text"
+                id="searchInput"
+                placeholder="Search customer, vendor or enquiry ID..."
+              />
+            </div>
+
+            <select id="statusFilter">
+              <option value="all">All Status</option>
+              <option value="Pending">Pending</option>
+              <option value="Responded">Responded</option>
+              <option value="Closed">Closed</option>
+            </select>
+
+            <select id="categoryFilter">
+              <option value="all">All Categories</option>
+              <option value="Events">Events</option>
+              <option value="Services">Services</option>
+              <option value="Photography">Photography</option>
+              <option value="Catering">Catering</option>
+            </select>
+          </div>
+
+          <!-- TABLE -->
+          <div class="table-responsive">
+            <table>
+              <thead>
+                <tr>
+                  <th>ENQUIRY ID</th>
+                  <th>CUSTOMER</th>
+                  <th>VENDOR</th>
+                  <th>CATEGORY</th>
+                  <th>DATE</th>
+                  <th>STATUS</th>
+                  <th>ACTION</th>
+                </tr>
+              </thead>
+
+              <tbody id="enquiryTableBody"></tbody>
+            </table>
+
+            <div id="emptyMessage" class="empty-message">
+              No enquiries found.
+            </div>
+          </div>
+
+          <div class="table-footer">
+            <span id="resultCount">Showing 1–5 of 8 enquiries</span>
+
+            <div class="pagination">
+              <button id="prevPage">‹</button>
+              <button class="page-number active">1</button>
+              <button class="page-number">2</button>
+              <button id="nextPage">›</button>
+            </div>
+          </div>
+        </section>
+
+        <footer class="footer">
+          © 2026 YAAVUM Admin Console. All rights reserved.
+        </footer>
+      </main>
+    </div>
+
+    <!-- VIEW ENQUIRY MODAL -->
+    <div class="modal-overlay" id="enquiryModal">
+      <div class="modal">
+        <div class="modal-header">
+          <div>
+            <span class="section-label">ENQUIRY DETAILS</span>
+            <h2>Customer Enquiry</h2>
+          </div>
+          <button class="close-modal" id="closeModal">×</button>
+        </div>
+
+        <div class="modal-body" id="modalContent"></div>
+
+        <div class="modal-footer">
+          <button class="modal-close-btn" id="modalCloseBtn">Close</button>
+          <button class="modal-action-btn" id="markRespondedBtn">
+            Mark as Responded
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <script src="admin-enquiries.js"></script>
+  </body>
+</html>

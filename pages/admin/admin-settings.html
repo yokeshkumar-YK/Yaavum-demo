@@ -1,0 +1,1635 @@
+\<!doctype html>
+
+\
+<html lang="en">
+  \<head>
+    &#x20; \
+    <meta charset="UTF-8" />
+    &#x20; \
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    &#x20; \
+    <meta name="theme-color" content="#65005B" />
+
+    ```
+    <meta
+      name="description"
+      content="Manage YAAVUM platform settings, languages, notifications, support and administrator permissions."
+    />
+
+    <title>Admin Settings & Support | YAAVUM</title>
+
+    <!-- GOOGLE FONTS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&family=Noto+Sans+Tamil:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- LUCIDE ICONS -->
+    <script src="https://cdn.jsdelivr.net/npm/lucide@0.468.0/dist/umd/lucide.min.js"></script>
+
+    <!-- PAGE CSS -->
+    <link rel="stylesheet" href="../../css/admin/admin-settings.css" />
+
+    <!-- PAGE JS -->
+    <script src="../../js/admin/admin-settings.js" defer></script>
+    ``` \
+  </head>
+
+  \
+  <body>
+    \
+    <div class="dashboard-shell">
+      ```
+      <!-- ==========================================
+     SIDEBAR
+=========================================== -->
+
+      <aside class="sidebar" id="sidebar">
+        <a class="brand" href="../../index.html" aria-label="YAAVUM home">
+          <span class="brand-mark">Y</span>
+
+          <span class="brand-copy">
+            <strong>YAAVUM</strong>
+            <small>ADMIN CONSOLE</small>
+          </span>
+        </a>
+
+        <div class="sidebar-label">WORKSPACE</div>
+
+        <nav class="side-nav" aria-label="Admin navigation">
+          <a class="nav-link" href="admin-dashboard.html">
+            <i data-lucide="layout-dashboard"></i>
+            <span>Dashboard</span>
+          </a>
+
+          <a class="nav-link" href="manage-vendors.html">
+            <i data-lucide="store"></i>
+            <span>Manage Vendors</span>
+            <span class="nav-count">12</span>
+          </a>
+
+          <a class="nav-link" href="manage-customers.html">
+            <i data-lucide="users"></i>
+            <span>Manage Customers</span>
+          </a>
+
+          <a class="nav-link" href="manage-events.html">
+            <i data-lucide="calendar-days"></i>
+            <span>Manage Events</span>
+          </a>
+
+          <a class="nav-link" href="admin-services.html">
+            <i data-lucide="briefcase-business"></i>
+            <span>Manage Services</span>
+          </a>
+
+          <a class="nav-link" href="admin-enquiries.html">
+            <i data-lucide="messages-square"></i>
+            <span>Manage Enquiries</span>
+            <span class="nav-count alert-count">8</span>
+          </a>
+
+          <a class="nav-link" href="admin-bookings.html">
+            <i data-lucide="clipboard-list"></i>
+            <span>Manage Bookings</span>
+          </a>
+
+          <a class="nav-link" href="manage-reviews.html">
+            <i data-lucide="star"></i>
+            <span>Manage Reviews</span>
+          </a>
+
+          <a class="nav-link" href="admin-reports.html">
+            <i data-lucide="chart-no-axes-combined"></i>
+            <span>Reports & Analytics</span>
+          </a>
+        </nav>
+
+        <div class="sidebar-bottom">
+          <div class="sidebar-label">PREFERENCES</div>
+
+          <a class="nav-link active" href="admin-settings.html">
+            <i data-lucide="settings-2"></i>
+            <span>Admin Settings & Support</span>
+          </a>
+
+          <div class="sidebar-help">
+            <span class="help-icon">
+              <i data-lucide="headset"></i>
+            </span>
+
+            <div>
+              <strong>Need assistance?</strong>
+              <small>Contact YAAVUM support</small>
+            </div>
+
+            <a href="mailto:support@yaavum.in" aria-label="Email support">
+              <i data-lucide="arrow-up-right"></i>
+            </a>
+          </div>
+
+          <div class="sidebar-user">
+            <div class="avatar avatar-gold">KS</div>
+
+            <div class="user-meta">
+              <strong>Administrator</strong>
+              <small>Super Admin</small>
+            </div>
+
+            <button
+              class="icon-button user-menu"
+              id="user-menu"
+              aria-label="Administrator options"
+            >
+              <i data-lucide="ellipsis"></i>
+            </button>
+          </div>
+        </div>
+      </aside>
+
+      <!-- ==========================================
+     MAIN CONTENT
+=========================================== -->
+
+      <main class="main-content">
+        <!-- TOPBAR -->
+
+        <header class="topbar">
+          <div class="topbar-left">
+            <button
+              class="icon-button menu-toggle"
+              id="menu-toggle"
+              aria-label="Open navigation"
+            >
+              <i data-lucide="menu"></i>
+            </button>
+
+            <div class="breadcrumb">
+              <span>Workspace</span>
+              <i data-lucide="chevron-right"></i>
+              <strong>Admin Settings</strong>
+            </div>
+          </div>
+
+          <div class="topbar-actions">
+            <label class="search-box">
+              <i data-lucide="search"></i>
+
+              <input
+                id="global-search"
+                type="search"
+                placeholder="Search settings..."
+                aria-label="Search settings"
+              />
+
+              <kbd>⌘ K</kbd>
+            </label>
+
+            <button
+              class="icon-button notification-button"
+              id="notification-button"
+              aria-label="Notifications"
+            >
+              <i data-lucide="bell"></i>
+              <span class="notification-dot"></span>
+            </button>
+
+            <div class="topbar-divider"></div>
+
+            <div class="top-user">
+              <div class="avatar avatar-teal">KS</div>
+
+              <div>
+                <strong>Admin</strong>
+                <small>YAAVUM Team</small>
+              </div>
+            </div>
+          </div>
+        </header>
+
+        <!-- ==========================================
+         PAGE CONTENT
+    =========================================== -->
+
+        <div class="page-content admin-settings-page">
+          <div class="admin-settings-container">
+            <!-- BREADCRUMB -->
+
+            <div class="admin-breadcrumb">
+              <a href="admin-dashboard.html">Dashboard</a>
+
+              <i data-lucide="chevron-right"></i>
+
+              <span>Settings & Support</span>
+            </div>
+
+            <!-- PAGE HEADING -->
+
+            <section class="settings-heading">
+              <div>
+                <span class="settings-eyebrow"> PLATFORM CONFIGURATION </span>
+
+                <h1>Admin Settings <span>& Support</span></h1>
+
+                <p>
+                  Configure your YAAVUM platform, manage language preferences,
+                  notifications, administrator access and customer support
+                  operations from one place.
+                </p>
+              </div>
+
+              <div class="settings-heading-actions">
+                <span class="admin-status">
+                  <span class="status-dot"></span>
+                  Platform Operational
+                </span>
+
+                <a href="admin-dashboard.html" class="settings-back-btn">
+                  <i data-lucide="arrow-left"></i>
+                  Back to Dashboard
+                </a>
+              </div>
+            </section>
+
+            <!-- SECURITY NOTICE -->
+
+            <div class="security-notice">
+              <div class="security-notice-icon">
+                <i data-lucide="shield-check"></i>
+              </div>
+
+              <div>
+                <strong>Administrator Configuration Area</strong>
+
+                <p>
+                  Changes made here may affect the entire YAAVUM marketplace.
+                  Review configuration details before saving. Sensitive
+                  permissions should only be managed by authorized
+                  administrators.
+                </p>
+              </div>
+            </div>
+
+            <!-- OVERVIEW CARDS -->
+
+            <section class="settings-overview">
+              <article class="overview-card">
+                <div class="overview-icon purple">
+                  <i data-lucide="settings"></i>
+                </div>
+
+                <div>
+                  <span>Configuration Sections</span>
+                  <h2>7</h2>
+                  <small>Platform settings</small>
+                </div>
+              </article>
+
+              <article class="overview-card">
+                <div class="overview-icon orange">
+                  <i data-lucide="languages"></i>
+                </div>
+
+                <div>
+                  <span>Active Languages</span>
+                  <h2 id="active-language-count">2</h2>
+                  <small>English and Tamil</small>
+                </div>
+              </article>
+
+              <article class="overview-card">
+                <div class="overview-icon magenta">
+                  <i data-lucide="headset"></i>
+                </div>
+
+                <div>
+                  <span>Open Support Tickets</span>
+                  <h2 id="open-ticket-count">3</h2>
+                  <small>Require attention</small>
+                </div>
+              </article>
+
+              <article class="overview-card">
+                <div class="overview-icon green">
+                  <i data-lucide="shield-check"></i>
+                </div>
+
+                <div>
+                  <span>Platform Status</span>
+                  <h2 id="platform-status">Active</h2>
+                  <small>Normal operation</small>
+                </div>
+              </article>
+            </section>
+
+            <!-- ==========================================
+                 SETTINGS WORKSPACE
+            =========================================== -->
+
+            <section class="settings-workspace">
+              <!-- SETTINGS SIDEBAR -->
+
+              <aside class="settings-sidebar">
+                <div class="sidebar-heading">SETTINGS MENU</div>
+
+                <button
+                  class="settings-tab active"
+                  data-tab="general"
+                  type="button"
+                >
+                  <i data-lucide="sliders-horizontal"></i>
+                  <span>General Settings</span>
+                  <i data-lucide="chevron-right" class="tab-arrow"></i>
+                </button>
+
+                <button class="settings-tab" data-tab="languages" type="button">
+                  <i data-lucide="languages"></i>
+                  <span>Language Settings</span>
+                  <i data-lucide="chevron-right" class="tab-arrow"></i>
+                </button>
+
+                <button
+                  class="settings-tab"
+                  data-tab="notifications"
+                  type="button"
+                >
+                  <i data-lucide="bell-ring"></i>
+                  <span>Notifications</span>
+                  <i data-lucide="chevron-right" class="tab-arrow"></i>
+                </button>
+
+                <button
+                  class="settings-tab"
+                  data-tab="categories"
+                  type="button"
+                >
+                  <i data-lucide="shapes"></i>
+                  <span>Category Defaults</span>
+                  <i data-lucide="chevron-right" class="tab-arrow"></i>
+                </button>
+
+                <button class="settings-tab" data-tab="support" type="button">
+                  <i data-lucide="headset"></i>
+                  <span>Support Management</span>
+                  <i data-lucide="chevron-right" class="tab-arrow"></i>
+                </button>
+
+                <button class="settings-tab" data-tab="roles" type="button">
+                  <i data-lucide="shield-check"></i>
+                  <span>Roles & Permissions</span>
+                  <i data-lucide="chevron-right" class="tab-arrow"></i>
+                </button>
+
+                <button
+                  class="settings-tab"
+                  data-tab="maintenance"
+                  type="button"
+                >
+                  <i data-lucide="wrench"></i>
+                  <span>Maintenance</span>
+                  <i data-lucide="chevron-right" class="tab-arrow"></i>
+                </button>
+
+                <div class="sidebar-divider"></div>
+
+                <div class="sidebar-heading">QUICK NAVIGATION</div>
+
+                <a class="sidebar-link" href="admin-dashboard.html">
+                  <i data-lucide="layout-dashboard"></i>
+                  Dashboard
+                  <i data-lucide="arrow-up-right"></i>
+                </a>
+
+                <a class="sidebar-link" href="admin-reports.html">
+                  <i data-lucide="chart-no-axes-combined"></i>
+                  Reports
+                  <i data-lucide="arrow-up-right"></i>
+                </a>
+
+                <a class="sidebar-link" href="admin-services.html">
+                  <i data-lucide="briefcase-business"></i>
+                  Manage Services
+                  <i data-lucide="arrow-up-right"></i>
+                </a>
+              </aside>
+
+              <!-- SETTINGS CONTENT -->
+
+              <div class="settings-content">
+                <!-- ==================================
+                         GENERAL SETTINGS
+                    =================================== -->
+
+                <section class="settings-panel active" id="general-panel">
+                  <div class="panel-heading">
+                    <div>
+                      <span class="panel-label"> PLATFORM CONFIGURATION </span>
+
+                      <h2>General Settings</h2>
+
+                      <p>
+                        Manage your platform identity and primary contact
+                        information.
+                      </p>
+                    </div>
+
+                    <div class="panel-icon">
+                      <i data-lucide="settings"></i>
+                    </div>
+                  </div>
+
+                  <form class="settings-form" data-form="general">
+                    <div class="form-section">
+                      <h3>Platform Information</h3>
+
+                      <div class="form-grid">
+                        <div class="form-group">
+                          <label for="platform-name"> Platform Name </label>
+
+                          <input
+                            type="text"
+                            id="platform-name"
+                            name="platformName"
+                            value="YAAVUM"
+                            required
+                          />
+                        </div>
+
+                        <div class="form-group">
+                          <label for="platform-tagline">
+                            Platform Tagline
+                          </label>
+
+                          <input
+                            type="text"
+                            id="platform-tagline"
+                            name="tagline"
+                            value="Every Celebration Finds Its Experts."
+                          />
+                        </div>
+
+                        <div class="form-group">
+                          <label for="support-email"> Support Email </label>
+
+                          <input
+                            type="email"
+                            id="support-email"
+                            name="supportEmail"
+                            value="support@yaavum.in"
+                            required
+                          />
+                        </div>
+
+                        <div class="form-group">
+                          <label for="support-phone"> Support Phone </label>
+
+                          <input
+                            type="tel"
+                            id="support-phone"
+                            name="supportPhone"
+                            placeholder="Enter support phone number"
+                          />
+                        </div>
+
+                        <div class="form-group">
+                          <label for="platform-website"> Website URL </label>
+
+                          <input
+                            type="url"
+                            id="platform-website"
+                            name="website"
+                            value="https://yaavum.in"
+                          />
+                        </div>
+
+                        <div class="form-group">
+                          <label for="default-timezone">
+                            Default Timezone
+                          </label>
+
+                          <select id="default-timezone" name="timezone">
+                            <option value="Asia/Kolkata">
+                              India Standard Time (IST)
+                            </option>
+                            <option value="UTC">
+                              Coordinated Universal Time (UTC)
+                            </option>
+                          </select>
+                        </div>
+                      </div>
+                    </div>
+
+                    <div class="form-section">
+                      <h3>Brand Appearance</h3>
+
+                      <div class="form-grid">
+                        <div class="form-group">
+                          <label for="primary-color">
+                            Primary Brand Colour
+                          </label>
+
+                          <div class="color-input-wrapper">
+                            <input
+                              type="color"
+                              id="primary-color"
+                              name="primaryColor"
+                              value="#65005B"
+                            />
+
+                            <span id="primary-color-value"> #65005B </span>
+                          </div>
+                        </div>
+
+                        <div class="form-group">
+                          <label for="accent-color">
+                            Accent Brand Colour
+                          </label>
+
+                          <div class="color-input-wrapper">
+                            <input
+                              type="color"
+                              id="accent-color"
+                              name="accentColor"
+                              value="#F28A24"
+                            />
+
+                            <span id="accent-color-value"> #F28A24 </span>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+
+                    <div class="impact-note">
+                      <i data-lucide="info"></i>
+
+                      <span>
+                        Platform identity and contact information may be
+                        displayed across customer-facing pages and
+                        notifications.
+                      </span>
+                    </div>
+
+                    <div class="form-actions">
+                      <button
+                        type="button"
+                        class="btn-reset"
+                        data-reset="general"
+                      >
+                        <i data-lucide="rotate-ccw"></i>
+                        Reset
+                      </button>
+
+                      <button type="submit" class="btn-save">
+                        <i data-lucide="save"></i>
+                        Save Settings
+                      </button>
+                    </div>
+                  </form>
+                </section>
+
+                <!-- ==================================
+                         LANGUAGE SETTINGS
+                    =================================== -->
+
+                <section class="settings-panel" id="languages-panel">
+                  <div class="panel-heading">
+                    <div>
+                      <span class="panel-label"> MULTILINGUAL EXPERIENCE </span>
+
+                      <h2>Language Settings</h2>
+
+                      <p>
+                        Configure the languages available throughout the YAAVUM
+                        platform.
+                      </p>
+                    </div>
+
+                    <div class="panel-icon">
+                      <i data-lucide="languages"></i>
+                    </div>
+                  </div>
+
+                  <form class="settings-form" data-form="languages">
+                    <div class="form-section">
+                      <h3>Available Languages</h3>
+
+                      <div class="language-option">
+                        <div class="language-info">
+                          <div class="language-symbol">EN</div>
+
+                          <div>
+                            <strong>English</strong>
+                            <small> Primary platform language </small>
+                          </div>
+                        </div>
+
+                        <label class="switch">
+                          <input
+                            type="checkbox"
+                            name="englishEnabled"
+                            checked
+                          />
+                          <span class="slider"></span>
+                        </label>
+                      </div>
+
+                      <div class="language-option">
+                        <div class="language-info">
+                          <div class="language-symbol tamil">தமிழ்</div>
+
+                          <div>
+                            <strong>Tamil</strong>
+                            <small> Tamil Nadu regional language </small>
+                          </div>
+                        </div>
+
+                        <label class="switch">
+                          <input type="checkbox" name="tamilEnabled" checked />
+                          <span class="slider"></span>
+                        </label>
+                      </div>
+                    </div>
+
+                    <div class="form-section">
+                      <h3>Default Language</h3>
+
+                      <div class="form-group">
+                        <label for="default-language">
+                          Select Default Language
+                        </label>
+
+                        <select id="default-language" name="defaultLanguage">
+                          <option value="en">English</option>
+                          <option value="ta">Tamil</option>
+                        </select>
+                      </div>
+                    </div>
+
+                    <div class="impact-note">
+                      <i data-lucide="info"></i>
+
+                      <span>
+                        Enabling a language here does not automatically
+                        translate website content. Translation files must also
+                        be maintained in the application.
+                      </span>
+                    </div>
+
+                    <div class="form-actions">
+                      <button
+                        type="button"
+                        class="btn-reset"
+                        data-reset="languages"
+                      >
+                        <i data-lucide="rotate-ccw"></i>
+                        Reset
+                      </button>
+
+                      <button type="submit" class="btn-save">
+                        <i data-lucide="save"></i>
+                        Save Languages
+                      </button>
+                    </div>
+                  </form>
+                </section>
+
+                <!-- ==================================
+                         NOTIFICATIONS
+                    =================================== -->
+
+                <section class="settings-panel" id="notifications-panel">
+                  <div class="panel-heading">
+                    <div>
+                      <span class="panel-label"> COMMUNICATION CONTROL </span>
+
+                      <h2>Notifications</h2>
+
+                      <p>
+                        Manage platform notification preferences and message
+                        templates.
+                      </p>
+                    </div>
+
+                    <div class="panel-icon">
+                      <i data-lucide="bell-ring"></i>
+                    </div>
+                  </div>
+
+                  <form class="settings-form" data-form="notifications">
+                    <div class="form-section">
+                      <h3>Notification Channels</h3>
+
+                      <div class="language-option">
+                        <div>
+                          <strong>Email Notifications</strong>
+                          <small> Send updates through email. </small>
+                        </div>
+
+                        <label class="switch">
+                          <input type="checkbox" name="emailEnabled" checked />
+                          <span class="slider"></span>
+                        </label>
+                      </div>
+
+                      <div class="language-option">
+                        <div>
+                          <strong>SMS Notifications</strong>
+                          <small> Send updates through SMS. </small>
+                        </div>
+
+                        <label class="switch">
+                          <input type="checkbox" name="smsEnabled" checked />
+                          <span class="slider"></span>
+                        </label>
+                      </div>
+
+                      <div class="language-option">
+                        <div>
+                          <strong>Admin Alerts</strong>
+                          <small>
+                            Receive important platform activity notifications.
+                          </small>
+                        </div>
+
+                        <label class="switch">
+                          <input type="checkbox" name="adminAlerts" checked />
+                          <span class="slider"></span>
+                        </label>
+                      </div>
+                    </div>
+
+                    <div class="form-section">
+                      <h3>Email Template Configuration</h3>
+
+                      <div class="form-group">
+                        <label for="enquiry-template">
+                          New Enquiry Email Message
+                        </label>
+
+                        <textarea
+                          id="enquiry-template"
+                          name="enquiryTemplate"
+                          rows="5"
+                        >
+Hello {{customer_name}}, your enquiry has been received successfully. Our team will get back to you shortly.</textarea
+                        >
+
+                        <small class="field-hint">
+                          Available placeholders: {{customer_name}},
+                          {{vendor_name}}, {{enquiry_id}}
+                        </small>
+                      </div>
+
+                      <div class="form-group">
+                        <label for="vendor-template">
+                          Vendor Approval Email Message
+                        </label>
+
+                        <textarea
+                          id="vendor-template"
+                          name="vendorTemplate"
+                          rows="5"
+                        >
+Congratulations {{vendor_name}}! Your YAAVUM vendor account has been approved.</textarea
+                        >
+
+                        <small class="field-hint">
+                          Available placeholders: {{vendor_name}}, {{vendor_id}}
+                        </small>
+                      </div>
+                    </div>
+
+                    <div class="impact-note">
+                      <i data-lucide="info"></i>
+
+                      <span>
+                        These settings store notification preferences and
+                        template text. Actual email and SMS delivery requires
+                        backend notification services.
+                      </span>
+                    </div>
+
+                    <div class="form-actions">
+                      <button
+                        type="button"
+                        class="btn-reset"
+                        data-reset="notifications"
+                      >
+                        <i data-lucide="rotate-ccw"></i>
+                        Reset
+                      </button>
+
+                      <button type="submit" class="btn-save">
+                        <i data-lucide="save"></i>
+                        Save Notifications
+                      </button>
+                    </div>
+                  </form>
+                </section>
+
+                <!-- ==================================
+                         CATEGORY DEFAULTS
+                    =================================== -->
+
+                <section class="settings-panel" id="categories-panel">
+                  <div class="panel-heading">
+                    <div>
+                      <span class="panel-label">
+                        MARKETPLACE CONFIGURATION
+                      </span>
+
+                      <h2>Category Defaults</h2>
+
+                      <p>
+                        Configure default listing and approval behaviour for
+                        marketplace categories and services.
+                      </p>
+                    </div>
+
+                    <div class="panel-icon">
+                      <i data-lucide="shapes"></i>
+                    </div>
+                  </div>
+
+                  <form class="settings-form" data-form="categories">
+                    <div class="form-section">
+                      <h3>Vendor Listing Defaults</h3>
+
+                      <div class="form-grid">
+                        <div class="form-group">
+                          <label for="vendor-approval">
+                            New Vendor Approval
+                          </label>
+
+                          <select id="vendor-approval" name="vendorApproval">
+                            <option value="manual">Manual Approval</option>
+
+                            <option value="automatic">
+                              Automatic Approval
+                            </option>
+                          </select>
+                        </div>
+
+                        <div class="form-group">
+                          <label for="listing-status">
+                            Default Listing Status
+                          </label>
+
+                          <select id="listing-status" name="listingStatus">
+                            <option value="pending">Pending Review</option>
+
+                            <option value="draft">Draft</option>
+
+                            <option value="active">Active</option>
+                          </select>
+                        </div>
+
+                        <div class="form-group">
+                          <label for="category-visibility">
+                            New Category Visibility
+                          </label>
+
+                          <select
+                            id="category-visibility"
+                            name="categoryVisibility"
+                          >
+                            <option value="hidden">
+                              Hidden Until Approved
+                            </option>
+
+                            <option value="visible">Visible Immediately</option>
+                          </select>
+                        </div>
+
+                        <div class="form-group">
+                          <label for="vendor-listing-limit">
+                            Default Vendor Listing Limit
+                          </label>
+
+                          <input
+                            type="number"
+                            id="vendor-listing-limit"
+                            name="listingLimit"
+                            min="1"
+                            max="100"
+                            value="10"
+                          />
+                        </div>
+                      </div>
+                    </div>
+
+                    <div class="impact-note">
+                      <i data-lucide="info"></i>
+
+                      <span>
+                        These are default configuration preferences. Existing
+                        vendor listings and category records are not
+                        automatically modified.
+                      </span>
+                    </div>
+
+                    <div class="form-actions">
+                      <button
+                        type="button"
+                        class="btn-reset"
+                        data-reset="categories"
+                      >
+                        <i data-lucide="rotate-ccw"></i>
+                        Reset
+                      </button>
+
+                      <button type="submit" class="btn-save">
+                        <i data-lucide="save"></i>
+                        Save Defaults
+                      </button>
+                    </div>
+                  </form>
+
+                  <div class="support-queue-card">
+                    <div class="support-queue-heading">
+                      <div>
+                        <span class="panel-label"> CATEGORY MANAGEMENT </span>
+
+                        <h3>Manage Marketplace Categories</h3>
+                      </div>
+                    </div>
+
+                    <p class="field-hint">
+                      Manage event and service categories, including their names
+                      and availability.
+                    </p>
+
+                    <a href="admin-services.html" class="manage-support-btn">
+                      <i data-lucide="external-link"></i>
+                      Open Services & Categories
+                    </a>
+                  </div>
+                </section>
+
+                <!-- ==================================
+                         SUPPORT MANAGEMENT
+                    =================================== -->
+
+                <section class="settings-panel" id="support-panel">
+                  <div class="panel-heading">
+                    <div>
+                      <span class="panel-label"> CUSTOMER ASSISTANCE </span>
+
+                      <h2>Support Management</h2>
+
+                      <p>
+                        Configure support operations and review customer
+                        assistance requests.
+                      </p>
+                    </div>
+
+                    <div class="panel-icon">
+                      <i data-lucide="headset"></i>
+                    </div>
+                  </div>
+
+                  <form class="settings-form" data-form="support">
+                    <div class="form-section">
+                      <h3>Support Configuration</h3>
+
+                      <div class="form-grid">
+                        <div class="form-group">
+                          <label for="support-sla">
+                            First Response Target
+                          </label>
+
+                          <select id="support-sla" name="responseTarget">
+                            <option value="1">Within 1 hour</option>
+
+                            <option value="4" selected>Within 4 hours</option>
+
+                            <option value="8">Within 8 hours</option>
+
+                            <option value="24">Within 24 hours</option>
+                          </select>
+                        </div>
+
+                        <div class="form-group">
+                          <label for="support-priority">
+                            Default Ticket Priority
+                          </label>
+
+                          <select id="support-priority" name="defaultPriority">
+                            <option value="normal">Normal</option>
+
+                            <option value="high">High</option>
+
+                            <option value="urgent">Urgent</option>
+                          </select>
+                        </div>
+                      </div>
+
+                      <div class="language-option">
+                        <div>
+                          <strong>Enable Support Requests</strong>
+                          <small>
+                            Allow customers to submit support requests.
+                          </small>
+                        </div>
+
+                        <label class="switch">
+                          <input
+                            type="checkbox"
+                            name="supportEnabled"
+                            checked
+                          />
+                          <span class="slider"></span>
+                        </label>
+                      </div>
+                    </div>
+
+                    <div class="form-actions">
+                      <button
+                        type="button"
+                        class="btn-reset"
+                        data-reset="support"
+                      >
+                        <i data-lucide="rotate-ccw"></i>
+                        Reset
+                      </button>
+
+                      <button type="submit" class="btn-save">
+                        <i data-lucide="save"></i>
+                        Save Support Settings
+                      </button>
+                    </div>
+                  </form>
+
+                  <!-- SUPPORT QUEUE -->
+
+                  <div class="support-queue-card">
+                    <div class="support-queue-heading">
+                      <div>
+                        <span class="panel-label"> CUSTOMER SUPPORT </span>
+
+                        <h3>Recent Support Tickets</h3>
+                      </div>
+
+                      <span class="queue-count">
+                        <i data-lucide="circle-dot"></i>
+                        3 Open Tickets
+                      </span>
+                    </div>
+
+                    <div class="support-table-wrapper">
+                      <table class="support-table">
+                        <thead>
+                          <tr>
+                            <th>Ticket ID</th>
+                            <th>Customer</th>
+                            <th>Subject</th>
+                            <th>Priority</th>
+                            <th>Status</th>
+                            <th>Action</th>
+                          </tr>
+                        </thead>
+
+                        <tbody>
+                          <tr>
+                            <td>#YSP1024</td>
+                            <td>Arun Kumar</td>
+                            <td>Booking Assistance</td>
+                            <td>
+                              <span class="priority urgent"> Urgent </span>
+                            </td>
+                            <td>
+                              <span class="ticket-status pending">
+                                Pending
+                              </span>
+                            </td>
+                            <td>
+                              <button
+                                class="ticket-view-btn"
+                                data-ticket="YSP1024"
+                                type="button"
+                              >
+                                View
+                              </button>
+                            </td>
+                          </tr>
+
+                          <tr>
+                            <td>#YSP1023</td>
+                            <td>Priya S</td>
+                            <td>Vendor Enquiry</td>
+                            <td>
+                              <span class="priority high"> High </span>
+                            </td>
+                            <td>
+                              <span class="ticket-status progress">
+                                In Progress
+                              </span>
+                            </td>
+                            <td>
+                              <button
+                                class="ticket-view-btn"
+                                data-ticket="YSP1023"
+                                type="button"
+                              >
+                                View
+                              </button>
+                            </td>
+                          </tr>
+
+                          <tr>
+                            <td>#YSP1022</td>
+                            <td>Mohammed R</td>
+                            <td>Account Assistance</td>
+                            <td>
+                              <span class="priority normal"> Normal </span>
+                            </td>
+                            <td>
+                              <span class="ticket-status pending">
+                                Pending
+                              </span>
+                            </td>
+                            <td>
+                              <button
+                                class="ticket-view-btn"
+                                data-ticket="YSP1022"
+                                type="button"
+                              >
+                                View
+                              </button>
+                            </td>
+                          </tr>
+                        </tbody>
+                      </table>
+                    </div>
+
+                    <a href="admin-enquiries.html" class="manage-support-btn">
+                      <i data-lucide="messages-square"></i>
+                      Open Enquiry Management
+                      <i data-lucide="arrow-up-right"></i>
+                    </a>
+                  </div>
+                </section>
+
+                <!-- ==================================
+                         ROLES & PERMISSIONS
+                    =================================== -->
+
+                <section class="settings-panel" id="roles-panel">
+                  <div class="panel-heading">
+                    <div>
+                      <span class="panel-label"> ACCESS CONTROL </span>
+
+                      <h2>Roles & Permissions</h2>
+
+                      <p>
+                        Review administrator roles and their permitted
+                        activities.
+                      </p>
+                    </div>
+
+                    <div class="panel-icon">
+                      <i data-lucide="shield-check"></i>
+                    </div>
+                  </div>
+
+                  <div class="permission-warning">
+                    <i data-lucide="alert-triangle"></i>
+
+                    <div>
+                      <strong>Restricted Configuration</strong>
+
+                      <p>
+                        Role and permission changes should only be made by an
+                        authorized Super Admin. This static frontend
+                        demonstrates the interface; actual access control must
+                        be enforced securely on the server.
+                      </p>
+                    </div>
+                  </div>
+
+                  <div class="roles-table-wrapper">
+                    <table class="roles-table">
+                      <thead>
+                        <tr>
+                          <th>Role</th>
+                          <th>Dashboard</th>
+                          <th>Manage Users</th>
+                          <th>Manage Vendors</th>
+                          <th>Manage Settings</th>
+                        </tr>
+                      </thead>
+
+                      <tbody>
+                        <tr>
+                          <td>
+                            <strong>Super Admin</strong>
+                            <small>Full platform access</small>
+                            <span class="role-badge super"> Full Access </span>
+                          </td>
+
+                          <td>Full</td>
+                          <td>Full</td>
+                          <td>Full</td>
+                          <td>Full</td>
+                        </tr>
+
+                        <tr>
+                          <td>
+                            <strong>Administrator</strong>
+                            <small>Platform management</small>
+                            <span class="role-badge admin"> Admin </span>
+                          </td>
+
+                          <td>Full</td>
+                          <td>Limited</td>
+                          <td>Full</td>
+                          <td>Restricted</td>
+                        </tr>
+
+                        <tr>
+                          <td>
+                            <strong>Moderator</strong>
+                            <small>Content moderation</small>
+                            <span class="role-badge limited"> Limited </span>
+                          </td>
+
+                          <td>View</td>
+                          <td>View</td>
+                          <td>Limited</td>
+                          <td>No Access</td>
+                        </tr>
+
+                        <tr>
+                          <td>
+                            <strong>Support Agent</strong>
+                            <small>Customer assistance</small>
+                            <span class="role-badge limited"> Limited </span>
+                          </td>
+
+                          <td>View</td>
+                          <td>Limited</td>
+                          <td>View</td>
+                          <td>No Access</td>
+                        </tr>
+                      </tbody>
+                    </table>
+                  </div>
+
+                  <div class="impact-note warning-note">
+                    <i data-lucide="lock"></i>
+
+                    <span>
+                      Permission management is currently informational. Connect
+                      this section to your authentication and authorization
+                      backend before allowing role changes.
+                    </span>
+                  </div>
+                </section>
+
+                <!-- ==================================
+                         MAINTENANCE
+                    =================================== -->
+
+                <section class="settings-panel" id="maintenance-panel">
+                  <div class="panel-heading">
+                    <div>
+                      <span class="panel-label"> PLATFORM OPERATIONS </span>
+
+                      <h2>Maintenance Settings</h2>
+
+                      <p>
+                        Configure temporary maintenance preferences for the
+                        YAAVUM platform.
+                      </p>
+                    </div>
+
+                    <div class="panel-icon">
+                      <i data-lucide="wrench"></i>
+                    </div>
+                  </div>
+
+                  <form class="settings-form" data-form="maintenance">
+                    <div class="maintenance-status-card">
+                      <div class="maintenance-status-info">
+                        <span class="panel-label">
+                          CURRENT PLATFORM STATUS
+                        </span>
+
+                        <h3 id="maintenance-heading">
+                          Platform is Operational
+                        </h3>
+
+                        <p id="maintenance-description">
+                          Customers and vendors can currently access the
+                          platform.
+                        </p>
+                      </div>
+
+                      <label class="switch maintenance-switch">
+                        <input
+                          type="checkbox"
+                          id="maintenance-mode"
+                          name="maintenanceMode"
+                        />
+
+                        <span class="slider"></span>
+                      </label>
+                    </div>
+
+                    <div class="form-section">
+                      <h3>Maintenance Information</h3>
+
+                      <div class="form-group">
+                        <label for="maintenance-message">
+                          Maintenance Message
+                        </label>
+
+                        <textarea
+                          id="maintenance-message"
+                          name="maintenanceMessage"
+                          rows="4"
+                          placeholder="Enter the message displayed to visitors..."
+                        >
+YAAVUM is temporarily unavailable while we improve your experience. Please check back shortly.</textarea
+                        >
+                      </div>
+
+                      <div class="form-grid">
+                        <div class="form-group">
+                          <label for="maintenance-start">
+                            Scheduled Start
+                          </label>
+
+                          <input
+                            type="datetime-local"
+                            id="maintenance-start"
+                            name="maintenanceStart"
+                          />
+                        </div>
+
+                        <div class="form-group">
+                          <label for="maintenance-end"> Scheduled End </label>
+
+                          <input
+                            type="datetime-local"
+                            id="maintenance-end"
+                            name="maintenanceEnd"
+                          />
+                        </div>
+                      </div>
+                    </div>
+
+                    <div class="impact-note warning-note">
+                      <i data-lucide="alert-triangle"></i>
+
+                      <span>
+                        Activating maintenance mode may interrupt customer and
+                        vendor access. This demo only saves the setting locally;
+                        it does not disable the live website.
+                      </span>
+                    </div>
+
+                    <div class="form-actions">
+                      <button
+                        type="button"
+                        class="btn-reset"
+                        data-reset="maintenance"
+                      >
+                        <i data-lucide="rotate-ccw"></i>
+                        Reset
+                      </button>
+
+                      <button type="submit" class="btn-save">
+                        <i data-lucide="save"></i>
+                        Save Maintenance Settings
+                      </button>
+                    </div>
+                  </form>
+                </section>
+              </div>
+            </section>
+
+            <!-- ==========================================
+                 AUDIT HISTORY
+            =========================================== -->
+
+            <section class="audit-section">
+              <div class="audit-heading">
+                <div>
+                  <span class="panel-label"> ADMIN ACTIVITY </span>
+
+                  <h2>Recent Audit History</h2>
+
+                  <p>Review settings changes recorded in this browser.</p>
+                </div>
+
+                <div class="audit-icon">
+                  <i data-lucide="history"></i>
+                </div>
+              </div>
+
+              <div class="audit-table-wrapper">
+                <table class="audit-table">
+                  <thead>
+                    <tr>
+                      <th>Activity</th>
+                      <th>Administrator</th>
+                      <th>Date & Time</th>
+                      <th>Status</th>
+                    </tr>
+                  </thead>
+
+                  <tbody id="audit-table-body">
+                    <tr>
+                      <td>
+                        <strong>Settings page accessed</strong>
+                        <small>Admin settings</small>
+                      </td>
+
+                      <td>Administrator</td>
+                      <td>Current session</td>
+
+                      <td>
+                        <span class="audit-success"> Recorded </span>
+                      </td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+
+              <div class="audit-footer">
+                <span id="audit-count"> Showing recent activity </span>
+
+                <button type="button" id="clear-audit">
+                  Clear Local History
+                </button>
+              </div>
+            </section>
+
+            <!-- ==========================================
+                 QUICK LINKS
+            =========================================== -->
+
+            <section class="settings-quick-links">
+              <a href="admin-dashboard.html" class="quick-link-card">
+                <span class="quick-link-icon">
+                  <i data-lucide="layout-dashboard"></i>
+                </span>
+
+                <div>
+                  <strong>Admin Dashboard</strong>
+                  <small>Return to platform overview</small>
+                </div>
+
+                <i data-lucide="arrow-up-right"></i>
+              </a>
+
+              <a href="admin-reports.html" class="quick-link-card">
+                <span class="quick-link-icon orange">
+                  <i data-lucide="chart-no-axes-combined"></i>
+                </span>
+
+                <div>
+                  <strong>Reports & Analytics</strong>
+                  <small>Review platform performance</small>
+                </div>
+
+                <i data-lucide="arrow-up-right"></i>
+              </a>
+
+              <a href="admin-enquiries.html" class="quick-link-card">
+                <span class="quick-link-icon green">
+                  <i data-lucide="messages-square"></i>
+                </span>
+
+                <div>
+                  <strong>Enquiry Management</strong>
+                  <small>Review customer enquiries</small>
+                </div>
+
+                <i data-lucide="arrow-up-right"></i>
+              </a>
+            </section>
+
+            <!-- FOOTER -->
+
+            <footer class="page-footer">
+              <span>
+                © <span id="current-year"></span>
+                YAAVUM. Every Celebration Finds Its Experts.
+              </span>
+
+              <span>
+                Admin Console
+                <i class="footer-status"></i>
+                All systems operational
+              </span>
+            </footer>
+          </div>
+        </div>
+      </main>
+      ``` \
+    </div>
+
+    \<!-- ==========================================      SIDEBAR OVERLAY ========================================== -->
+
+    \
+    <div class="sidebar-overlay" id="sidebar-overlay">\</div>
+
+    \<!-- ==========================================      SUPPORT TICKET MODAL ========================================== -->
+
+    \
+    <div class="settings-modal" id="ticket-modal">
+      ```
+      <div class="modal-overlay" data-close-modal></div>
+
+      <div class="modal-card">
+        <div class="modal-icon">
+          <i data-lucide="headset"></i>
+        </div>
+
+        <span class="panel-label">SUPPORT REQUEST</span>
+
+        <h2 id="ticket-modal-title">Support Ticket</h2>
+
+        <p id="ticket-modal-description">
+          Ticket information will appear here.
+        </p>
+
+        <div class="form-group">
+          <label for="ticket-status-select"> Update Ticket Status </label>
+
+          <select id="ticket-status-select">
+            <option value="Pending">Pending</option>
+            <option value="In Progress">In Progress</option>
+            <option value="Resolved">Resolved</option>
+          </select>
+        </div>
+
+        <div class="modal-actions">
+          <button type="button" class="btn-reset" data-close-modal>
+            Close
+          </button>
+
+          <button type="button" class="btn-save" id="update-ticket">
+            <i data-lucide="check"></i>
+            Update Status
+          </button>
+        </div>
+      </div>
+      ``` \
+    </div>
+
+    \<!-- ==========================================
+&#x20;    CONFIRMATION MODAL
+\========================================== -->
+
+    \
+    <div class="settings-modal" id="confirmation-modal">
+      ```
+      <div class="modal-overlay" data-close-confirmation></div>
+
+      <div class="modal-card">
+        <div class="modal-icon warning">
+          <i data-lucide="alert-triangle"></i>
+        </div>
+
+        <h2 id="confirmation-title">Confirm Action</h2>
+
+        <p id="confirmation-message">Are you sure you want to continue?</p>
+
+        <div class="modal-actions">
+          <button type="button" class="btn-reset" id="cancel-confirmation">
+            Cancel
+          </button>
+
+          <button type="button" class="btn-danger" id="confirm-action">
+            Confirm
+          </button>
+        </div>
+      </div>
+      ``` \
+    </div>
+
+    \<!-- ==========================================      TOAST ========================================== -->
+
+    \
+    <div
+      class="settings-toast"
+      id="settings-toast"
+      role="status"
+      aria-live="polite"
+    >
+      \<i data-lucide="check-circle">\</i> \<span id="toast-message"
+        >Settings saved successfully.\</span
+      >
+      \
+    </div>
+
+    \
+  </body>
+  \
+</html>

@@ -1,0 +1,670 @@
+/* =====================================
+   VENDOR DASHBOARD
+===================================== */
+
+.vendor-dashboard {
+    background: #faf9f6;
+    padding: 55px 20px 80px;
+    min-height: 600px;
+}
+
+.dashboard-container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+
+/* =====================================
+   DASHBOARD WELCOME
+===================================== */
+
+.dashboard-welcome {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 25px;
+    margin-bottom: 35px;
+}
+
+.dashboard-label {
+    display: inline-block;
+    color: #b58b4c;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+}
+
+.dashboard-welcome h1 {
+    font-family: "Playfair Display", serif;
+    color: #263b35;
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+.dashboard-welcome h1 span {
+    color: #b58b4c;
+}
+
+.dashboard-welcome p {
+    color: #777;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.dashboard-profile-btn {
+    display: inline-block;
+    padding: 13px 20px;
+    background: #263b35;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 5px;
+    font-size: 13px;
+    font-weight: 600;
+    white-space: nowrap;
+    transition: background 0.3s;
+}
+
+.dashboard-profile-btn:hover {
+    background: #b58b4c;
+}
+
+
+/* =====================================
+   BUSINESS OVERVIEW
+===================================== */
+
+.business-overview {
+    margin-bottom: 30px;
+}
+
+.business-card {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    background: #fff;
+    border: 1px solid #eee9df;
+    border-radius: 10px;
+    padding: 25px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.035);
+}
+
+.business-icon {
+    width: 65px;
+    height: 65px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #f4eee3;
+    color: #b58b4c;
+    border-radius: 10px;
+    font-size: 30px;
+}
+
+.business-details {
+    flex: 1;
+}
+
+.overview-caption {
+    color: #b58b4c;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+}
+
+.business-details h2 {
+    color: #263b35;
+    font-family: "Playfair Display", serif;
+    font-size: 22px;
+    margin: 5px 0;
+}
+
+.business-details p,
+.business-location {
+    color: #777;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.business-status {
+    padding: 7px 15px;
+    color: #287443;
+    background: #eaf5ed;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+
+/* =====================================
+   STATISTICS CARDS
+===================================== */
+
+.dashboard-stats {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+    margin-bottom: 35px;
+}
+
+.stat-card {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    background: #fff;
+    border: 1px solid #eee9df;
+    border-radius: 9px;
+    padding: 22px 18px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.035);
+}
+
+.stat-icon {
+    width: 48px;
+    height: 48px;
+    flex-shrink: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #f4eee3;
+    color: #b58b4c;
+    border-radius: 9px;
+    font-size: 23px;
+}
+
+.pending-icon {
+    background: #fff4df;
+    color: #c18a2d;
+}
+
+.accepted-icon {
+    background: #eaf5ed;
+    color: #287443;
+}
+
+.views-icon {
+    background: #edf1f8;
+    color: #526d9b;
+}
+
+.stat-card p {
+    color: #777;
+    font-size: 12px;
+    margin-bottom: 6px;
+}
+
+.stat-card h2 {
+    color: #263b35;
+    font-size: 25px;
+    margin-bottom: 5px;
+}
+
+.stat-card span {
+    color: #999;
+    font-size: 10px;
+}
+
+
+/* =====================================
+   COMMON DASHBOARD PANELS
+===================================== */
+
+.dashboard-panel,
+.performance-section,
+.quick-actions-section {
+    background: #fff;
+    border: 1px solid #eee9df;
+    border-radius: 10px;
+    padding: 28px;
+    margin-bottom: 30px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.035);
+}
+
+.panel-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 25px;
+}
+
+.panel-heading h2 {
+    color: #263b35;
+    font-family: "Playfair Display", serif;
+    font-size: 25px;
+    margin-bottom: 8px;
+}
+
+.panel-heading p {
+    color: #888;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+
+/* =====================================
+   ENQUIRY FILTER
+===================================== */
+
+.enquiry-filter {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.enquiry-filter label {
+    color: #555;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.enquiry-filter select {
+    padding: 10px 12px;
+    border: 1px solid #dedbd3;
+    border-radius: 5px;
+    color: #444;
+    background: #fff;
+    font-family: "DM Sans", sans-serif;
+    font-size: 12px;
+    outline: none;
+}
+
+.enquiry-filter select:focus {
+    border-color: #b58b4c;
+}
+
+
+/* =====================================
+   ENQUIRY TABLE
+===================================== */
+
+.table-responsive {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.enquiry-table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 850px;
+}
+
+.enquiry-table thead {
+    background: #f8f6f1;
+}
+
+.enquiry-table th {
+    color: #52645d;
+    font-size: 11px;
+    font-weight: 700;
+    text-align: left;
+    padding: 15px 12px;
+    white-space: nowrap;
+}
+
+.enquiry-table td {
+    color: #666;
+    font-size: 12px;
+    padding: 17px 12px;
+    border-bottom: 1px solid #eee;
+    vertical-align: middle;
+}
+
+.enquiry-table tbody tr:hover {
+    background: #fcfbf8;
+}
+
+.enquiry-table td strong {
+    display: block;
+    color: #263b35;
+    font-size: 13px;
+    margin-bottom: 5px;
+}
+
+.enquiry-table td small {
+    display: block;
+    color: #999;
+    font-size: 10px;
+}
+
+
+/* =====================================
+   STATUS BADGES
+===================================== */
+
+.status-badge {
+    display: inline-block;
+    padding: 6px 10px;
+    border-radius: 20px;
+    font-size: 10px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.status-badge.pending {
+    color: #a66b0d;
+    background: #fff3db;
+}
+
+.status-badge.accepted {
+    color: #287443;
+    background: #eaf5ed;
+}
+
+.status-badge.rejected {
+    color: #a53b3b;
+    background: #fbeaea;
+}
+
+
+/* =====================================
+   ACTION BUTTONS
+===================================== */
+
+.action-cell {
+    white-space: nowrap;
+}
+
+.accept-btn,
+.reject-btn {
+    border: none;
+    border-radius: 4px;
+    padding: 7px 10px;
+    margin: 2px;
+    font-family: "DM Sans", sans-serif;
+    font-size: 10px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.accept-btn {
+    color: #287443;
+    background: #eaf5ed;
+}
+
+.accept-btn:hover {
+    color: #fff;
+    background: #287443;
+}
+
+.reject-btn {
+    color: #a53b3b;
+    background: #fbeaea;
+}
+
+.reject-btn:hover {
+    color: #fff;
+    background: #a53b3b;
+}
+
+.action-completed {
+    color: #888;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.no-enquiries {
+    display: none;
+    padding: 25px;
+    color: #888;
+    text-align: center;
+    font-size: 13px;
+}
+
+
+/* =====================================
+   PERFORMANCE OVERVIEW
+===================================== */
+
+.performance-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+}
+
+.performance-card {
+    padding: 22px;
+    border: 1px solid #eee9df;
+    border-radius: 8px;
+    background: #fff;
+}
+
+.performance-card-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+}
+
+.performance-card-heading h3 {
+    color: #263b35;
+    font-size: 15px;
+    margin-bottom: 6px;
+}
+
+.performance-card-heading p {
+    color: #999;
+    font-size: 11px;
+    line-height: 1.5;
+}
+
+.performance-symbol {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 38px;
+    height: 38px;
+    flex-shrink: 0;
+    background: #f4eee3;
+    color: #b58b4c;
+    border-radius: 8px;
+    font-size: 19px;
+}
+
+.performance-number {
+    color: #263b35;
+    font-size: 32px;
+    font-weight: 800;
+    margin-top: 25px;
+}
+
+.performance-description {
+    color: #777;
+    font-size: 12px;
+    margin: 5px 0 15px;
+}
+
+.progress-track {
+    height: 7px;
+    background: #eeeae2;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.progress-fill {
+    height: 100%;
+    border-radius: 10px;
+}
+
+.profile-progress {
+    width: 75%;
+    background: #b58b4c;
+}
+
+.enquiry-progress {
+    width: 60%;
+    background: #718b7d;
+}
+
+.accepted-progress {
+    width: 50%;
+    background: #76a582;
+}
+
+.performance-note {
+    display: block;
+    color: #999;
+    font-size: 10px;
+    margin-top: 12px;
+}
+
+
+/* =====================================
+   QUICK ACTIONS
+===================================== */
+
+.quick-actions-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+}
+
+.quick-action-card {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    padding: 20px;
+    border: 1px solid #eee9df;
+    border-radius: 8px;
+    color: inherit;
+    text-decoration: none;
+    transition: border-color 0.3s, transform 0.3s;
+}
+
+.quick-action-card:hover {
+    border-color: #b58b4c;
+    transform: translateY(-3px);
+}
+
+.quick-action-card>span {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 42px;
+    height: 42px;
+    flex-shrink: 0;
+    background: #f4eee3;
+    color: #b58b4c;
+    border-radius: 8px;
+    font-size: 20px;
+}
+
+.quick-action-card div {
+    flex: 1;
+}
+
+.quick-action-card h3 {
+    color: #263b35;
+    font-size: 13px;
+    margin-bottom: 6px;
+}
+
+.quick-action-card p {
+    color: #999;
+    font-size: 11px;
+    line-height: 1.6;
+}
+
+.quick-action-card strong {
+    color: #b58b4c;
+    font-size: 18px;
+}
+
+
+/* =====================================
+   RESPONSIVE DESIGN
+===================================== */
+
+@media (max-width: 1000px) {
+
+    .dashboard-stats {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .performance-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .quick-actions-grid {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+@media (max-width: 700px) {
+
+    .vendor-dashboard {
+        padding: 40px 15px 60px;
+    }
+
+    .dashboard-welcome {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .dashboard-welcome h1 {
+        font-size: 29px;
+    }
+
+    .business-card {
+        align-items: flex-start;
+        flex-wrap: wrap;
+        padding: 20px;
+    }
+
+    .business-status {
+        margin-left: 85px;
+    }
+
+    .dashboard-stats {
+        grid-template-columns: 1fr 1fr;
+        gap: 12px;
+    }
+
+    .stat-card {
+        align-items: flex-start;
+        flex-direction: column;
+        padding: 16px;
+    }
+
+    .dashboard-panel,
+    .performance-section,
+    .quick-actions-section {
+        padding: 20px 15px;
+    }
+
+    .panel-heading {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .enquiry-filter {
+        width: 100%;
+    }
+
+    .enquiry-filter select {
+        flex: 1;
+    }
+
+    .performance-grid {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+@media (max-width: 420px) {
+
+    .dashboard-stats {
+        grid-template-columns: 1fr;
+    }
+
+    .business-details h2 {
+        font-size: 18px;
+    }
+
+    .dashboard-welcome h1 {
+        font-size: 26px;
+    }
+
+}

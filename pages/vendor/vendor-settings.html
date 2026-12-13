@@ -1,0 +1,1156 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#65005B" />
+
+    <title>Vendor Analytics & Settings | YAAVUM</title>
+
+    <meta
+      name="description"
+      content="Manage your YAAVUM vendor account, monitor business analytics, configure notifications and update security preferences."
+    />
+
+    <!-- GOOGLE FONTS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&family=Noto+Sans+Tamil:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- SHARED HOMEPAGE CSS -->
+    <link rel="stylesheet" href="../../css/public/home.css" />
+
+    <!-- PAGE CSS -->
+    <link rel="stylesheet" href="../../css/vendor/vendor-settings.css" />
+  </head>
+
+  <body>
+    <!-- =====================================
+         ANNOUNCEMENT BAR
+    ====================================== -->
+
+    <div class="announcement-bar">
+      <p>
+        Discover trusted professionals for every celebration across Tamil Nadu.
+        <a href="../public/how-it-works.html">Explore how it works</a>
+      </p>
+    </div>
+
+    <!-- =====================================
+         NAVIGATION BAR
+    ====================================== -->
+
+    <header class="navbar">
+      <div class="nav-container">
+        <a href="../../index.html" class="brand">
+          <img
+            src="../../assets/images/logo/YAAVUM_logo.jpeg"
+            alt="YAAVUM Logo"
+          />
+        </a>
+
+        <nav class="nav-links" id="navLinks">
+          <a href="../../index.html">Home</a>
+
+          <a href="../public/events.html">Explore Events</a>
+
+          <a href="../public/services.html">Services</a>
+
+          <a href="../public/vendors.html">Find Vendors</a>
+
+          <a href="vendor-dashboard.html" class="active"> Dashboard </a>
+
+          <div class="mobile-auth">
+            <a href="vendor-profile.html">My Profile</a>
+
+            <a href="vendor-settings.html">Settings</a>
+
+            <button type="button" class="logout-link" data-logout>
+              Logout
+            </button>
+          </div>
+        </nav>
+
+        <div class="nav-actions">
+          <a href="vendor-profile.html" class="vendor-nav-profile">
+            <span class="profile-avatar">V</span>
+            <span class="profile-nav-name">Vendor Account</span>
+          </a>
+
+          <button
+            class="menu-toggle"
+            id="menuToggle"
+            type="button"
+            aria-label="Open navigation"
+            aria-expanded="false"
+          >
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- =====================================
+         MAIN PAGE
+    ====================================== -->
+
+    <main class="vendor-settings-page">
+      <!-- PAGE HEADER -->
+
+      <section class="settings-hero">
+        <div class="settings-container">
+          <div class="settings-breadcrumb">
+            <a href="vendor-dashboard.html">Dashboard</a>
+            <span>/</span>
+            <span>Analytics & Settings</span>
+          </div>
+
+          <div class="settings-hero-content">
+            <div>
+              <span class="settings-eyebrow"> VENDOR CONTROL CENTRE </span>
+
+              <h1>
+                Analytics &
+                <span>Settings</span>
+              </h1>
+
+              <p>
+                Monitor your business performance, manage account preferences
+                and keep your vendor account secure.
+              </p>
+            </div>
+
+            <a href="vendor-dashboard.html" class="back-dashboard-btn">
+              <span>←</span>
+              Back to Dashboard
+            </a>
+          </div>
+
+          <div class="vendor-account-strip">
+            <div class="account-strip-left">
+              <div class="account-avatar" id="accountAvatar">V</div>
+
+              <div>
+                <h3 id="vendorDisplayName">Kaveri Frames & Stories</h3>
+
+                <p>
+                  Vendor ID:
+                  <span id="vendorId">YV-2026-001</span>
+                </p>
+              </div>
+            </div>
+
+            <div class="account-strip-right">
+              <span class="account-status">
+                <span></span>
+                Active Account
+              </span>
+
+              <a href="vendor-profile.html"> View Profile ↗ </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- =====================================
+             MAIN CONTENT
+        ====================================== -->
+
+      <section class="settings-main">
+        <div class="settings-container">
+          <!-- SETTINGS TABS -->
+
+          <div class="settings-layout">
+            <aside class="settings-sidebar">
+              <div class="sidebar-heading">ACCOUNT MANAGEMENT</div>
+
+              <button
+                class="settings-tab active"
+                data-tab="analytics"
+                type="button"
+              >
+                <span class="tab-icon">▥</span>
+
+                <span>
+                  <strong>Analytics</strong>
+                  <small>Business performance</small>
+                </span>
+              </button>
+
+              <button
+                class="settings-tab"
+                data-tab="notifications"
+                type="button"
+              >
+                <span class="tab-icon">♧</span>
+
+                <span>
+                  <strong>Notifications</strong>
+                  <small>Alerts and preferences</small>
+                </span>
+              </button>
+
+              <button class="settings-tab" data-tab="account" type="button">
+                <span class="tab-icon">◉</span>
+
+                <span>
+                  <strong>Account</strong>
+                  <small>Business information</small>
+                </span>
+              </button>
+
+              <button class="settings-tab" data-tab="security" type="button">
+                <span class="tab-icon">♢</span>
+
+                <span>
+                  <strong>Security</strong>
+                  <small>Password and access</small>
+                </span>
+              </button>
+
+              <div class="sidebar-divider"></div>
+
+              <div class="sidebar-heading">QUICK LINKS</div>
+
+              <a href="vendor-dashboard.html" class="sidebar-quick-link">
+                <span>⌂</span>
+                Vendor Dashboard
+              </a>
+
+              <a href="vendor-profile.html" class="sidebar-quick-link">
+                <span>◉</span>
+                My Profile
+              </a>
+
+              <a href="availability.html" class="sidebar-quick-link">
+                <span>◷</span>
+                Availability
+              </a>
+
+              <a
+                href="../legal/vendor-guidelines.html"
+                class="sidebar-quick-link"
+              >
+                <span>▤</span>
+                Vendor Guidelines
+              </a>
+
+              <a href="../public/contact.html" class="sidebar-quick-link">
+                <span>✉</span>
+                Contact Support
+              </a>
+
+              <div class="sidebar-help-card">
+                <span class="help-icon">✦</span>
+
+                <h4>Need assistance?</h4>
+
+                <p>Our support team is here to help your business.</p>
+
+                <a href="../public/contact.html"> Get Support → </a>
+              </div>
+            </aside>
+
+            <!-- =====================================
+                         CONTENT AREA
+                    ====================================== -->
+
+            <div class="settings-content">
+              <!-- =====================================
+                             ANALYTICS SECTION
+                        ====================================== -->
+
+              <section class="settings-panel active" id="analyticsPanel">
+                <div class="panel-heading">
+                  <div>
+                    <span class="panel-eyebrow"> BUSINESS OVERVIEW </span>
+
+                    <h2>Analytics Overview</h2>
+
+                    <p>
+                      Understand how customers discover and interact with your
+                      business.
+                    </p>
+                  </div>
+
+                  <div class="date-filter">
+                    <label for="analyticsRange"> DATE RANGE </label>
+
+                    <select id="analyticsRange">
+                      <option value="7">Last 7 Days</option>
+                      <option value="30" selected>Last 30 Days</option>
+                      <option value="90">Last 90 Days</option>
+                    </select>
+                  </div>
+                </div>
+
+                <div class="demo-notice">
+                  <span>ⓘ</span>
+                  <p>
+                    Sample analytics are displayed for demonstration. Actual
+                    figures will be connected to your vendor account.
+                  </p>
+                </div>
+
+                <!-- KPI CARDS -->
+
+                <div class="analytics-grid">
+                  <article class="analytics-card">
+                    <div class="metric-top">
+                      <span>Profile Views</span>
+                      <span class="metric-icon purple">◉</span>
+                    </div>
+
+                    <h3 id="profileViews">2,480</h3>
+
+                    <div class="metric-bottom">
+                      <span class="metric-change positive" id="viewsChange">
+                        ↑ 12.5%
+                      </span>
+
+                      <span>vs previous period</span>
+                    </div>
+                  </article>
+
+                  <article class="analytics-card">
+                    <div class="metric-top">
+                      <span>Total Enquiries</span>
+                      <span class="metric-icon orange">✉</span>
+                    </div>
+
+                    <h3 id="totalEnquiries">186</h3>
+
+                    <div class="metric-bottom">
+                      <span class="metric-change positive" id="enquiriesChange">
+                        ↑ 8.4%
+                      </span>
+
+                      <span>vs previous period</span>
+                    </div>
+                  </article>
+
+                  <article class="analytics-card">
+                    <div class="metric-top">
+                      <span>Enquiry Conversion</span>
+                      <span class="metric-icon pink">↗</span>
+                    </div>
+
+                    <h3 id="conversionRate">7.5%</h3>
+
+                    <div class="metric-bottom">
+                      <span class="metric-change positive"> Performance </span>
+
+                      <span>Enquiries / Views</span>
+                    </div>
+                  </article>
+
+                  <article class="analytics-card">
+                    <div class="metric-top">
+                      <span>Response Rate</span>
+                      <span class="metric-icon green">✓</span>
+                    </div>
+
+                    <h3 id="responseRate">92%</h3>
+
+                    <div class="metric-bottom">
+                      <span class="metric-change positive">
+                        Good activity
+                      </span>
+
+                      <span>Enquiries responded</span>
+                    </div>
+                  </article>
+                </div>
+
+                <!-- CHART SECTION -->
+
+                <div class="analytics-chart-card">
+                  <div class="chart-heading">
+                    <div>
+                      <h3>Profile Views & Enquiries</h3>
+
+                      <p>Customer activity over the selected period.</p>
+                    </div>
+
+                    <div class="chart-legend">
+                      <span>
+                        <i class="legend-views"></i>
+                        Profile Views
+                      </span>
+
+                      <span>
+                        <i class="legend-enquiries"></i>
+                        Enquiries
+                      </span>
+                    </div>
+                  </div>
+
+                  <div class="chart-wrapper">
+                    <canvas
+                      id="performanceChart"
+                      role="img"
+                      aria-label="Profile views and enquiry activity chart"
+                    >
+                    </canvas>
+                  </div>
+
+                  <div class="chart-footer">
+                    <span id="chartPeriodLabel"> Last 30 days </span>
+
+                    <span> Illustrative sample data </span>
+                  </div>
+                </div>
+
+                <!-- PERFORMANCE DETAILS -->
+
+                <div class="performance-grid">
+                  <div class="performance-card">
+                    <div class="performance-heading">
+                      <h3>Response Activity</h3>
+                      <span>↗</span>
+                    </div>
+
+                    <div class="response-progress">
+                      <div class="progress-info">
+                        <span>Response rate</span>
+                        <strong id="responseRateDetail"> 92% </strong>
+                      </div>
+
+                      <div class="progress-track">
+                        <div class="progress-fill" id="responseProgress"></div>
+                      </div>
+                    </div>
+
+                    <div class="activity-stat">
+                      <span>Enquiries received</span>
+                      <strong id="receivedCount">186</strong>
+                    </div>
+
+                    <div class="activity-stat">
+                      <span>Enquiries responded</span>
+                      <strong id="respondedCount">171</strong>
+                    </div>
+
+                    <div class="activity-stat">
+                      <span>Pending responses</span>
+                      <strong id="pendingCount">15</strong>
+                    </div>
+
+                    <a href="manage-enquiries.html" class="performance-link">
+                      Manage Enquiries →
+                    </a>
+                  </div>
+
+                  <div class="performance-card">
+                    <div class="performance-heading">
+                      <h3>Listing Performance</h3>
+                      <span>✦</span>
+                    </div>
+
+                    <div class="listing-highlight">
+                      <div class="listing-icon">▣</div>
+
+                      <div>
+                        <strong>Active Listings</strong>
+                        <p>Services visible to customers</p>
+                      </div>
+
+                      <span id="activeListings">8</span>
+                    </div>
+
+                    <div class="activity-stat">
+                      <span>Listing views</span>
+                      <strong id="listingViews">1,920</strong>
+                    </div>
+
+                    <div class="activity-stat">
+                      <span>Most viewed service</span>
+                      <strong class="service-name">
+                        Wedding Photography
+                      </strong>
+                    </div>
+
+                    <div class="activity-stat">
+                      <span>Profile completion</span>
+                      <strong>85%</strong>
+                    </div>
+
+                    <a href="manage-services.html" class="performance-link">
+                      Manage Listings →
+                    </a>
+                  </div>
+                </div>
+
+                <!-- METRIC DEFINITIONS -->
+
+                <div class="metric-definitions">
+                  <div class="definition-heading">
+                    <h3>Understanding Your Analytics</h3>
+
+                    <p>Know what each business metric means.</p>
+                  </div>
+
+                  <div class="definition-grid">
+                    <div>
+                      <strong>Profile Views</strong>
+                      <p>Number of times customers view your vendor profile.</p>
+                    </div>
+
+                    <div>
+                      <strong>Total Enquiries</strong>
+                      <p>
+                        Number of customer enquiries received during the period.
+                      </p>
+                    </div>
+
+                    <div>
+                      <strong>Enquiry Conversion</strong>
+                      <p>
+                        Enquiries divided by profile views, multiplied by 100.
+                      </p>
+                    </div>
+
+                    <div>
+                      <strong>Response Rate</strong>
+                      <p>
+                        Responded enquiries divided by received enquiries,
+                        multiplied by 100.
+                      </p>
+                    </div>
+
+                    <div>
+                      <strong>Listing Performance</strong>
+                      <p>
+                        Measures customer activity across your published
+                        services.
+                      </p>
+                    </div>
+
+                    <div>
+                      <strong>Response Activity</strong>
+                      <p>
+                        Tracks how actively you respond to customer enquiries.
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              </section>
+
+              <!-- =====================================
+                             NOTIFICATIONS SECTION
+                        ====================================== -->
+
+              <section class="settings-panel" id="notificationsPanel">
+                <div class="panel-heading">
+                  <div>
+                    <span class="panel-eyebrow"> PREFERENCES </span>
+
+                    <h2>Notification Settings</h2>
+
+                    <p>Choose which updates you want to receive from YAAVUM.</p>
+                  </div>
+                </div>
+
+                <form id="notificationForm">
+                  <div class="preference-card">
+                    <div class="preference-group-heading">
+                      <span class="preference-heading-icon"> ✉ </span>
+
+                      <div>
+                        <h3>Email Notifications</h3>
+                        <p>Receive important business updates through email.</p>
+                      </div>
+                    </div>
+
+                    <div class="preference-row">
+                      <div>
+                        <strong>New Enquiries</strong>
+                        <p>When a customer sends a new enquiry.</p>
+                      </div>
+
+                      <label class="switch">
+                        <input type="checkbox" name="emailEnquiries" checked />
+                        <span class="slider"></span>
+                      </label>
+                    </div>
+
+                    <div class="preference-row">
+                      <div>
+                        <strong>Quotation Updates</strong>
+                        <p>
+                          Updates about quotation submissions and responses.
+                        </p>
+                      </div>
+
+                      <label class="switch">
+                        <input type="checkbox" name="emailQuotations" checked />
+                        <span class="slider"></span>
+                      </label>
+                    </div>
+
+                    <div class="preference-row">
+                      <div>
+                        <strong>Booking Updates</strong>
+                        <p>Booking confirmations and status changes.</p>
+                      </div>
+
+                      <label class="switch">
+                        <input type="checkbox" name="emailBookings" checked />
+                        <span class="slider"></span>
+                      </label>
+                    </div>
+                  </div>
+
+                  <div class="preference-card">
+                    <div class="preference-group-heading">
+                      <span class="preference-heading-icon orange-bg"> ◷ </span>
+
+                      <div>
+                        <h3>Account Notifications</h3>
+                        <p>Important reminders and account-related updates.</p>
+                      </div>
+                    </div>
+
+                    <div class="preference-row">
+                      <div>
+                        <strong>Availability Reminders</strong>
+                        <p>Reminders to update your service availability.</p>
+                      </div>
+
+                      <label class="switch">
+                        <input
+                          type="checkbox"
+                          name="availabilityReminders"
+                          checked
+                        />
+                        <span class="slider"></span>
+                      </label>
+                    </div>
+
+                    <div class="preference-row">
+                      <div>
+                        <strong>Profile Updates</strong>
+                        <p>
+                          Receive alerts about profile verification and changes.
+                        </p>
+                      </div>
+
+                      <label class="switch">
+                        <input type="checkbox" name="profileUpdates" checked />
+                        <span class="slider"></span>
+                      </label>
+                    </div>
+                  </div>
+
+                  <div class="preference-card">
+                    <div class="preference-group-heading">
+                      <span class="preference-heading-icon pink-bg"> ✦ </span>
+
+                      <div>
+                        <h3>Marketing & Announcements</h3>
+                        <p>Optional updates from YAAVUM.</p>
+                      </div>
+                    </div>
+
+                    <div class="preference-row">
+                      <div>
+                        <strong>Promotional Emails</strong>
+                        <p>
+                          Receive offers, campaigns and promotional updates.
+                        </p>
+                      </div>
+
+                      <label class="switch">
+                        <input type="checkbox" name="promotionalEmails" />
+                        <span class="slider"></span>
+                      </label>
+                    </div>
+
+                    <div class="preference-row">
+                      <div>
+                        <strong>Platform Announcements</strong>
+                        <p>
+                          Updates about new YAAVUM features and improvements.
+                        </p>
+                      </div>
+
+                      <label class="switch">
+                        <input
+                          type="checkbox"
+                          name="platformAnnouncements"
+                          checked
+                        />
+                        <span class="slider"></span>
+                      </label>
+                    </div>
+                  </div>
+
+                  <div class="form-actions">
+                    <button
+                      type="button"
+                      class="btn-secondary"
+                      id="resetNotifications"
+                    >
+                      Reset
+                    </button>
+
+                    <button type="submit" class="settings-save-btn">
+                      Save Preferences →
+                    </button>
+                  </div>
+                </form>
+              </section>
+
+              <!-- =====================================
+                             ACCOUNT SECTION
+                        ====================================== -->
+
+              <section class="settings-panel" id="accountPanel">
+                <div class="panel-heading">
+                  <div>
+                    <span class="panel-eyebrow"> ACCOUNT MANAGEMENT </span>
+
+                    <h2>Account Settings</h2>
+
+                    <p>
+                      Review your vendor account and manage your business
+                      information.
+                    </p>
+                  </div>
+                </div>
+
+                <div class="account-details-card">
+                  <div class="account-card-heading">
+                    <div>
+                      <h3>Business Information</h3>
+                      <p>Your registered vendor information.</p>
+                    </div>
+
+                    <a href="vendor-profile.html" class="edit-account-btn">
+                      Edit Profile ↗
+                    </a>
+                  </div>
+
+                  <div class="account-info-grid">
+                    <div>
+                      <span>Business Name</span>
+                      <strong id="accountBusinessName">
+                        Kaveri Frames & Stories
+                      </strong>
+                    </div>
+
+                    <div>
+                      <span>Vendor ID</span>
+                      <strong>YV-2026-001</strong>
+                    </div>
+
+                    <div>
+                      <span>Account Type</span>
+                      <strong>Registered Vendor</strong>
+                    </div>
+
+                    <div>
+                      <span>Account Status</span>
+                      <strong class="active-account-text"> ● Active </strong>
+                    </div>
+
+                    <div>
+                      <span>Business Category</span>
+                      <strong>Photography & Videography</strong>
+                    </div>
+
+                    <div>
+                      <span>Account Access</span>
+                      <strong>Vendor Dashboard</strong>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="account-details-card">
+                  <div class="account-card-heading">
+                    <div>
+                      <h3>Business Management</h3>
+                      <p>Manage other parts of your vendor account.</p>
+                    </div>
+                  </div>
+
+                  <div class="account-link-list">
+                    <a href="vendor-profile.html">
+                      <span class="account-link-icon">◉</span>
+
+                      <div>
+                        <strong>Vendor Profile</strong>
+                        <p>
+                          Update your business details and contact information.
+                        </p>
+                      </div>
+
+                      <span class="link-arrow">→</span>
+                    </a>
+
+                    <a href="manage-services.html">
+                      <span class="account-link-icon">▣</span>
+
+                      <div>
+                        <strong>Manage Services</strong>
+                        <p>Update your services, pricing and listings.</p>
+                      </div>
+
+                      <span class="link-arrow">→</span>
+                    </a>
+
+                    <a href="availability.html">
+                      <span class="account-link-icon">◷</span>
+
+                      <div>
+                        <strong>Availability</strong>
+                        <p>Manage your working days and availability.</p>
+                      </div>
+
+                      <span class="link-arrow">→</span>
+                    </a>
+
+                    <a href="../legal/vendor-guidelines.html">
+                      <span class="account-link-icon">▤</span>
+
+                      <div>
+                        <strong>Vendor Guidelines</strong>
+                        <p>
+                          Review platform policies and vendor responsibilities.
+                        </p>
+                      </div>
+
+                      <span class="link-arrow">→</span>
+                    </a>
+                  </div>
+                </div>
+
+                <div class="account-policy-card">
+                  <span class="policy-icon">ⓘ</span>
+
+                  <div>
+                    <h3>Account Policies</h3>
+
+                    <p>
+                      Please review the platform policies before making changes
+                      to your vendor account.
+                    </p>
+
+                    <div class="policy-links">
+                      <a href="../legal/terms.html"> Terms & Conditions </a>
+
+                      <a href="../legal/privacy.html"> Privacy Policy </a>
+
+                      <a href="../legal/vendor-guidelines.html">
+                        Vendor Guidelines
+                      </a>
+                    </div>
+                  </div>
+                </div>
+              </section>
+
+              <!-- =====================================
+                             SECURITY SECTION
+                        ====================================== -->
+
+              <section class="settings-panel" id="securityPanel">
+                <div class="panel-heading">
+                  <div>
+                    <span class="panel-eyebrow"> ACCOUNT PROTECTION </span>
+
+                    <h2>Security Settings</h2>
+
+                    <p>Manage your password and protect your vendor account.</p>
+                  </div>
+                </div>
+
+                <div class="security-status-card">
+                  <div class="security-status-icon">✓</div>
+
+                  <div>
+                    <h3>Your Account is Active</h3>
+
+                    <p>Your vendor account is currently marked as active.</p>
+                  </div>
+
+                  <span class="security-badge"> Active </span>
+                </div>
+
+                <div class="security-card">
+                  <div class="security-card-heading">
+                    <div class="security-icon">♢</div>
+
+                    <div>
+                      <h3>Password Management</h3>
+                      <p>Keep your account password secure.</p>
+                    </div>
+                  </div>
+
+                  <div class="security-info-row">
+                    <div>
+                      <strong>Password</strong>
+                      <p>
+                        Change your password regularly to protect your account.
+                      </p>
+                    </div>
+
+                    <button
+                      type="button"
+                      class="change-password-btn"
+                      id="openPasswordModal"
+                    >
+                      Change Password
+                    </button>
+                  </div>
+                </div>
+
+                <div class="security-card">
+                  <div class="security-card-heading">
+                    <div class="security-icon orange-bg">◉</div>
+
+                    <div>
+                      <h3>Account Access</h3>
+                      <p>Manage access to your YAAVUM account.</p>
+                    </div>
+                  </div>
+
+                  <div class="security-info-row">
+                    <div>
+                      <strong>Current Session</strong>
+                      <p>Your current browser session.</p>
+                    </div>
+
+                    <span class="session-status"> ● Active </span>
+                  </div>
+
+                  <div class="security-info-row">
+                    <div>
+                      <strong>Logout</strong>
+                      <p>Sign out from your vendor account.</p>
+                    </div>
+
+                    <button type="button" class="logout-btn" data-logout>
+                      Logout
+                    </button>
+                  </div>
+                </div>
+
+                <!-- SECURITY AUDIT -->
+
+                <div class="security-card audit-card">
+                  <div class="security-card-heading">
+                    <div class="security-icon pink-bg">▤</div>
+
+                    <div>
+                      <h3>Settings Activity</h3>
+
+                      <p>Recent preference changes recorded in this browser.</p>
+                    </div>
+                  </div>
+
+                  <div class="audit-list" id="auditLog">
+                    <div class="audit-empty">No recent settings activity.</div>
+                  </div>
+                </div>
+
+                <div class="security-notice">
+                  <span>ⓘ</span>
+
+                  <p>
+                    For account safety, never share your password or
+                    verification codes with anyone. YAAVUM support will not ask
+                    you to disclose your password.
+                  </p>
+                </div>
+              </section>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- =====================================
+         PASSWORD MODAL
+    ====================================== -->
+
+    <div class="password-modal-overlay" id="passwordModal" aria-hidden="true">
+      <div
+        class="password-modal"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="passwordModalTitle"
+      >
+        <button
+          type="button"
+          class="modal-close"
+          id="closePasswordModal"
+          aria-label="Close"
+        >
+          ×
+        </button>
+
+        <div class="modal-icon">♢</div>
+
+        <h2 id="passwordModalTitle">Change Password</h2>
+
+        <p class="modal-description">Update your vendor account password.</p>
+
+        <form id="passwordForm">
+          <div class="password-field">
+            <label for="currentPassword"> Current Password </label>
+
+            <input
+              type="password"
+              id="currentPassword"
+              placeholder="Enter current password"
+              required
+              autocomplete="current-password"
+            />
+          </div>
+
+          <div class="password-field">
+            <label for="newPassword"> New Password </label>
+
+            <input
+              type="password"
+              id="newPassword"
+              placeholder="Enter new password"
+              minlength="8"
+              required
+              autocomplete="new-password"
+            />
+          </div>
+
+          <div class="password-field">
+            <label for="confirmPassword"> Confirm New Password </label>
+
+            <input
+              type="password"
+              id="confirmPassword"
+              placeholder="Confirm new password"
+              minlength="8"
+              required
+              autocomplete="new-password"
+            />
+          </div>
+
+          <p class="password-hint">
+            Use at least 8 characters. Include uppercase, lowercase letters and
+            a number.
+          </p>
+
+          <p class="password-error" id="passwordError" role="alert"></p>
+
+          <button type="submit" class="settings-save-btn modal-submit">
+            Continue
+          </button>
+        </form>
+      </div>
+    </div>
+
+    <!-- =====================================
+         TOAST MESSAGE
+    ====================================== -->
+
+    <div
+      class="settings-toast"
+      id="settingsToast"
+      role="status"
+      aria-live="polite"
+    >
+      <span>✓</span>
+      <p id="toastMessage">Settings saved successfully.</p>
+    </div>
+
+    <!-- =====================================
+         FOOTER
+    ====================================== -->
+
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <img
+              src="../../assets/images/logo/YAAVUM_logo.jpeg"
+              alt="YAAVUM Logo"
+            />
+
+            <p>
+              Every Celebration Finds Its Experts. Connecting customers with
+              independent event professionals across Tamil Nadu.
+            </p>
+          </div>
+
+          <div class="footer-column">
+            <h3>Explore</h3>
+
+            <a href="../public/events.html">Events</a>
+
+            <a href="../public/services.html">Services</a>
+
+            <a href="../public/vendors.html">Find Vendors</a>
+
+            <a href="../public/how-it-works.html">How It Works</a>
+          </div>
+
+          <div class="footer-column">
+            <h3>Company</h3>
+
+            <a href="../public/about.html">About Us</a>
+
+            <a href="../public/contact.html">Contact Us</a>
+
+            <a href="../public/faq.html">Help & FAQ</a>
+
+            <a href="../public/become-vendor.html">Become a Vendor</a>
+          </div>
+
+          <div class="footer-column">
+            <h3>Legal</h3>
+
+            <a href="../legal/privacy.html">Privacy Policy</a>
+
+            <a href="../legal/terms.html">Terms & Conditions</a>
+
+            <a href="../legal/vendor-guidelines.html"> Vendor Guidelines </a>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p>© <span id="currentYear"></span> YAAVUM. All rights reserved.</p>
+
+          <p>Every Celebration Finds Its Experts.</p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- =====================================
+         URGENT ASSIST BUTTON
+    ====================================== -->
+
+    <a
+      href="../public/urgent-assistance.html"
+      class="floating-concierge"
+      aria-label="Urgent Assist"
+    >
+      <span class="concierge-sparkle">✦</span>
+
+      <span class="concierge-copy">
+        <span class="concierge-label">URGENT ASSIST</span>
+        <span class="concierge-title">Get Help</span>
+      </span>
+
+      <span class="concierge-arrow">↗</span>
+    </a>
+
+    <!-- PAGE JAVASCRIPT -->
+
+    <script src="../../js/vendor/vendor-settings.js"></script>
+  </body>
+</html>

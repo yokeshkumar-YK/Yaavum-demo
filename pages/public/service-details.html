@@ -1,0 +1,469 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Service Details | YAAVUM</title>
+
+    <meta
+      name="description"
+      content="Explore individual celebration service details, what's included, typical pricing, and verified vendors across Tamil Nadu on YAAVUM."
+    />
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&family=Noto+Sans+Tamil:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Stylesheets (adjust path if placed in root vs pages/public/) -->
+    <link rel="stylesheet" href="../../css/public/home.css" />
+    <link rel="stylesheet" href="../../css/public/service-details.css" />
+
+    <!-- Scripts -->
+    <script src="../../js/public/home.js" defer></script>
+    <script src="../../js/public/service-details.js" defer></script>
+  </head>
+
+  <body>
+    <!-- =====================================
+         ANNOUNCEMENT BAR
+    ====================================== -->
+
+    <div class="announcement-bar">
+      <p>
+        <span data-i18n="announcement">
+          Discover trusted professionals for every celebration across Tamil
+          Nadu.
+        </span>
+
+        <a href="how-it-works.html" data-i18n="exploreHow">
+          Explore how it works
+        </a>
+      </p>
+    </div>
+
+    <!-- =====================================
+         NAVIGATION BAR
+    ====================================== -->
+
+    <header class="navbar">
+      <div class="nav-container">
+        <!-- LOGO -->
+
+        <a href="../../index.html" class="brand">
+          <img
+            src="../../assets/images/logo/YAAVUM_logo.jpeg"
+            alt="YAAVUM Logo"
+          />
+        </a>
+
+        <!-- NAVIGATION LINKS -->
+
+        <nav class="nav-links" id="navLinks">
+          <a href="../../index.html" data-i18n="home"> Home </a>
+
+          <a href="events.html" data-i18n="exploreEvents"> Explore Events </a>
+
+          <a href="services.html" class="active" data-i18n="services">
+            Services
+          </a>
+
+          <a href="vendors.html" data-i18n="findVendors"> Find Vendors </a>
+
+          <a href="about.html" data-i18n="about"> About Us </a>
+
+          <a href="contact.html" data-i18n="contact"> Contact </a>
+
+          <!-- MOBILE AUTHENTICATION -->
+
+          <div class="mobile-auth">
+            <a
+              href="../authentication/login.html"
+              class="login-link"
+              data-i18n="login"
+            >
+              Login
+            </a>
+
+            <a
+              href="become-vendor.html"
+              class="btn btn-primary"
+              data-i18n="becomeVendor"
+            >
+              Become a Vendor
+            </a>
+
+            <button
+              class="language-toggle mobile-language-toggle"
+              id="mobileLanguageToggle"
+              type="button"
+              aria-label="Change website language"
+            >
+              தமிழ்
+            </button>
+          </div>
+        </nav>
+
+        <!-- DESKTOP NAVIGATION ACTIONS -->
+
+        <div class="nav-actions">
+          <a
+            href="../authentication/login.html"
+            class="login-link desktop-login"
+            data-i18n="login"
+          >
+            Login
+          </a>
+
+          <a
+            href="become-vendor.html"
+            class="btn btn-primary desktop-vendor"
+            data-i18n="becomeVendor"
+          >
+            Become a Vendor
+          </a>
+
+          <!-- LANGUAGE SWITCH -->
+
+          <button
+            class="language-toggle"
+            id="languageToggle"
+            type="button"
+            aria-label="Change website language"
+          >
+            தமிழ்
+          </button>
+
+          <!-- MOBILE MENU -->
+
+          <button
+            class="menu-toggle"
+            id="menuToggle"
+            type="button"
+            aria-label="Open navigation"
+            aria-expanded="false"
+          >
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- =====================================
+         MAIN CONTENT
+    ====================================== -->
+
+    <main class="service-details-page">
+      <!-- BREADCRUMB & BACK LINK -->
+      <section class="breadcrumb-bar">
+        <div class="container breadcrumb-container">
+          <a href="services.html" class="back-link">
+            <span>←</span>
+            <span data-i18n="backToServices">Back to Services</span>
+          </a>
+
+          <nav aria-label="Breadcrumb" class="breadcrumb-trail">
+            <a href="../../index.html" data-i18n="home">Home</a>
+            <span>/</span>
+            <a href="services.html" data-i18n="services">Services</a>
+            <span>/</span>
+            <span id="breadcrumbServiceName" data-i18n="serviceDetailsTitle">
+              Service Details
+            </span>
+          </nav>
+        </div>
+      </section>
+
+      <!-- =====================================
+           SERVICE HERO BANNER
+      ====================================== -->
+
+      <section class="section service-hero-section">
+        <div class="container">
+          <div class="service-hero-card">
+            <div class="service-hero-media">
+              <img
+                id="serviceHeroImage"
+                src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1200&q=85"
+                alt="Photography and videography celebration coverage"
+              />
+              <div class="service-hero-overlay"></div>
+            </div>
+
+            <div class="service-hero-body">
+              <div class="service-hero-main">
+                <div class="service-badges">
+                  <span class="badge group-badge" id="serviceGroupBadge">
+                    Core Essentials
+                  </span>
+                  <span class="badge region-badge" id="serviceRegionBadge">
+                    ⌖ Available Across 38 Tamil Nadu Districts
+                  </span>
+                </div>
+
+                <h1 id="serviceTitle">Photography &amp; Videography</h1>
+
+                <p class="service-subtitle" id="serviceSubtitle">
+                  Preserve every ritual, candid expression, and family milestone
+                  with experienced wedding and event photographers across Tamil
+                  Nadu.
+                </p>
+
+                <div class="service-quick-stats">
+                  <div class="quick-stat">
+                    <strong id="serviceStartingRate">From ₹15,000</strong>
+                    <span data-i18n="startingPriceLabel">
+                      Indicative Starting Rate
+                    </span>
+                  </div>
+                  <div class="quick-stat">
+                    <strong id="serviceBookingLead">2–6 Months Ahead</strong>
+                    <span data-i18n="bookingLeadLabel">
+                      Recommended Booking
+                    </span>
+                  </div>
+                  <div class="quick-stat">
+                    <strong id="serviceIdealEvents"
+                      >Weddings, Engagements, Birthdays</strong
+                    >
+                    <span data-i18n="idealEventsLabel">Popular Occasions</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="service-hero-actions">
+                <a
+                  href="#relatedVendorsSection"
+                  class="btn btn-primary"
+                  data-i18n="viewRelatedVendors"
+                >
+                  View Related Vendors →
+                </a>
+                <a
+                  href="vendors.html"
+                  id="allCategoryVendorsBtn"
+                  class="btn btn-outline"
+                  data-i18n="browseAllInCategory"
+                >
+                  Browse Full Directory
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- =====================================
+           SERVICE OVERVIEW & INCLUDED OFFERINGS
+      ====================================== -->
+
+      <section class="section service-content-section">
+        <div class="container service-content-stack">
+          <article class="detail-card" id="serviceOverviewCard">
+            <div class="detail-card-header">
+              <span class="section-label" data-i18n="serviceOverviewLabel">
+                SERVICE OVERVIEW
+              </span>
+              <h2 data-i18n="serviceOverviewHeading">
+                What This Service Includes
+              </h2>
+            </div>
+
+            <p id="serviceDescription">
+              Professional event photography and videography teams blend
+              traditional ceremony documentation with candid storytelling.
+              Whether covering a single half-day family function or a multi-day
+              wedding schedule, specialists coordinate lighting, family group
+              portraits, and post-event album delivery.
+            </p>
+
+            <div class="service-highlights-grid" id="serviceHighlightsGrid">
+              <div class="highlight-box">
+                <strong data-i18n="typicalDeliverablesLabel">
+                  Typical Deliverables
+                </strong>
+                <span id="serviceDeliverables"
+                  >Edited High-Res Gallery, Highlight Reel, Printed Album</span
+                >
+              </div>
+              <div class="highlight-box">
+                <strong data-i18n="pricingStructureLabel">
+                  How Pricing Works
+                </strong>
+                <span id="servicePricingModel"
+                  >Per-session or multi-day package based on crew size</span
+                >
+              </div>
+              <div class="highlight-box">
+                <strong data-i18n="customizationLabel">Custom Options</strong>
+                <span id="serviceCustomOptions"
+                  >Drone Coverage, Pre-Event Shoot, Express Delivery</span
+                >
+              </div>
+              <div class="highlight-box">
+                <strong data-i18n="selectionTipLabel">Selection Tip</strong>
+                <span id="serviceSelectionTip"
+                  >Review full wedding/event galleries and confirm delivery
+                  timelines</span
+                >
+              </div>
+            </div>
+          </article>
+
+          <!-- =====================================
+               RELATED VENDORS FOR THIS SERVICE
+          ====================================== -->
+
+          <article class="detail-card" id="relatedVendorsSection">
+            <div class="detail-card-header section-header-row">
+              <div>
+                <span class="section-label" data-i18n="relatedVendorsLabel">
+                  VERIFIED PROFESSIONALS
+                </span>
+                <h2 data-i18n="relatedVendorsHeading">
+                  Related Vendors in This Category
+                </h2>
+                <p data-i18n="relatedVendorsSub">
+                  Compare locations, ratings, and starting packages—select a
+                  vendor to view their full portfolio and reviews.
+                </p>
+              </div>
+
+              <div class="vendor-city-filter">
+                <label for="vendorCitySelect" class="sr-only">
+                  Filter by city
+                </label>
+                <select
+                  id="vendorCitySelect"
+                  aria-label="Filter vendors by city"
+                >
+                  <option value="all">All Tamil Nadu Cities</option>
+                  <option value="Coimbatore">Coimbatore</option>
+                  <option value="Chennai">Chennai</option>
+                  <option value="Madurai">Madurai</option>
+                  <option value="Tiruchirappalli">Tiruchirappalli</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="related-vendors-grid" id="relatedVendorsGrid">
+              <!-- Populated dynamically by service-details.js -->
+            </div>
+
+            <div class="empty-vendors-state" id="emptyVendorsState" hidden>
+              <h3>No vendors listed for that city filter yet</h3>
+              <p>
+                Switch back to all Tamil Nadu cities to view available
+                specialists in this service category.
+              </p>
+              <button
+                type="button"
+                class="btn btn-outline"
+                id="resetVendorCityBtn"
+              >
+                Show All Cities
+              </button>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <!-- =====================================
+         FOOTER
+    ====================================== -->
+
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-grid">
+          <!-- FOOTER BRAND -->
+
+          <div class="footer-brand">
+            <img
+              src="../../assets/images/logo/YAAVUM_logo.jpeg"
+              alt="YAAVUM Logo"
+            />
+
+            <p data-i18n="footerDescription">
+              Every Celebration Finds Its Experts. Connecting customers with
+              independent event professionals across Tamil Nadu.
+            </p>
+          </div>
+
+          <!-- EXPLORE LINKS -->
+
+          <div class="footer-column">
+            <h3 data-i18n="footerExplore">Explore</h3>
+
+            <a href="events.html" data-i18n="exploreEvents"> Events </a>
+
+            <a href="services.html" data-i18n="services"> Services </a>
+
+            <a href="vendors.html" data-i18n="findVendors"> Find Vendors </a>
+
+            <a href="how-it-works.html" data-i18n="exploreHow">
+              How It Works
+            </a>
+          </div>
+
+          <!-- COMPANY LINKS -->
+
+          <div class="footer-column">
+            <h3 data-i18n="footerCompany">Company</h3>
+
+            <a href="about.html" data-i18n="about"> About Us </a>
+
+            <a href="contact.html" data-i18n="contact"> Contact Us </a>
+
+            <a href="faq.html" data-i18n="helpFaq"> Help &amp; FAQ </a>
+
+            <a href="become-vendor.html" data-i18n="becomeVendor">
+              Become a Vendor
+            </a>
+          </div>
+
+          <!-- LEGAL LINKS -->
+
+          <div class="footer-column">
+            <h3 data-i18n="footerLegal">Legal</h3>
+
+            <a href="../legal/privacy.html" data-i18n="privacy">
+              Privacy Policy
+            </a>
+
+            <a href="../legal/terms.html" data-i18n="terms">
+              Terms &amp; Conditions
+            </a>
+
+            <a href="../legal/vendor-guidelines.html" data-i18n="guidelines">
+              Vendor Guidelines
+            </a>
+          </div>
+        </div>
+
+        <!-- FOOTER BOTTOM -->
+
+        <div class="footer-bottom">
+          <p>
+            ©
+
+            <span id="currentYear"></span>
+
+            YAAVUM.
+
+            <span data-i18n="allRights"> All rights reserved. </span>
+          </p>
+
+          <p data-i18n="footerTagline">Every Celebration Finds Its Experts.</p>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

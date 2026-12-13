@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Manage your YAAVUM vendor availability, working hours and blocked dates." />
+  <title>Availability Management | YAAVUM</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <!-- Keep your existing global stylesheet link here, if your project has one. -->
+  <link rel="stylesheet" href="../../css/vendor/availability.css" />
+  <script src="../../js/vendor/availability.js" defer></script>
+</head>
+<body>
+  <!-- ANNOUNCEMENT BAR -->
+  <div class="announcement-bar">
+    <p>
+      <span>Manage your working hours and availability on YAAVUM.</span>
+      <a href="../../pages/public/how-it-works.html">Explore how it works</a>
+    </p>
+  </div>
+
+  <!-- NAVIGATION BAR -->
+  <header class="navbar">
+    <div class="nav-container">
+      <a href="../../index.html" class="brand">
+        <img src="../../assets/images/logo/YAAVUM_logo.jpeg" alt="YAAVUM Logo" />
+      </a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="../../index.html">Home</a>
+        <a href="../../pages/vendor/vendor-dashboard.html">Dashboard</a>
+        <a href="../../pages/vendor/vendor-profile.html">My Profile</a>
+        <a href="../../pages/vendor/manage-enquiries.html">Enquiries</a>
+        <div class="mobile-auth">
+          <a href="../../pages/vendor/vendor-settings.html">Settings</a>
+          <a href="../../pages/authentication/login.html" class="login-link">Logout</a>
+        </div>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="../../pages/vendor/vendor-settings.html" class="settings-link">Settings</a>
+        <a href="../../pages/authentication/login.html" class="login-link desktop-login">Logout</a>
+        <button class="menu-toggle" id="menuToggle" type="button"
+          aria-label="Open navigation" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="availability-page">
+    <section class="page-heading">
+      <div>
+        <p class="eyebrow">VENDOR WORKSPACE</p>
+        <h1>Availability Management</h1>
+        <p class="page-subtitle">Set your regular working hours, manage special dates and let customers know when you can accept work.</p>
+      </div>
+      <a class="btn btn-outline" href="../../pages/vendor/vendor-dashboard.html">← Back to Dashboard</a>
+    </section>
+
+    <section class="notice" aria-label="Availability information">
+      <span class="notice-icon">ⓘ</span>
+      <p><strong>Please note:</strong> Your availability is indicative. An enquiry or booking is confirmed only after you review and accept it.</p>
+    </section>
+
+    <section class="toolbar card">
+      <div class="timezone-control">
+        <label for="timezoneSelect">Calendar time zone</label>
+        <select id="timezoneSelect">
+          <option value="Asia/Kolkata">India Standard Time (Asia/Kolkata)</option>
+          <option value="Asia/Dubai">Gulf Standard Time (Asia/Dubai)</option>
+          <option value="Asia/Singapore">Singapore Time (Asia/Singapore)</option>
+          <option value="Europe/London">UK Time (Europe/London)</option>
+          <option value="America/New_York">Eastern Time (America/New_York)</option>
+          <option value="UTC">UTC</option>
+        </select>
+      </div>
+      <div class="toolbar-actions">
+        <button class="btn btn-outline" id="todayBtn" type="button">Today</button>
+        <button class="btn btn-soft" id="blockDateBtn" type="button">＋ Block dates</button>
+        <button class="btn btn-primary" id="saveBtn" type="button">Save availability</button>
+      </div>
+    </section>
+
+    <div class="workspace-grid">
+      <section class="card calendar-card">
+        <div class="calendar-heading">
+          <div>
+            <h2 id="monthTitle">Month Year</h2>
+            <p>Select a date to view or edit its availability.</p>
+          </div>
+          <div class="month-controls">
+            <button class="icon-btn" id="prevMonth" type="button" aria-label="Previous month">‹</button>
+            <button class="icon-btn" id="nextMonth" type="button" aria-label="Next month">›</button>
+          </div>
+        </div>
+
+        <div class="calendar-weekdays" aria-hidden="true">
+          <span>Sun</span><span>Mon</span><span>Tue</span><span>Wed</span>
+          <span>Thu</span><span>Fri</span><span>Sat</span>
+        </div>
+        <div class="calendar-grid" id="calendarGrid" aria-label="Availability calendar"></div>
+
+        <div class="legend">
+          <span><i class="legend-dot available"></i> Available</span>
+          <span><i class="legend-dot unavailable"></i> Unavailable</span>
+          <span><i class="legend-dot special"></i> Special hours</span>
+          <span><i class="legend-dot selected"></i> Selected date</span>
+        </div>
+      </section>
+
+      <aside class="card day-editor">
+        <div class="section-title-row">
+          <div>
+            <p class="eyebrow">DATE DETAILS</p>
+            <h2 id="selectedDateTitle">Select a date</h2>
+          </div>
+          <span class="status-pill" id="selectedStatus">—</span>
+        </div>
+        <p class="editor-hint" id="selectedDateHint">Choose a date on the calendar to review its schedule.</p>
+
+        <div class="day-detail" id="dayDetail" hidden>
+          <div class="detail-row"><span>Working hours</span><strong id="dayHours">—</strong></div>
+          <div class="detail-row"><span>Capacity</span><strong id="dayCapacity">Not set</strong></div>
+          <div class="detail-row"><span>Availability type</span><strong id="dayType">Weekly schedule</strong></div>
+          <div class="editor-actions">
+            <button class="btn btn-soft btn-full" id="editSelectedBtn" type="button">Edit this date</button>
+            <button class="btn btn-outline btn-full" id="toggleBlockBtn" type="button">Block this date</button>
+          </div>
+        </div>
+      </aside>
+    </div>
+
+    <section class="card weekly-card">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">RECURRING SCHEDULE</p>
+          <h2>Weekly working hours</h2>
+          <p>These hours repeat every week unless a date has special hours or is blocked.</p>
+        </div>
+        <span class="schedule-label">Repeats weekly</span>
+      </div>
+      <div class="weekly-list" id="weeklySchedule"></div>
+    </section>
+
+    <section class="card capacity-card">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">OPTIONAL SETTING</p>
+          <h2>Daily work capacity</h2>
+          <p>Set a general limit for how many jobs you can accept per day. Leave it blank if there is no fixed limit.</p>
+        </div>
+      </div>
+      <div class="capacity-field">
+        <label for="defaultCapacity">Maximum jobs per day</label>
+        <input type="number" id="defaultCapacity" min="1" max="99" placeholder="e.g. 3" />
+      </div>
+    </section>
+
+    <div class="save-feedback" id="saveFeedback" role="status" aria-live="polite"></div>
+  </main>
+
+  <!-- DATE EDITOR DIALOG -->
+  <dialog class="modal" id="dateDialog">
+    <form id="dateForm" method="dialog">
+      <div class="modal-heading">
+        <div><p class="eyebrow">DATE SETTINGS</p><h2 id="dateDialogTitle">Edit availability</h2></div>
+        <button class="icon-btn close-dialog" type="button" data-close="dateDialog" aria-label="Close">×</button>
+      </div>
+      <p class="modal-date" id="dateDialogLabel"></p>
+      <label class="field-label" for="dateAvailability">Availability</label>
+      <select id="dateAvailability">
+        <option value="weekly">Use weekly schedule</option>
+        <option value="special">Set special hours</option>
+        <option value="blocked">Unavailable / Block this date</option>
+      </select>
+      <div id="specialHoursFields" class="form-grid">
+        <div><label class="field-label" for="specialStart">Start time</label><input type="time" id="specialStart" value="09:00"></div>
+        <div><label class="field-label" for="specialEnd">End time</label><input type="time" id="specialEnd" value="18:00"></div>
+      </div>
+      <div class="form-grid">
+        <div><label class="field-label" for="specialCapacity">Capacity (optional)</label><input type="number" id="specialCapacity" min="1" max="99" placeholder="Use default"></div>
+        <div><label class="field-label" for="specialNote">Note (optional)</label><input type="text" id="specialNote" maxlength="100" placeholder="e.g. Evening only"></div>
+      </div>
+      <p class="validation-message" id="dateValidation" role="alert"></p>
+      <div class="modal-actions">
+        <button class="btn btn-outline" type="button" data-close="dateDialog">Cancel</button>
+        <button class="btn btn-primary" id="applyDateBtn" type="submit">Apply changes</button>
+      </div>
+    </form>
+  </dialog>
+
+  <!-- BLOCK DATE RANGE DIALOG -->
+  <dialog class="modal" id="blockDialog">
+    <form id="blockForm" method="dialog">
+      <div class="modal-heading">
+        <div><p class="eyebrow">UNAVAILABLE PERIOD</p><h2>Block dates</h2></div>
+        <button class="icon-btn close-dialog" type="button" data-close="blockDialog" aria-label="Close">×</button>
+      </div>
+      <p class="modal-description">Blocked dates will not be shown as available for new enquiries or booking requests.</p>
+      <div class="form-grid">
+        <div><label class="field-label" for="blockStart">From</label><input type="date" id="blockStart" required></div>
+        <div><label class="field-label" for="blockEnd">To</label><input type="date" id="blockEnd" required></div>
+      </div>
+      <div><label class="field-label" for="blockReason">Reason (optional)</label><input type="text" id="blockReason" maxlength="100" placeholder="e.g. Personal leave"></div>
+      <p class="validation-message" id="blockValidation" role="alert"></p>
+      <div class="modal-actions">
+        <button class="btn btn-outline" type="button" data-close="blockDialog">Cancel</button>
+        <button class="btn btn-primary" type="submit">Block dates</button>
+      </div>
+    </form>
+  </dialog>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <img src="../../assets/images/logo/YAAVUM_logo.jpeg" alt="YAAVUM Logo" />
+          <p>Every Celebration Finds Its Experts. Connecting customers with independent event professionals across Tamil Nadu.</p>
+        </div>
+        <div class="footer-column">
+          <h3>Explore</h3>
+          <a href="../../pages/public/events.html">Events</a>
+          <a href="../../pages/public/services.html">Services</a>
+          <a href="../../pages/public/vendors.html">Find Vendors</a>
+          <a href="../../pages/public/how-it-works.html">How It Works</a>
+        </div>
+        <div class="footer-column">
+          <h3>Vendor</h3>
+          <a href="../../pages/vendor/vendor-dashboard.html">Dashboard</a>
+          <a href="../../pages/vendor/vendor-profile.html">My Profile</a>
+          <a href="../../pages/vendor/manage-enquiries.html">Manage Enquiries</a>
+          <a href="../../pages/vendor/vendor-settings.html">Settings</a>
+        </div>
+        <div class="footer-column">
+          <h3>Legal</h3>
+          <a href="../../pages/legal/privacy.html">Privacy Policy</a>
+          <a href="../../pages/legal/terms.html">Terms &amp; Conditions</a>
+          <a href="../../pages/legal/vendor-guidelines.html">Vendor Guidelines</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© <span id="currentYear"></span> YAAVUM. All rights reserved.</p>
+        <p>Every Celebration Finds Its Experts.</p>
+      </div>
+    </div>
+  </footer>
+
+  <a href="../../pages/public/urgent-assistance.html" class="floating-concierge" aria-label="Urgent Assist">
+    <span class="concierge-sparkle">✦</span>
+    <span class="concierge-copy"><span class="concierge-label">URGENT ASSIST</span><span class="concierge-title">Get Help</span></span>
+    <span class="concierge-arrow">↗</span>
+  </a>
+</body>
+</html>
