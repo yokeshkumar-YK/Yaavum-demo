@@ -1,0 +1,423 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>YAAVUM | Enquiry Form</title>
+
+    <meta
+      name="description"
+      content="Submit your event and service requirements to vendors through YAAVUM."
+    />
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&family=Noto+Sans+Tamil:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Same Homepage CSS -->
+    <link rel="stylesheet" href="../../css/public/home.css" />
+
+    <!-- Enquiry Page CSS -->
+    <link rel="stylesheet" href="../../css/public/enquiry.css" />
+
+    <!-- Same Homepage JavaScript -->
+    <script src="../../js/public/home.js" defer></script>
+
+    <!-- Enquiry Page JavaScript -->
+    <script src="../../js/public/enquiry.js" defer></script>
+  </head>
+
+  <body>
+    <!-- ANNOUNCEMENT BAR - SAME AS INDEX.HTML -->
+    <div class="announcement-bar">
+      <p>
+        <span data-i18n="announcement">
+          Discover trusted professionals for every celebration across Tamil
+          Nadu.
+        </span>
+
+        <a href="how-it-works.html" data-i18n="exploreHow">
+          Explore how it works
+        </a>
+      </p>
+    </div>
+
+    <!-- HEADER - SAME AS INDEX.HTML -->
+    <header class="navbar">
+      <div class="nav-container">
+        <!-- LOGO -->
+        <a href="../../index.html" class="brand">
+          <img
+            src="../../assets/images/logo/YAAVUM_logo.jpeg"
+            alt="YAAVUM Logo"
+          />
+        </a>
+
+        <!-- NAVIGATION LINKS -->
+        <nav class="nav-links" id="navLinks">
+          <a href="../../index.html" data-i18n="home"> Home </a>
+
+          <a href="events.html" data-i18n="exploreEvents"> Explore Events </a>
+
+          <a href="services.html" data-i18n="services"> Services </a>
+
+          <a href="vendors.html" data-i18n="findVendors"> Find Vendors </a>
+
+          <a href="about.html" data-i18n="about"> About Us </a>
+
+          <a href="contact.html" data-i18n="contact"> Contact </a>
+
+          <!-- MOBILE AUTHENTICATION -->
+          <div class="mobile-auth">
+            <a
+              href="../authentication/login.html"
+              class="login-link"
+              data-i18n="login"
+            >
+              Login
+            </a>
+
+            <a
+              href="become-vendor.html"
+              class="btn btn-primary"
+              data-i18n="becomeVendor"
+            >
+              Become a Vendor
+            </a>
+
+            <button
+              class="language-toggle mobile-language-toggle"
+              id="mobileLanguageToggle"
+              type="button"
+              aria-label="Change website language"
+            >
+              தமிழ்
+            </button>
+          </div>
+        </nav>
+
+        <!-- DESKTOP NAVIGATION ACTIONS -->
+        <div class="nav-actions">
+          <a
+            href="../authentication/login.html"
+            class="login-link desktop-login"
+            data-i18n="login"
+          >
+            Login
+          </a>
+
+          <a
+            href="become-vendor.html"
+            class="btn btn-primary desktop-vendor"
+            data-i18n="becomeVendor"
+          >
+            Become a Vendor
+          </a>
+
+          <!-- LANGUAGE SWITCH -->
+          <button
+            class="language-toggle"
+            id="languageToggle"
+            type="button"
+            aria-label="Change website language"
+          >
+            தமிழ்
+          </button>
+
+          <!-- MOBILE MENU -->
+          <button
+            class="menu-toggle"
+            id="menuToggle"
+            type="button"
+            aria-label="Open navigation"
+            aria-expanded="false"
+          >
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- MAIN CONTENT: ENQUIRY FORM -->
+    <main>
+      <section class="enquiry-section">
+        <div class="enquiry-container">
+          <div class="enquiry-heading">
+            <span class="enquiry-label"> LET'S PLAN YOUR CELEBRATION </span>
+
+            <h1>Enquiry <span>Form</span></h1>
+
+            <p>
+              Tell us about your event and service requirements. Submit your
+              enquiry and connect with the right vendors through YAAVUM.
+            </p>
+          </div>
+
+          <!-- ENQUIRY FORM -->
+          <div class="enquiry-form-card">
+            <form id="enquiryForm">
+              <h2>Customer Details</h2>
+
+              <div class="enquiry-form-grid">
+                <div class="enquiry-field">
+                  <label for="customerName"> Full Name * </label>
+
+                  <input
+                    type="text"
+                    id="customerName"
+                    name="customerName"
+                    placeholder="Enter your full name"
+                    required
+                  />
+                </div>
+
+                <div class="enquiry-field">
+                  <label for="email"> Email Address * </label>
+
+                  <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    placeholder="Enter your email address"
+                    required
+                  />
+                </div>
+
+                <div class="enquiry-field">
+                  <label for="phone"> Phone Number * </label>
+
+                  <input
+                    type="tel"
+                    id="phone"
+                    name="phone"
+                    placeholder="Enter your phone number"
+                    pattern="[0-9]{10}"
+                    maxlength="10"
+                    required
+                  />
+                </div>
+
+                <div class="enquiry-field">
+                  <label for="location"> Event Location * </label>
+
+                  <input
+                    type="text"
+                    id="location"
+                    name="location"
+                    placeholder="Enter event location"
+                    required
+                  />
+                </div>
+              </div>
+
+              <div class="enquiry-divider"></div>
+
+              <h2>Event Requirements</h2>
+
+              <div class="enquiry-form-grid">
+                <div class="enquiry-field">
+                  <label for="eventType"> Event Type * </label>
+
+                  <select id="eventType" name="eventType" required>
+                    <option value="">Select event type</option>
+
+                    <option value="Wedding">Wedding</option>
+                    <option value="Birthday">Birthday</option>
+                    <option value="Engagement">Engagement</option>
+                    <option value="Reception">Reception</option>
+                    <option value="Baby Shower">Baby Shower</option>
+                    <option value="Corporate Event">Corporate Event</option>
+                    <option value="Other">Other</option>
+                  </select>
+                </div>
+
+                <div class="enquiry-field">
+                  <label for="serviceType"> Required Service * </label>
+
+                  <select id="serviceType" name="serviceType" required>
+                    <option value="">Select required service</option>
+
+                    <option value="Photography">Photography</option>
+                    <option value="Catering">Catering</option>
+                    <option value="Decoration">Decoration</option>
+                    <option value="Venue">Venue</option>
+                    <option value="Makeup">Makeup</option>
+                    <option value="Music and DJ">Music and DJ</option>
+                    <option value="Transportation">Transportation</option>
+                    <option value="Other">Other</option>
+                  </select>
+                </div>
+
+                <div class="enquiry-field">
+                  <label for="eventDate"> Event Date * </label>
+
+                  <input type="date" id="eventDate" name="eventDate" required />
+                </div>
+
+                <div class="enquiry-field">
+                  <label for="guestCount"> Expected Guest Count </label>
+
+                  <input
+                    type="number"
+                    id="guestCount"
+                    name="guestCount"
+                    min="1"
+                    placeholder="Enter number of guests"
+                  />
+                </div>
+
+                <div class="enquiry-field">
+                  <label for="budget"> Estimated Budget </label>
+
+                  <select id="budget" name="budget">
+                    <option value="">Select your budget</option>
+
+                    <option value="Below ₹25,000">Below ₹25,000</option>
+
+                    <option value="₹25,000 - ₹50,000">₹25,000 - ₹50,000</option>
+
+                    <option value="₹50,000 - ₹1,00,000">
+                      ₹50,000 - ₹1,00,000
+                    </option>
+
+                    <option value="₹1,00,000 - ₹5,00,000">
+                      ₹1,00,000 - ₹5,00,000
+                    </option>
+
+                    <option value="Above ₹5,00,000">Above ₹5,00,000</option>
+                  </select>
+                </div>
+
+                <div class="enquiry-field">
+                  <label for="preferredVendor">
+                    Preferred Vendor (Optional)
+                  </label>
+
+                  <input
+                    type="text"
+                    id="preferredVendor"
+                    name="preferredVendor"
+                    placeholder="Enter vendor name if any"
+                  />
+                </div>
+              </div>
+
+              <div class="enquiry-field enquiry-message-field">
+                <label for="requirements"> Additional Requirements </label>
+
+                <textarea
+                  id="requirements"
+                  name="requirements"
+                  rows="5"
+                  placeholder="Describe your event requirements, preferences or any additional information..."
+                ></textarea>
+              </div>
+
+              <div class="enquiry-submit-area">
+                <button type="submit" class="enquiry-submit-btn">
+                  Submit Enquiry
+                  <span>→</span>
+                </button>
+
+                <p>Fields marked with * are required.</p>
+              </div>
+
+              <!-- SUCCESS MESSAGE -->
+              <div id="formSuccess" class="form-success" role="status">
+                Your enquiry has been submitted successfully! Thank you for
+                choosing YAAVUM.
+              </div>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER - SAME AS INDEX.HTML -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-grid">
+          <!-- FOOTER BRAND -->
+          <div class="footer-brand">
+            <img
+              src="../../assets/images/logo/YAAVUM_logo.jpeg"
+              alt="YAAVUM Logo"
+            />
+
+            <p data-i18n="footerDescription">
+              Every Celebration Finds Its Experts. Connecting customers with
+              independent event professionals across Tamil Nadu.
+            </p>
+          </div>
+
+          <!-- EXPLORE LINKS -->
+          <div class="footer-column">
+            <h3 data-i18n="footerExplore">Explore</h3>
+
+            <a href="events.html" data-i18n="exploreEvents"> Events </a>
+
+            <a href="services.html" data-i18n="services"> Services </a>
+
+            <a href="vendors.html" data-i18n="findVendors"> Find Vendors </a>
+
+            <a href="how-it-works.html" data-i18n="exploreHow">
+              How It Works
+            </a>
+          </div>
+
+          <!-- COMPANY LINKS -->
+          <div class="footer-column">
+            <h3 data-i18n="footerCompany">Company</h3>
+
+            <a href="about.html" data-i18n="about"> About Us </a>
+
+            <a href="contact.html" data-i18n="contact"> Contact Us </a>
+
+            <a href="faq.html" data-i18n="helpFaq"> Help & FAQ </a>
+
+            <a href="become-vendor.html" data-i18n="becomeVendor">
+              Become a Vendor
+            </a>
+          </div>
+
+          <!-- LEGAL LINKS -->
+          <div class="footer-column">
+            <h3 data-i18n="footerLegal">Legal</h3>
+
+            <a href="../legal/privacy.html" data-i18n="privacy">
+              Privacy Policy
+            </a>
+
+            <a href="../legal/terms.html" data-i18n="terms">
+              Terms & Conditions
+            </a>
+
+            <a href="../legal/vendor-guidelines.html" data-i18n="guidelines">
+              Vendor Guidelines
+            </a>
+          </div>
+        </div>
+
+        <!-- FOOTER BOTTOM -->
+        <div class="footer-bottom">
+          <p>
+            ©
+            <span id="currentYear"></span>
+            YAAVUM.
+            <span data-i18n="allRights"> All rights reserved. </span>
+          </p>
+
+          <p data-i18n="footerTagline">Every Celebration Finds Its Experts.</p>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

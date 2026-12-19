@@ -1,0 +1,474 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="View your YAAVUM booking details, vendor information and booking timeline."
+    />
+    <title>Booking Details | YAAVUM</title>
+
+    <!-- Keep your existing global stylesheet for the shared header/footer. -->
+    <link rel="stylesheet" href="../../css/public/home.css" />
+    <link rel="stylesheet" href="../../css/customer/booking-details.css" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&family=Noto+Sans+Tamil:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- ANNOUNCEMENT BAR -->
+    <div class="announcement-bar">
+      <p>
+        <span data-i18n="announcement"
+          >Discover trusted professionals for every celebration across Tamil
+          Nadu.</span
+        >
+        <a href="../../pages/public/how-it-works.html" data-i18n="exploreHow"
+          >Explore how it works</a
+        >
+      </p>
+    </div>
+
+    <!-- NAVIGATION BAR -->
+    <header class="navbar">
+      <div class="nav-container">
+        <a href="../../index.html" class="brand">
+          <img
+            src="../../assets/images/logo/YAAVUM_logo.jpeg"
+            alt="YAAVUM Logo"
+          />
+        </a>
+
+        <nav class="nav-links" id="navLinks">
+          <a href="../../index.html" data-i18n="home">Home</a>
+          <a href="../../pages/public/events.html" data-i18n="exploreEvents"
+            >Explore Events</a
+          >
+          <a href="../../pages/public/services.html" data-i18n="services"
+            >Services</a
+          >
+          <a href="../../pages/public/vendors.html" data-i18n="findVendors"
+            >Find Vendors</a
+          >
+          <a href="../../pages/public/about.html" data-i18n="about">About Us</a>
+          <a href="../../pages/public/contact.html" data-i18n="contact"
+            >Contact</a
+          >
+
+          <div class="mobile-auth">
+            <a
+              href="../../pages/authentication/login.html"
+              class="login-link"
+              data-i18n="login"
+              >Login</a
+            >
+            <a
+              href="../../pages/public/become-vendor.html"
+              class="btn btn-primary"
+              data-i18n="becomeVendor"
+              >Become a Vendor</a
+            >
+            <button
+              class="language-toggle mobile-language-toggle"
+              id="mobileLanguageToggle"
+              type="button"
+              aria-label="Change website language"
+            >
+              தமிழ்
+            </button>
+          </div>
+        </nav>
+
+        <div class="nav-actions">
+          <a
+            href="../../pages/authentication/login.html"
+            class="login-link desktop-login"
+            data-i18n="login"
+            >Login</a
+          >
+          <a
+            href="../../pages/public/become-vendor.html"
+            class="btn btn-primary desktop-vendor"
+            data-i18n="becomeVendor"
+            >Become a Vendor</a
+          >
+          <button
+            class="language-toggle"
+            id="languageToggle"
+            type="button"
+            aria-label="Change website language"
+          >
+            தமிழ்
+          </button>
+          <button
+            class="menu-toggle"
+            id="menuToggle"
+            type="button"
+            aria-label="Open navigation"
+            aria-expanded="false"
+          >
+            <span></span><span></span><span></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main class="booking-page">
+      <div class="container">
+        <nav class="booking-breadcrumb" aria-label="Breadcrumb">
+          <a href="../../index.html">Home</a>
+          <span>/</span>
+          <a href="./bookings.html">My Bookings</a>
+          <span>/</span>
+          <span aria-current="page">Booking Details</span>
+        </nav>
+
+        <div
+          id="pageMessage"
+          class="page-message"
+          role="status"
+          aria-live="polite"
+          hidden
+        ></div>
+
+        <section class="booking-heading">
+          <div>
+            <span class="section-label">YOUR BOOKING</span>
+            <h1>Booking <span>Details</span></h1>
+            <p>
+              Review your booking information, agreed details and latest
+              updates.
+            </p>
+          </div>
+          <a class="back-link" href="./bookings.html">← Back to Bookings</a>
+        </section>
+
+        <section class="booking-summary-card" aria-labelledby="bookingTitle">
+          <div class="summary-main">
+            <div class="summary-icon" aria-hidden="true">✦</div>
+            <div>
+              <p class="summary-kicker">BOOKING REFERENCE</p>
+              <h2 id="bookingReference">Loading booking…</h2>
+              <p class="summary-event" id="bookingTitle">Your event booking</p>
+            </div>
+          </div>
+          <div class="summary-status">
+            <span id="statusBadge" class="status-badge">Loading</span>
+            <small id="createdDate">Booking date: —</small>
+          </div>
+        </section>
+
+        <div class="booking-layout">
+          <div class="booking-main-column">
+            <section class="detail-card vendor-card-detail">
+              <div class="card-heading">
+                <div>
+                  <span class="section-label">YOUR SERVICE PROVIDER</span>
+                  <h2>Vendor Details</h2>
+                </div>
+                <span class="verified-mark" id="vendorVerified" hidden
+                  >✓ Verified</span
+                >
+              </div>
+
+              <div class="vendor-profile">
+                <div class="vendor-avatar" id="vendorInitials">V</div>
+                <div class="vendor-profile-info">
+                  <h3 id="vendorName">Vendor name</h3>
+                  <p id="vendorCategory">Service provider</p>
+                  <p class="vendor-location" id="vendorLocation">Location</p>
+                </div>
+              </div>
+
+              <div class="vendor-contact-row">
+                <div class="vendor-contact-item">
+                  <span class="contact-symbol">☎</span>
+                  <div>
+                    <small>Phone</small
+                    ><strong id="vendorPhone">Not provided</strong>
+                  </div>
+                </div>
+                <div class="vendor-contact-item">
+                  <span class="contact-symbol">✉</span>
+                  <div>
+                    <small>Email</small
+                    ><strong id="vendorEmail">Not provided</strong>
+                  </div>
+                </div>
+              </div>
+              <div class="vendor-actions">
+                <a href="#" class="btn btn-primary" id="contactVendorButton"
+                  >Contact Vendor</a
+                >
+                <a
+                  href="#"
+                  class="btn btn-outline"
+                  id="vendorProfileButton"
+                  hidden
+                  >View Vendor</a
+                >
+              </div>
+            </section>
+
+            <section class="detail-card">
+              <div class="card-heading">
+                <div>
+                  <span class="section-label">BOOKING INFORMATION</span>
+                  <h2>Event & Service Details</h2>
+                </div>
+              </div>
+              <div class="information-grid">
+                <div class="info-item">
+                  <span>Selected service</span
+                  ><strong id="serviceName">—</strong>
+                </div>
+                <div class="info-item">
+                  <span>Package</span><strong id="packageName">—</strong>
+                </div>
+                <div class="info-item">
+                  <span>Event date</span><strong id="eventDate">—</strong>
+                </div>
+                <div class="info-item">
+                  <span>Event time</span><strong id="eventTime">—</strong>
+                </div>
+                <div class="info-item info-item-wide">
+                  <span>Event location</span
+                  ><strong id="eventLocation">—</strong>
+                </div>
+                <div class="info-item info-item-wide">
+                  <span>Customer notes</span
+                  ><strong id="customerNotes">No additional notes.</strong>
+                </div>
+                <div class="info-item info-item-wide">
+                  <span>Agreed terms</span
+                  ><strong id="agreedTerms">Terms not recorded.</strong>
+                </div>
+              </div>
+            </section>
+
+            <section class="detail-card">
+              <div class="card-heading">
+                <div>
+                  <span class="section-label">BOOKING PROGRESS</span>
+                  <h2>Status Timeline</h2>
+                </div>
+              </div>
+              <div class="timeline" id="bookingTimeline">
+                <p class="timeline-empty">Loading booking history…</p>
+              </div>
+            </section>
+
+            <section class="detail-card next-steps-card">
+              <div class="card-heading">
+                <div>
+                  <span class="section-label">WHAT HAPPENS NEXT?</span>
+                  <h2>Next Steps</h2>
+                </div>
+              </div>
+              <p id="nextStepsText">Your booking updates will appear here.</p>
+              <p class="support-line">
+                Need help?
+                <a href="../../pages/public/contact.html"
+                  >Contact YAAVUM Support</a
+                >.
+              </p>
+            </section>
+          </div>
+
+          <aside class="booking-side-column">
+            <section class="detail-card price-card" id="paymentPanel">
+              <span class="section-label">PRICE & PAYMENT</span>
+              <h2>Agreed Amount</h2>
+              <div class="price-total">
+                <span id="currencySymbol">₹</span
+                ><strong id="agreedPrice">—</strong>
+              </div>
+              <div class="price-row">
+                <span>Deposit</span><strong id="depositAmount">—</strong>
+              </div>
+              <div class="price-row">
+                <span>Balance</span><strong id="balanceAmount">—</strong>
+              </div>
+              <div class="payment-status-row">
+                <span>Payment status</span>
+                <span id="paymentStatus" class="payment-badge"
+                  >Not recorded</span
+                >
+              </div>
+              <p class="payment-note" id="paymentNote">
+                Payment information is shown only when recorded for this
+                booking.
+              </p>
+            </section>
+
+            <section class="detail-card actions-card">
+              <span class="section-label">BOOKING ACTIONS</span>
+              <h2>Manage Booking</h2>
+              <button
+                class="action-button"
+                id="requestChangeButton"
+                type="button"
+              >
+                <span>↗</span> Request a Change
+              </button>
+              <button
+                class="action-button danger-action"
+                id="requestCancelButton"
+                type="button"
+              >
+                <span>×</span> Request Cancellation
+              </button>
+              <button
+                class="action-button"
+                id="downloadSummaryButton"
+                type="button"
+              >
+                <span>↓</span> Download Summary
+              </button>
+              <p class="action-note">
+                Change and cancellation requests are subject to the vendor's
+                agreed terms and confirmation.
+              </p>
+            </section>
+
+            <section class="help-card">
+              <div class="help-icon">?</div>
+              <h3>Need assistance?</h3>
+              <p>
+                Our support team can help with questions about this booking.
+              </p>
+              <a href="../../pages/public/contact.html">Get Support →</a>
+            </section>
+          </aside>
+        </div>
+      </div>
+    </main>
+
+    <!-- CHANGE / CANCELLATION REQUEST DIALOG -->
+    <dialog class="request-dialog" id="requestDialog">
+      <form id="bookingRequestForm" method="dialog">
+        <button
+          class="dialog-close"
+          type="button"
+          id="closeRequestDialog"
+          aria-label="Close"
+        >
+          ×
+        </button>
+        <span class="section-label" id="dialogEyebrow">BOOKING REQUEST</span>
+        <h2 id="dialogTitle">Request a change</h2>
+        <p id="dialogDescription">
+          Tell the vendor what you would like to update.
+        </p>
+        <label for="requestReason">Your message</label>
+        <textarea
+          id="requestReason"
+          rows="5"
+          maxlength="1000"
+          required
+          placeholder="Enter the details of your request…"
+        ></textarea>
+        <p class="dialog-hint">
+          This sends a request for review. It does not automatically change or
+          cancel your booking.
+        </p>
+        <div class="dialog-actions">
+          <button class="btn btn-outline" type="button" id="cancelDialogButton">
+            Go Back
+          </button>
+          <button
+            class="btn btn-primary"
+            type="submit"
+            id="submitRequestButton"
+          >
+            Send Request
+          </button>
+        </div>
+      </form>
+    </dialog>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <img
+              src="../../assets/images/logo/YAAVUM_logo.jpeg"
+              alt="YAAVUM Logo"
+            />
+            <p data-i18n="footerDescription">
+              Every Celebration Finds Its Experts. Connecting customers with
+              independent event professionals across Tamil Nadu.
+            </p>
+          </div>
+
+          <div class="footer-column">
+            <h3 data-i18n="footerExplore">Explore</h3>
+            <a href="../../pages/public/events.html" data-i18n="exploreEvents"
+              >Events</a
+            >
+            <a href="../../pages/public/services.html" data-i18n="services"
+              >Services</a
+            >
+            <a href="../../pages/public/vendors.html" data-i18n="findVendors"
+              >Find Vendors</a
+            >
+            <a
+              href="../../pages/public/how-it-works.html"
+              data-i18n="exploreHow"
+              >How It Works</a
+            >
+          </div>
+
+          <div class="footer-column">
+            <h3 data-i18n="footerCompany">Company</h3>
+            <a href="../../pages/public/about.html" data-i18n="about"
+              >About Us</a
+            >
+            <a href="../../pages/public/contact.html" data-i18n="contact"
+              >Contact Us</a
+            >
+            <a href="../../pages/public/faq.html" data-i18n="helpFaq"
+              >Help & FAQ</a
+            >
+            <a
+              href="../../pages/public/become-vendor.html"
+              data-i18n="becomeVendor"
+              >Become a Vendor</a
+            >
+          </div>
+
+          <div class="footer-column">
+            <h3 data-i18n="footerLegal">Legal</h3>
+            <a href="../../pages/legal/privacy.html" data-i18n="privacy"
+              >Privacy Policy</a
+            >
+            <a href="../../pages/legal/terms.html" data-i18n="terms"
+              >Terms & Conditions</a
+            >
+            <a
+              href="../../pages/legal/vendor-guidelines.html"
+              data-i18n="guidelines"
+              >Vendor Guidelines</a
+            >
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p>
+            © <span id="currentYear"></span> YAAVUM.
+            <span data-i18n="allRights">All rights reserved.</span>
+          </p>
+          <p data-i18n="footerTagline">Every Celebration Finds Its Experts.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="../../js/customer/booking-details.js"></script>
+  </body>
+</html>

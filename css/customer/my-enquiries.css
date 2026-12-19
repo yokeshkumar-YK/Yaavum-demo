@@ -1,0 +1,481 @@
+
+/* =====================================
+   YAAVUM - MY ENQUIRIES PAGE
+===================================== */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "DM Sans", sans-serif;
+}
+
+/* MAIN BACKGROUND */
+
+.enquiry-page {
+  min-height: 650px;
+  padding: 35px 0 80px;
+  background: #faf9f7;
+}
+
+.enquiry-page .container {
+  width: min(1180px, 90%);
+  margin: auto;
+}
+
+/* BREADCRUMB */
+
+.breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 35px;
+  color: #777;
+  font-size: 13px;
+}
+
+.breadcrumb a {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* PAGE HEADING */
+
+.page-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 25px;
+  margin-bottom: 35px;
+}
+
+.page-heading h1 {
+  margin: 12px 0;
+  color: #29243a;
+  font-family: "Playfair Display", serif;
+  font-size: clamp(36px, 5vw, 52px);
+}
+
+.page-heading p {
+  max-width: 650px;
+  color: #777;
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+.page-heading .btn {
+  white-space: nowrap;
+  text-decoration: none;
+}
+
+/* SUMMARY CARDS */
+
+.summary-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+  margin-bottom: 55px;
+}
+
+.summary-card {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  padding: 25px;
+  background: #fff;
+  border: 1px solid #eee9f3;
+  border-radius: 15px;
+  box-shadow: 0 5px 20px rgba(40, 30, 60, 0.04);
+  transition: 0.25s ease;
+}
+
+.summary-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 25px rgba(40, 30, 60, 0.08);
+}
+
+.summary-icon {
+  width: 52px;
+  height: 52px;
+  display: grid;
+  place-items: center;
+  border-radius: 13px;
+  background: #f0eafa;
+  color: #7654a9;
+  font-size: 25px;
+}
+
+.summary-card h3 {
+  margin: 0 0 5px;
+  color: #29243a;
+  font-size: 27px;
+}
+
+.summary-card p {
+  margin: 0;
+  color: #777;
+  font-size: 13px;
+}
+
+/* ENQUIRIES SECTION */
+
+.enquiries-section {
+  padding: 30px;
+  background: #fff;
+  border: 1px solid #eee9f3;
+  border-radius: 18px;
+  box-shadow: 0 5px 25px rgba(40, 30, 60, 0.04);
+}
+
+.section-top {
+  margin-bottom: 25px;
+}
+
+.section-top h2 {
+  margin: 0 0 8px;
+  color: #29243a;
+  font-family: "Playfair Display", serif;
+  font-size: 27px;
+}
+
+.section-top p {
+  margin: 0;
+  color: #777;
+  font-size: 14px;
+}
+
+/* SEARCH AND FILTER */
+
+.filter-area {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.search-wrapper {
+  display: flex;
+  align-items: center;
+  flex: 1;
+  gap: 10px;
+  padding: 0 15px;
+  border: 1px solid #e8e3ed;
+  border-radius: 9px;
+  background: #fff;
+}
+
+.search-wrapper span {
+  color: #8064b8;
+  font-size: 23px;
+}
+
+.search-wrapper input {
+  width: 100%;
+  height: 47px;
+  border: none;
+  outline: none;
+  background: transparent;
+  color: #29243a;
+  font: inherit;
+  font-size: 14px;
+}
+
+.filter-area select {
+  min-width: 175px;
+  padding: 0 13px;
+  border: 1px solid #e8e3ed;
+  border-radius: 9px;
+  outline: none;
+  background: #fff;
+  color: #555;
+  font: inherit;
+  font-size: 14px;
+}
+
+/* ENQUIRY CARDS */
+
+.enquiry-list {
+  display: grid;
+  gap: 20px;
+}
+
+.enquiry-card {
+  padding: 23px;
+  border: 1px solid #eee9f3;
+  border-radius: 13px;
+  transition: box-shadow 0.25s ease;
+}
+
+.enquiry-card:hover {
+  box-shadow: 0 7px 20px rgba(40, 30, 60, 0.06);
+}
+
+.enquiry-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 15px;
+}
+
+.vendor-info h3 {
+  margin: 0 0 7px;
+  color: #29243a;
+  font-size: 18px;
+}
+
+.vendor-info p {
+  margin: 0;
+  color: #888;
+  font-size: 13px;
+}
+
+.status {
+  padding: 7px 13px;
+  border-radius: 30px;
+  font-size: 12px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.status.pending {
+  color: #9a681c;
+  background: #fff3d9;
+}
+
+.status.responded {
+  color: #28734a;
+  background: #e6f6eb;
+}
+
+/* DETAILS */
+
+.enquiry-details {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+  margin-top: 22px;
+  padding: 17px;
+  background: #faf9fc;
+  border-radius: 10px;
+}
+
+.detail-item small {
+  display: block;
+  margin-bottom: 6px;
+  color: #999;
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.6px;
+}
+
+.detail-item strong {
+  color: #454052;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+/* CUSTOMER MESSAGE */
+
+.enquiry-message {
+  margin-top: 18px;
+  color: #666;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.enquiry-message p {
+  margin: 6px 0 0;
+}
+
+/* VENDOR RESPONSE */
+
+.vendor-response {
+  margin-top: 20px;
+  padding: 18px;
+  border-left: 4px solid #8064b8;
+  border-radius: 8px;
+  background: #f6f2fb;
+}
+
+.vendor-response h4 {
+  margin: 0 0 8px;
+  color: #61458f;
+  font-size: 14px;
+}
+
+.vendor-response p {
+  margin: 0;
+  color: #625b6c;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.pending-message {
+  margin-top: 18px;
+  padding: 13px 15px;
+  border-radius: 8px;
+  background: #fff8e9;
+  color: #8c6b35;
+  font-size: 13px;
+}
+
+/* CARD FOOTER */
+
+.enquiry-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-top: 20px;
+  padding-top: 15px;
+  border-top: 1px solid #eeeaf2;
+}
+
+.enquiry-date {
+  color: #999;
+  font-size: 12px;
+}
+
+.enquiry-id {
+  color: #8064b8;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+/* EMPTY STATE */
+
+.empty-state {
+  padding: 55px 20px;
+  text-align: center;
+}
+
+.empty-state[hidden] {
+  display: none !important;
+}
+
+.empty-icon {
+  margin-bottom: 15px;
+  color: #8064b8;
+  font-size: 48px;
+}
+
+.empty-state h3 {
+  color: #29243a;
+  font-family: "Playfair Display", serif;
+  font-size: 24px;
+}
+
+.empty-state p {
+  margin-bottom: 25px;
+  color: #888;
+  font-size: 14px;
+}
+
+.empty-state a {
+  text-decoration: none;
+}
+
+/* LANGUAGE BUTTON */
+
+.language-toggle {
+  padding: 9px 15px;
+  border: 1px solid #8064b8;
+  border-radius: 25px;
+  background: transparent;
+  color: #8064b8;
+  font-family: "DM Sans", sans-serif;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.language-toggle:hover {
+  background: #8064b8;
+  color: #fff;
+}
+
+.mobile-auth {
+  display: none;
+}
+
+/* TAMIL FONT ONLY FOR HEADER AND FOOTER */
+
+html[lang="ta"] .announcement-bar,
+html[lang="ta"] .navbar,
+html[lang="ta"] .footer {
+  font-family: "Noto Sans Tamil", sans-serif;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+
+  .page-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .summary-grid {
+    grid-template-columns: 1fr;
+    gap: 13px;
+    margin-bottom: 35px;
+  }
+
+  .enquiries-section {
+    padding: 20px 15px;
+  }
+
+  .filter-area {
+    flex-direction: column;
+  }
+
+  .filter-area select {
+    height: 47px;
+  }
+
+  .enquiry-header {
+    flex-direction: column;
+  }
+
+  .enquiry-details {
+    grid-template-columns: 1fr;
+  }
+
+  .enquiry-footer {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .mobile-auth {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+  }
+
+  .desktop-login {
+    display: none;
+  }
+
+}
+
+@media (max-width: 480px) {
+
+  .enquiry-page {
+    padding-top: 25px;
+  }
+
+  .page-heading h1 {
+    font-size: 36px;
+  }
+
+  .summary-card {
+    padding: 18px;
+  }
+
+  .enquiry-card {
+    padding: 17px;
+  }
+
+}

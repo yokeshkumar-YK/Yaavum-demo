@@ -1,0 +1,534 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Manage your YAAVUM customer profile and account details."
+    />
+    <title>My Profile | YAAVUM</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&family=Noto+Sans+Tamil:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../../css/customer/customer-profile.css" />
+    <script src="../../js/customer/customer-profile.js" defer></script>
+  </head>
+  <body>
+    <!-- ANNOUNCEMENT BAR -->
+    <div class="announcement-bar">
+      <p>
+        <span data-i18n="announcement"
+          >Discover trusted professionals for every celebration across Tamil
+          Nadu.</span
+        >
+        <a href="../public/how-it-works.html" data-i18n="exploreHow"
+          >Explore how it works</a
+        >
+      </p>
+    </div>
+
+    <!-- NAVIGATION BAR -->
+    <header class="navbar">
+      <div class="nav-container">
+        <a href="../../index.html" class="brand">
+          <img
+            src="../../assets/images/logo/YAAVUM_logo.jpeg"
+            alt="YAAVUM Logo"
+          />
+        </a>
+        <nav class="nav-links" id="navLinks">
+          <a href="../../index.html" data-i18n="home">Home</a>
+          <a href="../public/events.html" data-i18n="exploreEvents"
+            >Explore Events</a
+          >
+          <a href="../public/services.html" data-i18n="services">Services</a>
+          <a href="../public/vendors.html" data-i18n="findVendors"
+            >Find Vendors</a
+          >
+          <a href="../public/about.html" data-i18n="about">About Us</a>
+          <a href="../public/contact.html" data-i18n="contact">Contact</a>
+          <div class="mobile-auth">
+            <a href="customer-dashboard.html" class="login-link">Dashboard</a>
+            <button
+              class="language-toggle mobile-language-toggle"
+              id="mobileLanguageToggle"
+              type="button"
+            >
+              தமிழ்
+            </button>
+          </div>
+        </nav>
+        <div class="nav-actions">
+          <a href="customer-dashboard.html" class="login-link desktop-login"
+            >Dashboard</a
+          >
+          <button
+            class="language-toggle"
+            id="languageToggle"
+            type="button"
+            aria-label="Change website language"
+          >
+            தமிழ்
+          </button>
+          <button
+            class="menu-toggle"
+            id="menuToggle"
+            type="button"
+            aria-label="Open navigation"
+            aria-expanded="false"
+          >
+            <span></span><span></span><span></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="profile-hero">
+        <div class="container profile-hero-inner">
+          <div>
+            <span class="section-label">CUSTOMER ACCOUNT</span>
+            <h1>My <span>Profile</span></h1>
+            <p>
+              Keep your personal details up to date for a smoother
+              celebration-planning experience.
+            </p>
+          </div>
+          <a class="back-link" href="customer-dashboard.html"
+            >← Back to Dashboard</a
+          >
+        </div>
+      </section>
+
+      <section class="profile-section">
+        <div class="container">
+          <div class="notice demo-notice" id="demoNotice" hidden>
+            <strong>Preview mode:</strong> Profile changes are stored in this
+            browser only. Connect the page to your authenticated backend before
+            production use.
+          </div>
+
+          <div class="profile-layout">
+            <aside class="profile-sidebar">
+              <div class="profile-summary">
+                <div class="avatar-wrap">
+                  <img
+                    id="avatarPreview"
+                    src="https://ui-avatars.com/api/?name=YAAVUM+Customer&background=65005B&color=fff&size=180"
+                    alt="Customer profile picture"
+                  />
+                  <label
+                    for="avatarInput"
+                    class="avatar-edit"
+                    title="Upload profile picture"
+                    >✎</label
+                  >
+                  <input
+                    type="file"
+                    id="avatarInput"
+                    accept="image/png,image/jpeg,image/webp"
+                    hidden
+                  />
+                </div>
+                <h2 id="summaryName">Your Name</h2>
+                <p id="summaryEmail">customer@example.com</p>
+                <span class="member-pill">✦ YAAVUM Customer</span>
+                <p class="avatar-help">JPG, PNG or WEBP · Max 2 MB</p>
+              </div>
+              <nav
+                class="profile-menu"
+                aria-label="Customer account navigation"
+              >
+                <a class="selected" href="customer-profile.html"
+                  >◎ <span>My Profile</span></a
+                >
+                <a href="customer-dashboard.html">▦ <span>Dashboard</span></a>
+                <a href="my-bookings.html">▤ <span>My Bookings</span></a>
+                <a href="my-enquiries.html">✉ <span>My Enquiries</span></a>
+              </nav>
+              <button class="logout-link" id="logoutButton" type="button">
+                ↪ <span>Log Out</span>
+              </button>
+            </aside>
+
+            <div class="profile-main">
+              <div class="panel-heading">
+                <div>
+                  <span class="section-label">PERSONAL INFORMATION</span>
+                  <h2>Profile Details</h2>
+                  <p>Manage the information associated with your account.</p>
+                </div>
+                <button class="btn btn-primary" id="editButton" type="button">
+                  ✎ Edit Profile
+                </button>
+              </div>
+
+              <div
+                class="notice success-notice"
+                id="successNotice"
+                role="status"
+                hidden
+              >
+                ✓ Your profile has been updated successfully.
+              </div>
+              <div
+                class="notice error-notice"
+                id="errorNotice"
+                role="alert"
+                hidden
+              ></div>
+
+              <form id="profileForm" novalidate>
+                <fieldset id="profileFields" disabled>
+                  <div class="form-section">
+                    <div class="form-section-title">
+                      <span class="section-icon">♙</span>
+                      <div>
+                        <h3>Personal Information</h3>
+                        <p>Tell us how we can identify and reach you.</p>
+                      </div>
+                    </div>
+                    <div class="form-grid">
+                      <div class="form-group">
+                        <label for="fullName">Full Name <span>*</span></label>
+                        <input
+                          id="fullName"
+                          name="fullName"
+                          type="text"
+                          autocomplete="name"
+                          required
+                          minlength="2"
+                          maxlength="80"
+                          placeholder="Enter your full name"
+                        />
+                        <small class="field-error" id="fullNameError"></small>
+                      </div>
+                      <div class="form-group">
+                        <label for="email">Email Address <span>*</span></label>
+                        <div class="input-with-action">
+                          <input
+                            id="email"
+                            name="email"
+                            type="email"
+                            autocomplete="email"
+                            required
+                            maxlength="120"
+                            placeholder="you@example.com"
+                          />
+                          <span class="verified-badge" id="emailVerified"
+                            >✓ Verified</span
+                          >
+                        </div>
+                        <small class="field-hint" id="emailHint"
+                          >Changing your email may require verification.</small
+                        >
+                        <small class="field-error" id="emailError"></small>
+                      </div>
+                      <div class="form-group">
+                        <label for="phone">Phone Number <span>*</span></label>
+                        <div class="input-with-action">
+                          <input
+                            id="phone"
+                            name="phone"
+                            type="tel"
+                            autocomplete="tel"
+                            required
+                            maxlength="16"
+                            placeholder="+91 98765 43210"
+                          />
+                          <span class="verified-badge" id="phoneVerified"
+                            >✓ Verified</span
+                          >
+                        </div>
+                        <small class="field-hint" id="phoneHint"
+                          >Changing your phone number may require OTP
+                          verification.</small
+                        >
+                        <small class="field-error" id="phoneError"></small>
+                      </div>
+                      <div class="form-group">
+                        <label for="location">Preferred Location</label>
+                        <input
+                          id="location"
+                          name="location"
+                          type="text"
+                          autocomplete="address-level2"
+                          maxlength="100"
+                          placeholder="City or district"
+                        />
+                        <small class="field-hint"
+                          >Helps us show relevant event professionals near
+                          you.</small
+                        >
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="form-section">
+                    <div class="form-section-title">
+                      <span class="section-icon">⌖</span>
+                      <div>
+                        <h3>Location Preferences</h3>
+                        <p>
+                          Your preferred city or district for discovering
+                          vendors.
+                        </p>
+                      </div>
+                    </div>
+                    <div class="form-grid single-column">
+                      <div class="form-group">
+                        <label for="address">Address (Optional)</label>
+                        <textarea
+                          id="address"
+                          name="address"
+                          rows="3"
+                          maxlength="300"
+                          placeholder="Enter your area, street or additional location details"
+                        ></textarea>
+                      </div>
+                    </div>
+                  </div>
+                </fieldset>
+
+                <div class="form-actions" id="formActions" hidden>
+                  <p><span>*</span> Required fields</p>
+                  <div>
+                    <button
+                      class="btn btn-outline"
+                      id="cancelButton"
+                      type="button"
+                    >
+                      Cancel
+                    </button>
+                    <button
+                      class="btn btn-primary"
+                      id="saveButton"
+                      type="submit"
+                    >
+                      Save Changes
+                    </button>
+                  </div>
+                </div>
+              </form>
+
+              <section class="security-section">
+                <div class="form-section-title">
+                  <span class="section-icon">♧</span>
+                  <div>
+                    <h3>Account &amp; Security</h3>
+                    <p>Manage access and protect your YAAVUM account.</p>
+                  </div>
+                </div>
+                <div class="security-row">
+                  <div>
+                    <strong>Password</strong>
+                    <p>
+                      Update your password regularly to keep your account
+                      secure.
+                    </p>
+                  </div>
+                  <button
+                    class="btn btn-outline btn-small"
+                    id="changePasswordButton"
+                    type="button"
+                  >
+                    Change Password
+                  </button>
+                </div>
+                <div class="security-row">
+                  <div>
+                    <strong>Email &amp; Phone Verification</strong>
+                    <p>
+                      Verification may be required when you change your contact
+                      details.
+                    </p>
+                  </div>
+                  <span class="security-status" id="verificationSummary"
+                    >Review required on change</span
+                  >
+                </div>
+                <div class="security-row danger-row">
+                  <div>
+                    <strong>Delete Account</strong>
+                    <p>
+                      Request help with closing your YAAVUM customer account.
+                    </p>
+                  </div>
+                  <button
+                    class="btn btn-danger-outline btn-small"
+                    id="deleteAccountButton"
+                    type="button"
+                  >
+                    Request Deletion
+                  </button>
+                </div>
+              </section>
+
+              <div class="profile-footer-links">
+                <a href="my-bookings.html">View My Bookings →</a>
+                <a href="my-enquiries.html">View My Enquiries →</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- PASSWORD MODAL -->
+    <div class="modal-backdrop" id="passwordModal" hidden>
+      <section
+        class="modal-card"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="passwordModalTitle"
+      >
+        <button
+          class="modal-close"
+          type="button"
+          data-close-modal
+          aria-label="Close"
+        >
+          ×
+        </button>
+        <span class="section-label">ACCOUNT SECURITY</span>
+        <h2 id="passwordModalTitle">Change Password</h2>
+        <p>Enter your current password and choose a new secure password.</p>
+        <form id="passwordForm">
+          <div class="form-group">
+            <label for="currentPassword">Current Password</label
+            ><input
+              id="currentPassword"
+              type="password"
+              required
+              autocomplete="current-password"
+            />
+          </div>
+          <div class="form-group">
+            <label for="newPassword">New Password</label
+            ><input
+              id="newPassword"
+              type="password"
+              required
+              minlength="8"
+              autocomplete="new-password"
+            /><small class="field-hint">Use at least 8 characters.</small>
+          </div>
+          <div class="form-group">
+            <label for="confirmPassword">Confirm New Password</label
+            ><input
+              id="confirmPassword"
+              type="password"
+              required
+              minlength="8"
+              autocomplete="new-password"
+            />
+          </div>
+          <p class="modal-error" id="passwordError" role="alert"></p>
+          <div class="modal-actions">
+            <button class="btn btn-outline" type="button" data-close-modal>
+              Cancel</button
+            ><button class="btn btn-primary" type="submit">
+              Update Password
+            </button>
+          </div>
+        </form>
+      </section>
+    </div>
+
+    <!-- DELETE CONFIRMATION MODAL -->
+    <div class="modal-backdrop" id="deleteModal" hidden>
+      <section
+        class="modal-card"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="deleteModalTitle"
+      >
+        <button
+          class="modal-close"
+          type="button"
+          data-close-modal
+          aria-label="Close"
+        >
+          ×
+        </button>
+        <span class="section-label">ACCOUNT SUPPORT</span>
+        <h2 id="deleteModalTitle">Request Account Deletion</h2>
+        <p>
+          Account deletion may affect your bookings and enquiries. Contact our
+          support team to review your request and complete the process securely.
+        </p>
+        <div class="modal-actions">
+          <button class="btn btn-outline" type="button" data-close-modal>
+            Keep Account
+          </button>
+          <a
+            class="btn btn-primary"
+            href="mailto:support@yaavum.in?subject=Customer%20Account%20Deletion%20Request"
+            >Contact Support</a
+          >
+        </div>
+      </section>
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <img
+              src="../../assets/images/logo/YAAVUM_logo.jpeg"
+              alt="YAAVUM Logo"
+            />
+            <p data-i18n="footerDescription">
+              Every Celebration Finds Its Experts. Connecting customers with
+              independent event professionals across Tamil Nadu.
+            </p>
+          </div>
+          <div class="footer-column">
+            <h3 data-i18n="footerExplore">Explore</h3>
+            <a href="../public/events.html" data-i18n="exploreEvents">Events</a>
+            <a href="../public/services.html" data-i18n="services">Services</a>
+            <a href="../public/vendors.html" data-i18n="findVendors"
+              >Find Vendors</a
+            >
+            <a href="../public/how-it-works.html" data-i18n="exploreHow"
+              >How It Works</a
+            >
+          </div>
+          <div class="footer-column">
+            <h3 data-i18n="footerCompany">Company</h3>
+            <a href="../public/about.html" data-i18n="about">About Us</a>
+            <a href="../public/contact.html" data-i18n="contact">Contact Us</a>
+            <a href="../public/faq.html" data-i18n="helpFaq">Help &amp; FAQ</a>
+            <a href="../public/become-vendor.html" data-i18n="becomeVendor"
+              >Become a Vendor</a
+            >
+          </div>
+          <div class="footer-column">
+            <h3 data-i18n="footerLegal">Legal</h3>
+            <a href="../legal/privacy.html" data-i18n="privacy"
+              >Privacy Policy</a
+            >
+            <a href="../legal/terms.html" data-i18n="terms"
+              >Terms &amp; Conditions</a
+            >
+            <a href="../legal/vendor-guidelines.html" data-i18n="guidelines"
+              >Vendor Guidelines</a
+            >
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>
+            © <span id="currentYear"></span> YAAVUM.
+            <span data-i18n="allRights">All rights reserved.</span>
+          </p>
+          <p data-i18n="footerTagline">Every Celebration Finds Its Experts.</p>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,604 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Manage Portfolio | YAAVUM</title>
+
+    <meta
+      name="description"
+      content="Upload, organize, feature, and manage your business event photos and videos on YAAVUM."
+    />
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&family=Noto+Sans+Tamil:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="../../css/public/home.css" />
+    <link rel="stylesheet" href="../../css/vendor/manage-portfolio.css" />
+
+    <!-- Scripts -->
+    <script src="../../js/public/home.js" defer></script>
+    <script src="../../js/vendor/manage-portfolio.js" defer></script>
+  </head>
+
+  <body>
+    <!-- =====================================
+         ANNOUNCEMENT BAR
+    ====================================== -->
+
+    <div class="announcement-bar">
+      <p>
+        <span data-i18n="announcement">
+          Discover trusted professionals for every celebration across Tamil
+          Nadu.
+        </span>
+
+        <a href="../how-it-works.html" data-i18n="exploreHow">
+          Explore how it works
+        </a>
+      </p>
+    </div>
+
+    <!-- =====================================
+         NAVIGATION BAR
+    ====================================== -->
+
+    <header class="navbar">
+      <div class="nav-container">
+        <!-- LOGO -->
+
+        <a href="../../../index.html" class="brand">
+          <img
+            src="../../../assets/images/logo/YAAVUM_logo.jpeg"
+            alt="YAAVUM Logo"
+          />
+        </a>
+
+        <!-- NAVIGATION LINKS -->
+
+        <nav class="nav-links" id="navLinks">
+          <a href="../../../index.html" data-i18n="home"> Home </a>
+
+          <a href="../events.html" data-i18n="exploreEvents">
+            Explore Events
+          </a>
+
+          <a href="../services.html" data-i18n="services"> Services </a>
+
+          <a href="../vendors.html" data-i18n="findVendors"> Find Vendors </a>
+
+          <a href="../about.html" data-i18n="about"> About Us </a>
+
+          <a href="../contact.html" data-i18n="contact"> Contact </a>
+
+          <!-- MOBILE AUTHENTICATION -->
+
+          <div class="mobile-auth">
+            <a
+              href="../../authentication/login.html"
+              class="login-link"
+              data-i18n="login"
+            >
+              Login
+            </a>
+
+            <a
+              href="../become-vendor.html"
+              class="btn btn-primary"
+              data-i18n="becomeVendor"
+            >
+              Become a Vendor
+            </a>
+
+            <button
+              class="language-toggle mobile-language-toggle"
+              id="mobileLanguageToggle"
+              type="button"
+              aria-label="Change website language"
+            >
+              தமிழ்
+            </button>
+          </div>
+        </nav>
+
+        <!-- DESKTOP NAVIGATION ACTIONS -->
+
+        <div class="nav-actions">
+          <a
+            href="../../authentication/login.html"
+            class="login-link desktop-login"
+            data-i18n="login"
+          >
+            Login
+          </a>
+
+          <a
+            href="../become-vendor.html"
+            class="btn btn-primary desktop-vendor"
+            data-i18n="becomeVendor"
+          >
+            Become a Vendor
+          </a>
+
+          <!-- LANGUAGE SWITCH -->
+
+          <button
+            class="language-toggle"
+            id="languageToggle"
+            type="button"
+            aria-label="Change website language"
+          >
+            தமிழ்
+          </button>
+
+          <!-- MOBILE MENU -->
+
+          <button
+            class="menu-toggle"
+            id="menuToggle"
+            type="button"
+            aria-label="Open navigation"
+            aria-expanded="false"
+          >
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- =====================================
+         MAIN CONTENT
+    ====================================== -->
+
+    <main class="manage-portfolio-page">
+      <!-- BREADCRUMB & BACK LINK -->
+      <section class="breadcrumb-bar">
+        <div class="container breadcrumb-container">
+          <a href="vendor-details.html?vendor=kaveri-frames" class="back-link">
+            <span>←</span>
+            <span data-i18n="backToVendorProfile">Back to Vendor Profile</span>
+          </a>
+
+          <nav aria-label="Breadcrumb" class="breadcrumb-trail">
+            <a href="../../../index.html" data-i18n="home">Home</a>
+            <span>/</span>
+            <span data-i18n="vendorWorkspaceLabel">Vendor Workspace</span>
+            <span>/</span>
+            <span data-i18n="managePortfolioTitle">Manage Portfolio</span>
+          </nav>
+        </div>
+      </section>
+
+      <!-- =====================================
+           HEADER & PORTFOLIO STATS
+      ====================================== -->
+
+      <section class="section portfolio-header-section">
+        <div class="container">
+          <div class="portfolio-header-card">
+            <div class="portfolio-header-top">
+              <div>
+                <span class="section-label" data-i18n="portfolioGalleryLabel">
+                  VISUAL SHOWCASE &amp; MEDIA
+                </span>
+                <h1 data-i18n="managePortfolioHeading">
+                  Manage Your Portfolio
+                </h1>
+                <p id="portfolioWorkspaceSubtitle">
+                  Kaveri Frames &amp; Stories · Coimbatore, Tamil Nadu — Upload
+                  celebration photos, showcase event videos, and highlight your
+                  best work.
+                </p>
+              </div>
+
+              <div class="portfolio-header-actions">
+                <button
+                  type="button"
+                  class="btn btn-primary"
+                  id="openUploadMediaBtn"
+                  data-i18n="uploadMediaBtn"
+                >
+                  + Upload Photo / Video
+                </button>
+                <button
+                  type="button"
+                  class="btn btn-outline"
+                  id="resetPortfolioBtn"
+                  data-i18n="resetSamplesBtn"
+                >
+                  Reset Samples
+                </button>
+              </div>
+            </div>
+
+            <div class="portfolio-metrics-row">
+              <div class="metric-tile">
+                <strong id="totalMediaCount">6</strong>
+                <span data-i18n="totalMediaLabel">Total Media Items</span>
+              </div>
+              <div class="metric-tile">
+                <strong id="photoMediaCount">4</strong>
+                <span data-i18n="photosCountLabel">Photos</span>
+              </div>
+              <div class="metric-tile">
+                <strong id="videoMediaCount">2</strong>
+                <span data-i18n="videosCountLabel">Videos</span>
+              </div>
+              <div class="metric-tile">
+                <strong id="featuredMediaCount">3</strong>
+                <span data-i18n="featuredHighlightsLabel">
+                  Featured Highlights
+                </span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- =====================================
+           UPLOAD / ADD MEDIA PANEL
+      ====================================== -->
+
+      <section
+        class="section media-upload-section"
+        id="mediaUploadSection"
+        hidden
+      >
+        <div class="container">
+          <form class="media-editor-card" id="mediaUploadForm" novalidate>
+            <div class="editor-header">
+              <div>
+                <span class="section-label" data-i18n="mediaUploaderLabel">
+                  MEDIA UPLOADER
+                </span>
+                <h2 id="mediaFormTitle">Add Photo or Video to Portfolio</h2>
+              </div>
+              <button
+                type="button"
+                class="close-editor-btn"
+                id="closeMediaFormBtn"
+                aria-label="Close upload form"
+              >
+                ✕
+              </button>
+            </div>
+
+            <input type="hidden" id="editingMediaId" />
+
+            <!-- Drag & Drop / File Picker -->
+            <div class="upload-dropzone" id="uploadDropzone">
+              <input
+                type="file"
+                id="mediaFileInput"
+                accept="image/*,video/*"
+                hidden
+              />
+              <div class="dropzone-content">
+                <strong data-i18n="dropzoneHeading">
+                  Select a photo or video file from your device
+                </strong>
+                <p data-i18n="dropzoneSub">
+                  Supports JPG, PNG, WEBP, or MP4/WEBM clips — or paste a hosted
+                  image/video link below.
+                </p>
+                <button
+                  type="button"
+                  class="btn btn-outline"
+                  id="chooseFileTriggerBtn"
+                >
+                  Choose File
+                </button>
+                <span class="selected-file-name" id="selectedFileName"></span>
+              </div>
+            </div>
+
+            <div class="form-grid">
+              <div class="form-field">
+                <label for="mediaTitleInput" data-i18n="mediaTitleLabel">
+                  Title / Caption *
+                </label>
+                <input
+                  type="text"
+                  id="mediaTitleInput"
+                  placeholder="e.g., Muhurtham Floral Mandapam & Couple Portrait"
+                  required
+                />
+              </div>
+
+              <div class="form-field">
+                <label for="mediaTypeSelect" data-i18n="mediaTypeLabel">
+                  Media Type *
+                </label>
+                <select id="mediaTypeSelect">
+                  <option value="photo">Photo</option>
+                  <option value="video">Video</option>
+                </select>
+              </div>
+
+              <div class="form-field">
+                <label for="mediaEventTagSelect" data-i18n="eventTagLabel">
+                  Celebration Category
+                </label>
+                <select id="mediaEventTagSelect">
+                  <option value="Weddings">Weddings</option>
+                  <option value="Engagements">Engagements</option>
+                  <option value="Receptions">Receptions</option>
+                  <option value="Birthdays">Birthdays</option>
+                  <option value="Baby Showers">Baby Showers</option>
+                  <option value="Housewarmings">Housewarmings</option>
+                </select>
+              </div>
+
+              <div class="form-field">
+                <label for="mediaLocationInput" data-i18n="mediaLocationLabel">
+                  City / Venue Tag
+                </label>
+                <input
+                  type="text"
+                  id="mediaLocationInput"
+                  placeholder="e.g., Coimbatore"
+                />
+              </div>
+
+              <div class="form-field form-field-full">
+                <label for="mediaUrlInput" data-i18n="mediaUrlLabel">
+                  Image or Video URL (optional if file selected above)
+                </label>
+                <input
+                  type="url"
+                  id="mediaUrlInput"
+                  placeholder="https://images.unsplash.com/... or video link"
+                />
+              </div>
+
+              <div class="form-field form-field-full">
+                <label class="checkbox-row">
+                  <input type="checkbox" id="mediaFeaturedCheckbox" />
+                  <span data-i18n="markAsFeaturedLabel">
+                    Feature this item at the top of my public vendor profile
+                  </span>
+                </label>
+              </div>
+            </div>
+
+            <p class="form-error-msg" id="mediaFormError" role="alert"></p>
+
+            <div class="editor-footer-actions">
+              <button
+                type="submit"
+                class="btn btn-primary"
+                id="saveMediaBtn"
+                data-i18n="saveMediaBtn"
+              >
+                Save to Portfolio
+              </button>
+              <button
+                type="button"
+                class="btn btn-outline"
+                id="cancelMediaEditBtn"
+                data-i18n="cancelBtn"
+              >
+                Cancel
+              </button>
+            </div>
+          </form>
+        </div>
+      </section>
+
+      <!-- =====================================
+           FILTER BAR & MEDIA GALLERY GRID
+      ====================================== -->
+
+      <section class="section portfolio-gallery-section">
+        <div class="container">
+          <div class="portfolio-toolbar">
+            <div class="toolbar-tabs" id="mediaFilterTabs" role="tablist">
+              <button
+                type="button"
+                class="toolbar-tab active"
+                data-filter="all"
+                role="tab"
+              >
+                All Media
+              </button>
+              <button
+                type="button"
+                class="toolbar-tab"
+                data-filter="photo"
+                role="tab"
+              >
+                Photos
+              </button>
+              <button
+                type="button"
+                class="toolbar-tab"
+                data-filter="video"
+                role="tab"
+              >
+                Videos
+              </button>
+              <button
+                type="button"
+                class="toolbar-tab"
+                data-filter="featured"
+                role="tab"
+              >
+                Featured
+              </button>
+            </div>
+
+            <div class="toolbar-controls">
+              <select
+                id="portfolioEventFilter"
+                aria-label="Filter by celebration type"
+              >
+                <option value="all">All Celebrations</option>
+                <option value="Weddings">Weddings</option>
+                <option value="Engagements">Engagements</option>
+                <option value="Receptions">Receptions</option>
+                <option value="Birthdays">Birthdays</option>
+                <option value="Baby Showers">Baby Showers</option>
+                <option value="Housewarmings">Housewarmings</option>
+              </select>
+
+              <input
+                type="search"
+                id="portfolioSearchInput"
+                placeholder="Search title or city..."
+                aria-label="Search portfolio media"
+              />
+            </div>
+          </div>
+
+          <div class="portfolio-media-grid" id="portfolioMediaGrid">
+            <!-- Populated dynamically by manage-portfolio.js -->
+          </div>
+
+          <div class="empty-portfolio-state" id="emptyPortfolioState" hidden>
+            <h3>No portfolio items match your current filter</h3>
+            <p>
+              Reset your filters or click "+ Upload Photo / Video" to add new
+              media.
+            </p>
+            <button
+              type="button"
+              class="btn btn-outline"
+              id="resetPortfolioFiltersBtn"
+            >
+              Show All Media
+            </button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- =====================================
+         LIGHTBOX PREVIEW MODAL
+    ====================================== -->
+
+    <div
+      class="media-lightbox"
+      id="mediaLightbox"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="lightboxTitle"
+      hidden
+    >
+      <div class="lightbox-dialog">
+        <button
+          type="button"
+          class="lightbox-close-btn"
+          id="closeLightboxBtn"
+          aria-label="Close preview"
+        >
+          ✕
+        </button>
+        <div class="lightbox-stage" id="lightboxStage"></div>
+        <div class="lightbox-caption">
+          <h3 id="lightboxTitle"></h3>
+          <p id="lightboxMeta"></p>
+        </div>
+      </div>
+    </div>
+
+    <!-- =====================================
+         FOOTER
+    ====================================== -->
+
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-grid">
+          <!-- FOOTER BRAND -->
+
+          <div class="footer-brand">
+            <img
+              src="../../../assets/images/logo/YAAVUM_logo.jpeg"
+              alt="YAAVUM Logo"
+            />
+
+            <p data-i18n="footerDescription">
+              Every Celebration Finds Its Experts. Connecting customers with
+              independent event professionals across Tamil Nadu.
+            </p>
+          </div>
+
+          <!-- EXPLORE LINKS -->
+
+          <div class="footer-column">
+            <h3 data-i18n="footerExplore">Explore</h3>
+
+            <a href="../events.html" data-i18n="exploreEvents"> Events </a>
+
+            <a href="../services.html" data-i18n="services"> Services </a>
+
+            <a href="../vendors.html" data-i18n="findVendors"> Find Vendors </a>
+
+            <a href="../how-it-works.html" data-i18n="exploreHow">
+              How It Works
+            </a>
+          </div>
+
+          <!-- COMPANY LINKS -->
+
+          <div class="footer-column">
+            <h3 data-i18n="footerCompany">Company</h3>
+
+            <a href="../about.html" data-i18n="about"> About Us </a>
+
+            <a href="../contact.html" data-i18n="contact"> Contact Us </a>
+
+            <a href="../faq.html" data-i18n="helpFaq"> Help &amp; FAQ </a>
+
+            <a href="../become-vendor.html" data-i18n="becomeVendor">
+              Become a Vendor
+            </a>
+          </div>
+
+          <!-- LEGAL LINKS -->
+
+          <div class="footer-column">
+            <h3 data-i18n="footerLegal">Legal</h3>
+
+            <a href="../../legal/privacy.html" data-i18n="privacy">
+              Privacy Policy
+            </a>
+
+            <a href="../../legal/terms.html" data-i18n="terms">
+              Terms &amp; Conditions
+            </a>
+
+            <a href="../../legal/vendor-guidelines.html" data-i18n="guidelines">
+              Vendor Guidelines
+            </a>
+          </div>
+        </div>
+
+        <!-- FOOTER BOTTOM -->
+
+        <div class="footer-bottom">
+          <p>
+            ©
+
+            <span id="currentYear"></span>
+
+            YAAVUM.
+
+            <span data-i18n="allRights"> All rights reserved. </span>
+          </p>
+
+          <p data-i18n="footerTagline">Every Celebration Finds Its Experts.</p>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,593 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Manage Services | YAAVUM</title>
+
+    <meta
+      name="description"
+      content="Add, edit, toggle availability, and manage celebration services and pricing packages on YAAVUM."
+    />
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&family=Noto+Sans+Tamil:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="../../css/public/home.css" />
+    <link rel="stylesheet" href="../../css/vendor/manage-services.css" />
+
+    <!-- Scripts -->
+    <script src="../../js/public/home.js" defer></script>
+    <script src="../../js/vendor/manage-services.js" defer></script>
+  </head>
+
+  <body>
+    <!-- =====================================
+         ANNOUNCEMENT BAR
+    ====================================== -->
+
+    <div class="announcement-bar">
+      <p>
+        <span data-i18n="announcement">
+          Discover trusted professionals for every celebration across Tamil
+          Nadu.
+        </span>
+
+        <a href="../how-it-works.html" data-i18n="exploreHow">
+          Explore how it works
+        </a>
+      </p>
+    </div>
+
+    <!-- =====================================
+         NAVIGATION BAR
+    ====================================== -->
+
+    <header class="navbar">
+      <div class="nav-container">
+        <!-- LOGO -->
+
+        <a href="../../../index.html" class="brand">
+          <img
+            src="../../../assets/images/logo/YAAVUM_logo.jpeg"
+            alt="YAAVUM Logo"
+          />
+        </a>
+
+        <!-- NAVIGATION LINKS -->
+
+        <nav class="nav-links" id="navLinks">
+          <a href="../../../index.html" data-i18n="home"> Home </a>
+
+          <a href="../events.html" data-i18n="exploreEvents">
+            Explore Events
+          </a>
+
+          <a href="../services.html" data-i18n="services"> Services </a>
+
+          <a href="../vendors.html" data-i18n="findVendors"> Find Vendors </a>
+
+          <a href="../about.html" data-i18n="about"> About Us </a>
+
+          <a href="../contact.html" data-i18n="contact"> Contact </a>
+
+          <!-- MOBILE AUTHENTICATION -->
+
+          <div class="mobile-auth">
+            <a
+              href="../../authentication/login.html"
+              class="login-link"
+              data-i18n="login"
+            >
+              Login
+            </a>
+
+            <a
+              href="../become-vendor.html"
+              class="btn btn-primary"
+              data-i18n="becomeVendor"
+            >
+              Become a Vendor
+            </a>
+
+            <button
+              class="language-toggle mobile-language-toggle"
+              id="mobileLanguageToggle"
+              type="button"
+              aria-label="Change website language"
+            >
+              தமிழ்
+            </button>
+          </div>
+        </nav>
+
+        <!-- DESKTOP NAVIGATION ACTIONS -->
+
+        <div class="nav-actions">
+          <a
+            href="../../authentication/login.html"
+            class="login-link desktop-login"
+            data-i18n="login"
+          >
+            Login
+          </a>
+
+          <a
+            href="../become-vendor.html"
+            class="btn btn-primary desktop-vendor"
+            data-i18n="becomeVendor"
+          >
+            Become a Vendor
+          </a>
+
+          <!-- LANGUAGE SWITCH -->
+
+          <button
+            class="language-toggle"
+            id="languageToggle"
+            type="button"
+            aria-label="Change website language"
+          >
+            தமிழ்
+          </button>
+
+          <!-- MOBILE MENU -->
+
+          <button
+            class="menu-toggle"
+            id="menuToggle"
+            type="button"
+            aria-label="Open navigation"
+            aria-expanded="false"
+          >
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- =====================================
+         MAIN CONTENT
+    ====================================== -->
+
+    <main class="manage-services-page">
+      <!-- BREADCRUMB & BACK LINK -->
+      <section class="breadcrumb-bar">
+        <div class="container breadcrumb-container">
+          <a href="vendor-details.html?vendor=kaveri-frames" class="back-link">
+            <span>←</span>
+            <span data-i18n="backToVendorProfile">Back to Vendor Profile</span>
+          </a>
+
+          <nav aria-label="Breadcrumb" class="breadcrumb-trail">
+            <a href="../../../index.html" data-i18n="home">Home</a>
+            <span>/</span>
+            <span data-i18n="vendorWorkspaceLabel">Vendor Workspace</span>
+            <span>/</span>
+            <span data-i18n="manageServicesTitle">Manage Services</span>
+          </nav>
+        </div>
+      </section>
+
+      <!-- =====================================
+           HEADER & SUMMARY METRICS
+      ====================================== -->
+
+      <section class="section manage-header-section">
+        <div class="container">
+          <div class="manage-header-card">
+            <div class="manage-header-top">
+              <div>
+                <span class="section-label" data-i18n="vendorCatalogLabel">
+                  SERVICE CATALOG &amp; PRICING
+                </span>
+                <h1 data-i18n="manageServicesHeading">Manage Your Services</h1>
+                <p id="vendorWorkspaceSubtitle">
+                  Kaveri Frames &amp; Stories · Coimbatore, Tamil Nadu — Add new
+                  packages, update pricing, or pause listings anytime.
+                </p>
+              </div>
+
+              <div class="manage-header-actions">
+                <button
+                  type="button"
+                  class="btn btn-primary"
+                  id="openAddServiceBtn"
+                  data-i18n="addNewServiceBtn"
+                >
+                  + Add New Service
+                </button>
+                <button
+                  type="button"
+                  class="btn btn-outline"
+                  id="resetDefaultServicesBtn"
+                  data-i18n="resetDefaultsBtn"
+                >
+                  Reset Samples
+                </button>
+              </div>
+            </div>
+
+            <div class="catalog-metrics-row">
+              <div class="metric-tile">
+                <strong id="totalServicesCount">4</strong>
+                <span data-i18n="totalPackagesLabel">Total Packages</span>
+              </div>
+              <div class="metric-tile">
+                <strong id="activeServicesCount">3</strong>
+                <span data-i18n="activeListingsLabel">Active Listings</span>
+              </div>
+              <div class="metric-tile">
+                <strong id="pausedServicesCount">1</strong>
+                <span data-i18n="pausedListingsLabel">Paused</span>
+              </div>
+              <div class="metric-tile">
+                <strong id="startingPriceDisplay">₹12,000</strong>
+                <span data-i18n="lowestStartingPriceLabel">
+                  Lowest Starting Price
+                </span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- =====================================
+           ADD / EDIT SERVICE FORM PANEL
+      ====================================== -->
+
+      <section
+        class="section service-form-section"
+        id="serviceFormSection"
+        hidden
+      >
+        <div class="container">
+          <form class="service-editor-card" id="serviceEditorForm" novalidate>
+            <div class="editor-header">
+              <div>
+                <span class="section-label" data-i18n="packageEditorLabel">
+                  PACKAGE EDITOR
+                </span>
+                <h2 id="serviceFormTitle">Add New Service Package</h2>
+              </div>
+              <button
+                type="button"
+                class="close-editor-btn"
+                id="closeServiceFormBtn"
+                aria-label="Close service form"
+              >
+                ✕
+              </button>
+            </div>
+
+            <input type="hidden" id="editingServiceId" />
+
+            <div class="form-grid">
+              <div class="form-field">
+                <label for="serviceNameInput" data-i18n="serviceNameLabel">
+                  Service / Package Name *
+                </label>
+                <input
+                  type="text"
+                  id="serviceNameInput"
+                  placeholder="e.g., Candid & Traditional Wedding Coverage"
+                  required
+                />
+              </div>
+
+              <div class="form-field">
+                <label
+                  for="serviceCategorySelect"
+                  data-i18n="categorySelectLabel"
+                >
+                  Service Category *
+                </label>
+                <select id="serviceCategorySelect" required>
+                  <option value="Photography & Videography">
+                    Photography &amp; Videography
+                  </option>
+                  <option value="Catering & Banquet Feasts">
+                    Catering &amp; Banquet Feasts
+                  </option>
+                  <option value="Stage & Floral Decoration">
+                    Stage &amp; Floral Decoration
+                  </option>
+                  <option value="Venues & Kalyana Mandapams">
+                    Venues &amp; Kalyana Mandapams
+                  </option>
+                  <option value="Bridal Makeup & Styling">
+                    Bridal Makeup &amp; Styling
+                  </option>
+                  <option value="Nadaswaram, Live Music & DJ">
+                    Nadaswaram, Live Music &amp; DJ
+                  </option>
+                  <option value="Mehendi & Henna Artists">
+                    Mehendi &amp; Henna Artists
+                  </option>
+                  <option value="Invitations & Return Gifts">
+                    Invitations &amp; Return Gifts
+                  </option>
+                  <option value="Custom Cakes & Sweet Stalls">
+                    Custom Cakes &amp; Sweet Stalls
+                  </option>
+                  <option value="Event Lighting, Audio & LED Walls">
+                    Event Lighting, Audio &amp; LED Walls
+                  </option>
+                </select>
+              </div>
+
+              <div class="form-field">
+                <label
+                  for="servicePriceInput"
+                  data-i18n="startingPriceInputLabel"
+                >
+                  Starting Price (₹) *
+                </label>
+                <input
+                  type="number"
+                  id="servicePriceInput"
+                  min="500"
+                  step="100"
+                  placeholder="25000"
+                  required
+                />
+              </div>
+
+              <div class="form-field">
+                <label for="serviceBillingUnit" data-i18n="billingUnitLabel">
+                  Pricing Unit
+                </label>
+                <select id="serviceBillingUnit">
+                  <option value="onwards">onwards</option>
+                  <option value="per day">per day</option>
+                  <option value="per session">per session</option>
+                  <option value="per plate">per plate</option>
+                  <option value="per look">per look</option>
+                </select>
+              </div>
+
+              <div class="form-field">
+                <label
+                  for="serviceDurationInput"
+                  data-i18n="durationInputLabel"
+                >
+                  Typical Duration / Turnaround
+                </label>
+                <input
+                  type="text"
+                  id="serviceDurationInput"
+                  placeholder="e.g., Full Day · 3 Weeks Album Delivery"
+                />
+              </div>
+
+              <div class="form-field">
+                <label for="serviceStatusSelect" data-i18n="listingStatusLabel">
+                  Listing Status
+                </label>
+                <select id="serviceStatusSelect">
+                  <option value="Active">Active (Visible to Customers)</option>
+                  <option value="Paused">Paused (Hidden from Booking)</option>
+                </select>
+              </div>
+
+              <div class="form-field form-field-full">
+                <label
+                  for="serviceDeliverablesInput"
+                  data-i18n="deliverablesInputLabel"
+                >
+                  Included Deliverables (comma-separated)
+                </label>
+                <input
+                  type="text"
+                  id="serviceDeliverablesInput"
+                  placeholder="e.g., 450+ Edited Photos, 4K Highlight Film, Cloud Gallery"
+                />
+              </div>
+
+              <div class="form-field form-field-full">
+                <label
+                  for="serviceDescriptionInput"
+                  data-i18n="descriptionInputLabel"
+                >
+                  Service Description &amp; Terms *
+                </label>
+                <textarea
+                  id="serviceDescriptionInput"
+                  rows="3"
+                  placeholder="Describe what customers get, crew size, travel policy, or customization options..."
+                  required
+                ></textarea>
+              </div>
+            </div>
+
+            <p class="form-error-msg" id="serviceFormError" role="alert"></p>
+
+            <div class="editor-footer-actions">
+              <button
+                type="submit"
+                class="btn btn-primary"
+                id="saveServiceBtn"
+                data-i18n="saveServiceBtn"
+              >
+                Save Service Package
+              </button>
+              <button
+                type="button"
+                class="btn btn-outline"
+                id="cancelServiceEditBtn"
+                data-i18n="cancelBtn"
+              >
+                Cancel
+              </button>
+            </div>
+          </form>
+        </div>
+      </section>
+
+      <!-- =====================================
+           FILTER BAR & SERVICE PACKAGES LIST
+      ====================================== -->
+
+      <section class="section services-list-section">
+        <div class="container">
+          <div class="services-toolbar">
+            <div class="toolbar-tabs" id="serviceStatusTabs" role="tablist">
+              <button
+                type="button"
+                class="toolbar-tab active"
+                data-status="all"
+                role="tab"
+              >
+                All Packages
+              </button>
+              <button
+                type="button"
+                class="toolbar-tab"
+                data-status="Active"
+                role="tab"
+              >
+                Active
+              </button>
+              <button
+                type="button"
+                class="toolbar-tab"
+                data-status="Paused"
+                role="tab"
+              >
+                Paused
+              </button>
+            </div>
+
+            <div class="toolbar-search">
+              <input
+                type="search"
+                id="manageServiceSearch"
+                placeholder="Search by package name, category, or deliverable..."
+                aria-label="Search services"
+              />
+            </div>
+          </div>
+
+          <div class="vendor-services-grid" id="vendorServicesGrid">
+            <!-- Populated dynamically by manage-services.js -->
+          </div>
+
+          <div class="empty-catalog-state" id="emptyCatalogState" hidden>
+            <h3>No service packages match your filter</h3>
+            <p>
+              Try clearing your search or click "+ Add New Service" to create a
+              package.
+            </p>
+            <button
+              type="button"
+              class="btn btn-outline"
+              id="clearCatalogFilterBtn"
+            >
+              Reset Filters
+            </button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- =====================================
+         FOOTER
+    ====================================== -->
+
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-grid">
+          <!-- FOOTER BRAND -->
+
+          <div class="footer-brand">
+            <img
+              src="../../../assets/images/logo/YAAVUM_logo.jpeg"
+              alt="YAAVUM Logo"
+            />
+
+            <p data-i18n="footerDescription">
+              Every Celebration Finds Its Experts. Connecting customers with
+              independent event professionals across Tamil Nadu.
+            </p>
+          </div>
+
+          <!-- EXPLORE LINKS -->
+
+          <div class="footer-column">
+            <h3 data-i18n="footerExplore">Explore</h3>
+
+            <a href="../events.html" data-i18n="exploreEvents"> Events </a>
+
+            <a href="../services.html" data-i18n="services"> Services </a>
+
+            <a href="../vendors.html" data-i18n="findVendors"> Find Vendors </a>
+
+            <a href="../how-it-works.html" data-i18n="exploreHow">
+              How It Works
+            </a>
+          </div>
+
+          <!-- COMPANY LINKS -->
+
+          <div class="footer-column">
+            <h3 data-i18n="footerCompany">Company</h3>
+
+            <a href="../about.html" data-i18n="about"> About Us </a>
+
+            <a href="../contact.html" data-i18n="contact"> Contact Us </a>
+
+            <a href="../faq.html" data-i18n="helpFaq"> Help &amp; FAQ </a>
+
+            <a href="../become-vendor.html" data-i18n="becomeVendor">
+              Become a Vendor
+            </a>
+          </div>
+
+          <!-- LEGAL LINKS -->
+
+          <div class="footer-column">
+            <h3 data-i18n="footerLegal">Legal</h3>
+
+            <a href="../../legal/privacy.html" data-i18n="privacy">
+              Privacy Policy
+            </a>
+
+            <a href="../../legal/terms.html" data-i18n="terms">
+              Terms &amp; Conditions
+            </a>
+
+            <a href="../../legal/vendor-guidelines.html" data-i18n="guidelines">
+              Vendor Guidelines
+            </a>
+          </div>
+        </div>
+
+        <!-- FOOTER BOTTOM -->
+
+        <div class="footer-bottom">
+          <p>
+            ©
+
+            <span id="currentYear"></span>
+
+            YAAVUM.
+
+            <span data-i18n="allRights"> All rights reserved. </span>
+          </p>
+
+          <p data-i18n="footerTagline">Every Celebration Finds Its Experts.</p>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

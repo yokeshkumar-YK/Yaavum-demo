@@ -1,0 +1,726 @@
+/* =========================================
+   YAAVUM CUSTOMER DASHBOARD
+   Dashboard styles only.
+   Header and footer styles come from home.css.
+========================================= */
+
+.customer-dashboard {
+    width: 100%;
+    min-height: 500px;
+    background: #ffffff;
+    color: #302b35;
+    font-family: "DM Sans", sans-serif;
+}
+
+.customer-dashboard *,
+.customer-dashboard *::before,
+.customer-dashboard *::after {
+    box-sizing: border-box;
+}
+
+.customer-dashboard a {
+    text-decoration: none;
+}
+
+/* =========================================
+   WELCOME SECTION
+========================================= */
+
+.customer-welcome {
+    width: 100%;
+    padding: 48px 0;
+    background: #f8f5fb;
+    border-bottom: 1px solid #eee8f3;
+}
+
+.customer-welcome-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+}
+
+.customer-eyebrow,
+.customer-section-label {
+    display: block;
+    margin-bottom: 9px;
+    color: #8b65a8;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+}
+
+.customer-welcome-text h1 {
+    margin: 0 0 12px;
+    color: #33263d;
+    font-family: "Playfair Display", serif;
+    font-size: clamp(28px, 4vw, 40px);
+    line-height: 1.2;
+}
+
+.customer-welcome-text h1 span {
+    color: #9569ad;
+}
+
+.customer-welcome-text p {
+    max-width: 620px;
+    margin: 0;
+    color: #766e7c;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.customer-date-card {
+    min-width: 175px;
+    padding: 17px 20px;
+    border: 1px solid #e9e0ef;
+    border-radius: 9px;
+    background: #ffffff;
+    box-shadow: 0 4px 16px rgba(50, 30, 65, 0.05);
+}
+
+.customer-date-card span,
+.customer-date-card strong {
+    display: block;
+}
+
+.customer-date-card span {
+    margin-bottom: 7px;
+    color: #817889;
+    font-size: 12px;
+}
+
+.customer-date-card strong {
+    color: #493653;
+    font-size: 14px;
+}
+
+/* =========================================
+   DASHBOARD MAIN SECTION
+========================================= */
+
+.customer-dashboard-section {
+    padding: 45px 0 65px;
+    background: #ffffff;
+}
+
+.customer-page-heading {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 20px;
+    margin-bottom: 32px;
+}
+
+.customer-page-heading h2 {
+    margin: 0 0 8px;
+    color: #33263d;
+    font-family: "Playfair Display", serif;
+    font-size: 29px;
+}
+
+.customer-page-heading p {
+    margin: 0;
+    color: #817889;
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+.customer-action-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    padding: 12px 18px;
+    border: 1px solid #9569ad;
+    border-radius: 5px;
+    background: #9569ad;
+    color: #ffffff;
+    font-size: 13px;
+    font-weight: 700;
+    white-space: nowrap;
+    transition: background 0.2s ease, border-color 0.2s ease;
+}
+
+.customer-action-button:hover {
+    border-color: #704982;
+    background: #704982;
+    color: #ffffff;
+}
+
+/* =========================================
+   ACCOUNT OVERVIEW
+========================================= */
+
+.customer-overview {
+    margin-bottom: 32px;
+}
+
+.customer-block-title {
+    margin: 0 0 16px;
+    color: #3b3042;
+    font-size: 18px;
+    font-weight: 700;
+}
+
+.customer-stats-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 17px;
+}
+
+.customer-stat-card {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    min-width: 0;
+    min-height: 120px;
+    padding: 19px 17px;
+    border: 1px solid #eee8f2;
+    border-radius: 8px;
+    background: #ffffff;
+    box-shadow: 0 4px 16px rgba(50, 30, 65, 0.045);
+}
+
+.customer-stat-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 43px;
+    height: 43px;
+    flex-shrink: 0;
+    border-radius: 8px;
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.bookings-icon {
+    background: #f1eafa;
+    color: #875ca5;
+}
+
+.pending-icon {
+    background: #fff2e3;
+    color: #c88742;
+}
+
+.confirmed-icon {
+    background: #eaf5ec;
+    color: #4e9563;
+}
+
+.saved-icon {
+    background: #fbeaf0;
+    color: #c66c8d;
+}
+
+.customer-stat-card span,
+.customer-stat-card strong,
+.customer-stat-card small {
+    display: block;
+}
+
+.customer-stat-card span {
+    margin-bottom: 5px;
+    color: #7d7483;
+    font-size: 11px;
+    line-height: 1.4;
+}
+
+.customer-stat-card strong {
+    margin-bottom: 4px;
+    color: #382d40;
+    font-size: 25px;
+    font-weight: 800;
+}
+
+.customer-stat-card small {
+    color: #a098a5;
+    font-size: 10px;
+    line-height: 1.4;
+}
+
+/* =========================================
+   DASHBOARD PANELS GRID
+========================================= */
+
+.customer-content-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1.5fr) minmax(270px, 0.9fr);
+    align-items: start;
+    gap: 21px;
+}
+
+.customer-panel {
+    min-width: 0;
+    padding: 23px;
+    border: 1px solid #eee8f2;
+    border-radius: 8px;
+    background: #ffffff;
+    box-shadow: 0 4px 16px rgba(50, 30, 65, 0.045);
+}
+
+.customer-panel-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.customer-panel-heading .customer-section-label {
+    margin-bottom: 5px;
+    font-size: 10px;
+}
+
+.customer-panel-heading h3 {
+    margin: 0;
+    color: #382d40;
+    font-size: 18px;
+    font-weight: 700;
+}
+
+.customer-view-link {
+    color: #8b65a8;
+    font-size: 12px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.customer-view-link:hover {
+    color: #654174;
+}
+
+/* =========================================
+   RECENT BOOKINGS
+========================================= */
+
+.customer-booking-list {
+    display: flex;
+    flex-direction: column;
+}
+
+.customer-booking-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 16px 0;
+    border-bottom: 1px solid #f0ebf2;
+}
+
+.customer-booking-item:first-child {
+    padding-top: 0;
+}
+
+.customer-booking-item:last-child {
+    border-bottom: 0;
+}
+
+.customer-booking-symbol {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 42px;
+    height: 42px;
+    flex-shrink: 0;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 800;
+}
+
+.wedding-symbol {
+    background: #f1eafa;
+    color: #875ca5;
+}
+
+.catering-symbol {
+    background: #fff2e3;
+    color: #c88742;
+}
+
+.decoration-symbol {
+    background: #eaf5ec;
+    color: #4e9563;
+}
+
+.customer-booking-info {
+    min-width: 0;
+    flex: 1;
+}
+
+.customer-booking-info h4 {
+    overflow: hidden;
+    margin: 0 0 4px;
+    color: #3d3245;
+    font-size: 13px;
+    font-weight: 700;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.customer-booking-info p {
+    margin: 0 0 4px;
+    color: #817889;
+    font-size: 11px;
+}
+
+.customer-booking-info small {
+    color: #a098a5;
+    font-size: 10px;
+}
+
+.customer-status {
+    display: inline-block;
+    padding: 6px 9px;
+    border-radius: 20px;
+    font-size: 10px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.customer-status.confirmed {
+    background: #eaf5ec;
+    color: #47845a;
+}
+
+.customer-status.pending {
+    background: #fff2e3;
+    color: #b67c35;
+}
+
+.customer-status.cancelled {
+    background: #faeaea;
+    color: #b34e4e;
+}
+
+.customer-full-link {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    margin-top: 16px;
+    padding: 11px;
+    border: 1px solid #e9deef;
+    border-radius: 5px;
+    color: #875ca5;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.customer-full-link:hover {
+    background: #f8f5fb;
+}
+
+/* =========================================
+   CUSTOMER PROFILE
+========================================= */
+
+.customer-profile-content {
+    text-align: center;
+}
+
+.customer-profile-avatar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 68px;
+    height: 68px;
+    margin: 0 auto 12px;
+    border-radius: 50%;
+    background: #9569ad;
+    color: #ffffff;
+    font-size: 23px;
+    font-weight: 800;
+}
+
+.customer-profile-content h4 {
+    margin: 0 0 5px;
+    color: #382d40;
+    font-size: 16px;
+}
+
+.customer-profile-role {
+    margin: 0 0 18px;
+    color: #8d8493;
+    font-size: 11px;
+}
+
+.customer-profile-detail {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 11px 0;
+    border-top: 1px solid #f0ebf2;
+    text-align: left;
+}
+
+.customer-profile-detail>span {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 28px;
+    height: 28px;
+    flex-shrink: 0;
+    border-radius: 6px;
+    background: #f5eff8;
+    color: #875ca5;
+    font-size: 14px;
+}
+
+.customer-profile-detail p {
+    overflow-wrap: anywhere;
+    margin: 0;
+    color: #655b6c;
+    font-size: 11px;
+}
+
+.customer-profile-button {
+    display: block;
+    margin-top: 16px;
+    padding: 11px;
+    border-radius: 5px;
+    background: #f5eff8;
+    color: #875ca5;
+    font-size: 12px;
+    font-weight: 700;
+    text-align: center;
+}
+
+.customer-profile-button:hover {
+    background: #eee4f4;
+}
+
+/* =========================================
+   RECENT ACTIVITIES
+========================================= */
+
+.customer-activity-list {
+    display: flex;
+    flex-direction: column;
+}
+
+.customer-activity-item {
+    display: flex;
+    gap: 12px;
+    padding: 13px 0;
+    border-bottom: 1px solid #f0ebf2;
+}
+
+.customer-activity-item:first-child {
+    padding-top: 0;
+}
+
+.customer-activity-item:last-child {
+    border-bottom: 0;
+}
+
+.customer-activity-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 34px;
+    height: 34px;
+    flex-shrink: 0;
+    border-radius: 50%;
+    font-weight: 800;
+}
+
+.activity-success {
+    background: #eaf5ec;
+    color: #47845a;
+}
+
+.activity-favourite {
+    background: #fbeaf0;
+    color: #c66c8d;
+}
+
+.activity-enquiry {
+    background: #f1eafa;
+    color: #875ca5;
+}
+
+.customer-activity-item h4 {
+    margin: 0 0 5px;
+    color: #3d3245;
+    font-size: 12px;
+}
+
+.customer-activity-item p {
+    margin: 0 0 5px;
+    color: #817889;
+    font-size: 11px;
+    line-height: 1.6;
+}
+
+.customer-activity-item small {
+    color: #a098a5;
+    font-size: 10px;
+}
+
+/* =========================================
+   QUICK ACCESS
+========================================= */
+
+.customer-quick-links {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 11px;
+}
+
+.customer-quick-links a {
+    display: grid;
+    grid-template-columns: 31px minmax(0, 1fr) 12px;
+    align-items: center;
+    gap: 8px;
+    min-height: 59px;
+    padding: 10px;
+    border: 1px solid #eee8f2;
+    border-radius: 6px;
+    color: #493c51;
+    font-size: 11px;
+    font-weight: 700;
+    transition: background 0.2s ease, border-color 0.2s ease;
+}
+
+.customer-quick-links a:hover {
+    border-color: #d9c8e4;
+    background: #faf7fc;
+}
+
+.quick-link-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 30px;
+    height: 30px;
+    border-radius: 6px;
+    background: #f1eafa;
+    color: #875ca5;
+    font-size: 16px;
+}
+
+.quick-link-arrow {
+    color: #875ca5;
+}
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 1050px) {
+    .customer-stats-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .customer-content-grid {
+        grid-template-columns: minmax(0, 1fr) minmax(250px, 0.85fr);
+    }
+}
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 768px) {
+    .customer-welcome {
+        padding: 35px 0;
+    }
+
+    .customer-welcome-inner {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .customer-date-card {
+        width: 100%;
+    }
+
+    .customer-dashboard-section {
+        padding: 35px 0 45px;
+    }
+
+    .customer-page-heading {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .customer-content-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .customer-booking-item {
+        flex-wrap: wrap;
+    }
+}
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 480px) {
+
+    .customer-dashboard-section>.container,
+    .customer-welcome>.container {
+        width: calc(100% - 30px);
+    }
+
+    .customer-page-heading h2 {
+        font-size: 25px;
+    }
+
+    .customer-stats-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 10px;
+    }
+
+    .customer-stat-card {
+        min-height: 105px;
+        padding: 12px 9px;
+        gap: 8px;
+    }
+
+    .customer-stat-icon {
+        width: 34px;
+        height: 34px;
+        font-size: 16px;
+    }
+
+    .customer-stat-card span {
+        font-size: 10px;
+    }
+
+    .customer-stat-card strong {
+        font-size: 21px;
+    }
+
+    .customer-stat-card small {
+        font-size: 9px;
+    }
+
+    .customer-panel {
+        padding: 17px;
+    }
+
+    .customer-booking-item {
+        gap: 9px;
+    }
+
+    .customer-booking-info h4 {
+        font-size: 12px;
+    }
+
+    .customer-status {
+        margin-left: 51px;
+    }
+
+    .customer-quick-links {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 350px) {
+    .customer-stats-grid {
+        grid-template-columns: 1fr;
+    }
+}

@@ -1,0 +1,266 @@
+/* =====================================
+   ENQUIRY PAGE
+===================================== */
+
+.enquiry-section {
+    background: #faf9f6;
+    padding: 75px 20px 90px;
+}
+
+.enquiry-container {
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+
+/* =====================================
+   ENQUIRY HEADING
+===================================== */
+
+.enquiry-heading {
+    text-align: center;
+    max-width: 700px;
+    margin: 0 auto 40px;
+}
+
+.enquiry-label {
+    display: inline-block;
+    color: #b58b4c;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.enquiry-heading h1 {
+    font-family: "Playfair Display", serif;
+    font-size: 44px;
+    color: #263b35;
+    margin-bottom: 15px;
+}
+
+.enquiry-heading h1 span {
+    color: #b58b4c;
+}
+
+.enquiry-heading p {
+    color: #777;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+
+/* =====================================
+   FORM CONTAINER
+===================================== */
+
+.enquiry-form-card {
+    background: #ffffff;
+    padding: 45px;
+    border-radius: 12px;
+    box-shadow: 0 8px 35px rgba(0, 0, 0, 0.06);
+    border: 1px solid #eee9df;
+}
+
+.enquiry-form-card h2 {
+    font-family: "Playfair Display", serif;
+    color: #263b35;
+    font-size: 23px;
+    margin-bottom: 25px;
+}
+
+
+/* =====================================
+   FORM GRID
+===================================== */
+
+.enquiry-form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 22px;
+}
+
+.enquiry-field {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 22px;
+}
+
+.enquiry-field label {
+    color: #263b35;
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 9px;
+}
+
+
+/* =====================================
+   INPUTS AND SELECT
+===================================== */
+
+.enquiry-field input,
+.enquiry-field select,
+.enquiry-field textarea {
+    width: 100%;
+    padding: 14px 15px;
+    border: 1px solid #dedbd3;
+    border-radius: 6px;
+    background: #fff;
+    color: #333;
+    font-family: "DM Sans", sans-serif;
+    font-size: 14px;
+    outline: none;
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+.enquiry-field input,
+.enquiry-field select {
+    min-height: 48px;
+}
+
+.enquiry-field textarea {
+    resize: vertical;
+    min-height: 120px;
+}
+
+.enquiry-field input:focus,
+.enquiry-field select:focus,
+.enquiry-field textarea:focus {
+    border-color: #b58b4c;
+    box-shadow: 0 0 0 3px rgba(181, 139, 76, 0.12);
+}
+
+.enquiry-field input::placeholder,
+.enquiry-field textarea::placeholder {
+    color: #aaa;
+}
+
+
+/* =====================================
+   FORM DIVIDER
+===================================== */
+
+.enquiry-divider {
+    height: 1px;
+    background: #eee9df;
+    margin: 15px 0 35px;
+}
+
+
+/* =====================================
+   ADDITIONAL REQUIREMENTS
+===================================== */
+
+.enquiry-message-field {
+    margin-top: 5px;
+}
+
+
+/* =====================================
+   SUBMIT BUTTON
+===================================== */
+
+.enquiry-submit-area {
+    margin-top: 15px;
+    text-align: center;
+}
+
+.enquiry-submit-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    padding: 15px 35px;
+    background: #263b35;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    font-family: "DM Sans", sans-serif;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.3s, transform 0.3s;
+}
+
+.enquiry-submit-btn:hover {
+    background: #b58b4c;
+    transform: translateY(-2px);
+}
+
+.enquiry-submit-btn span {
+    font-size: 20px;
+}
+
+.enquiry-submit-area p {
+    color: #888;
+    font-size: 12px;
+    margin-top: 15px;
+}
+
+
+/* =====================================
+   SUCCESS MESSAGE
+===================================== */
+
+.form-success {
+    display: none;
+    margin-top: 25px;
+    padding: 16px;
+    background: #edf7ee;
+    color: #28643b;
+    border: 1px solid #c9e6ce;
+    border-radius: 6px;
+    text-align: center;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+
+/* =====================================
+   RESPONSIVE DESIGN
+===================================== */
+
+@media (max-width: 768px) {
+
+    .enquiry-section {
+        padding: 50px 15px 65px;
+    }
+
+    .enquiry-heading h1 {
+        font-size: 34px;
+    }
+
+    .enquiry-form-card {
+        padding: 30px 22px;
+    }
+
+    .enquiry-form-grid {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .enquiry-heading h1 {
+        font-size: 29px;
+    }
+
+    .enquiry-heading p {
+        font-size: 14px;
+    }
+
+    .enquiry-form-card {
+        padding: 25px 17px;
+    }
+
+    .enquiry-form-card h2 {
+        font-size: 20px;
+    }
+
+    .enquiry-submit-btn {
+        width: 100%;
+    }
+
+}
