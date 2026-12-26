@@ -1,22 +1,48 @@
-/* =====================================
-   YAAVUM LOGIN PAGE JAVASCRIPT
-===================================== */
+/* =====================================================
+   YAAVUM AUTHENTICATION JAVASCRIPT
+   File: js/authentication/auth.js
+
+   Features:
+   01. Mobile Navigation
+   02. Footer Year
+   03. Password Visibility
+   04. Customer Login
+   05. Vendor Login
+   06. Customer Registration Validation
+   07. Forgot Password Validation
+   08. Language Toggle
+
+   Demo Credentials:
+   Email: yaavumtest@gmail.com
+   Password: yaavum@2026
+===================================================== */
 
 document.addEventListener("DOMContentLoaded", () => {
-  const menuToggle = document.getElementById("menuToggle");
-  const navLinks = document.getElementById("navLinks");
+  "use strict";
+
+  // =====================================================
+  // COMMON ELEMENTS
+  // =====================================================
+
   const currentYear = document.getElementById("currentYear");
 
-  // Footer year
   if (currentYear) {
     currentYear.textContent = new Date().getFullYear();
   }
 
-  // Mobile navigation
+  // =====================================================
+  // MOBILE NAVIGATION
+  // =====================================================
+
+  const menuToggle = document.getElementById("menuToggle");
+  const navLinks = document.getElementById("navLinks");
+
   if (menuToggle && navLinks) {
     menuToggle.addEventListener("click", () => {
       const isOpen = navLinks.classList.toggle("show");
+
       menuToggle.setAttribute("aria-expanded", String(isOpen));
+
       menuToggle.setAttribute(
         "aria-label",
         isOpen ? "Close navigation" : "Open navigation",
@@ -26,21 +52,49 @@ document.addEventListener("DOMContentLoaded", () => {
     navLinks.querySelectorAll("a").forEach((link) => {
       link.addEventListener("click", () => {
         navLinks.classList.remove("show");
+
         menuToggle.setAttribute("aria-expanded", "false");
+
         menuToggle.setAttribute("aria-label", "Open navigation");
       });
     });
   }
 
-  // Password visibility
+  // =====================================================
+  // PASSWORD SHOW / HIDE
+  // =====================================================
+
+  document.querySelectorAll("[data-toggle-password]").forEach((button) => {
+    button.addEventListener("click", () => {
+      const input = document.getElementById(button.dataset.togglePassword);
+
+      if (!input) return;
+
+      const showPassword = input.type === "password";
+
+      input.type = showPassword ? "text" : "password";
+
+      button.textContent = showPassword ? "Hide" : "Show";
+
+      button.setAttribute(
+        "aria-label",
+        showPassword ? "Hide password" : "Show password",
+      );
+    });
+  });
+
+  // Support login page password toggle
   const passwordInput = document.getElementById("password");
   const passwordToggle = document.getElementById("passwordToggle");
 
   if (passwordInput && passwordToggle) {
     passwordToggle.addEventListener("click", () => {
       const shouldShow = passwordInput.type === "password";
+
       passwordInput.type = shouldShow ? "text" : "password";
+
       passwordToggle.textContent = shouldShow ? "Hide" : "Show";
+
       passwordToggle.setAttribute(
         "aria-label",
         shouldShow ? "Hide password" : "Show password",
@@ -48,66 +102,10 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   }
 
-  // Login form validation
-  const loginForm = document.getElementById("loginForm");
-  const emailInput = document.getElementById("email");
-  const emailError = document.getElementById("emailError");
-  const passwordError = document.getElementById("passwordError");
-  const formMessage = document.getElementById("formMessage");
+  // =====================================================
+  // LANGUAGE TOGGLE
+  // =====================================================
 
-  if (loginForm) {
-    loginForm.addEventListener("submit", (event) => {
-      event.preventDefault();
-
-      emailError.textContent = "";
-      passwordError.textContent = "";
-      formMessage.textContent = "";
-      formMessage.classList.remove("success");
-      emailInput.classList.remove("input-invalid");
-      passwordInput.classList.remove("input-invalid");
-
-      const email = emailInput.value.trim();
-      const password = passwordInput.value;
-      let isValid = true;
-
-      const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-
-      if (!email) {
-        emailError.textContent = "Please enter your email address.";
-        emailInput.classList.add("input-invalid");
-        isValid = false;
-      } else if (!emailPattern.test(email)) {
-        emailError.textContent = "Please enter a valid email address.";
-        emailInput.classList.add("input-invalid");
-        isValid = false;
-      }
-
-      if (!password) {
-        passwordError.textContent = "Please enter your password.";
-        passwordInput.classList.add("input-invalid");
-        isValid = false;
-      } else if (password.length < 6) {
-        passwordError.textContent =
-          "Password must contain at least 6 characters.";
-        passwordInput.classList.add("input-invalid");
-        isValid = false;
-      }
-
-      if (!isValid) return;
-
-      /*
-        FRONTEND ONLY:
-        Connect this form to your backend authentication API.
-        Do not store plain-text passwords in localStorage.
-      */
-      formMessage.textContent =
-        "Your details are valid. Connect the login API to authenticate your account.";
-      formMessage.classList.add("success");
-    });
-  }
-
-  // Language buttons: connect these to the shared homepage language system
-  // if your common translation script is loaded on this page.
   const languageButtons = [
     document.getElementById("languageToggle"),
     document.getElementById("mobileLanguageToggle"),
@@ -117,268 +115,355 @@ document.addEventListener("DOMContentLoaded", () => {
     button.addEventListener("click", () => {
       if (typeof window.toggleLanguage === "function") {
         window.toggleLanguage();
-      } else {
-        formMessage.textContent =
-          "Add your shared homepage language-switcher script to enable Tamil translation here.";
       }
     });
   });
-});
 
-/* YAAVUM AUTHENTICATION PAGE SCRIPT
-   Registration is front-end validation only until a backend is connected.
-*/
+  // =====================================================
+  // CUSTOMER / VENDOR LOGIN
+  // =====================================================
 
-document.addEventListener("DOMContentLoaded", () => {
-  const currentYear = document.getElementById("currentYear");
-  if (currentYear) currentYear.textContent = new Date().getFullYear();
+  const loginForm = document.getElementById("loginForm");
 
-  // Mobile navigation
-  const menuToggle = document.getElementById("menuToggle");
-  const navLinks = document.getElementById("navLinks");
+  if (loginForm) {
+    const emailInput = document.getElementById("email");
+    const loginPassword = document.getElementById("password");
+    const accountType = document.getElementById("accountType");
 
-  if (menuToggle && navLinks) {
-    menuToggle.addEventListener("click", () => {
-      const isOpen = navLinks.classList.toggle("show");
-      menuToggle.setAttribute("aria-expanded", String(isOpen));
-      menuToggle.setAttribute(
-        "aria-label",
-        isOpen ? "Close navigation" : "Open navigation",
-      );
-    });
+    const emailError = document.getElementById("emailError");
+    const passwordError = document.getElementById("passwordError");
 
-    navLinks.querySelectorAll("a").forEach((link) => {
-      link.addEventListener("click", () => {
-        navLinks.classList.remove("show");
-        menuToggle.setAttribute("aria-expanded", "false");
-      });
+    const formMessage = document.getElementById("formMessage");
+
+    const loginButton = loginForm.querySelector('button[type="submit"]');
+
+    // DEMO LOGIN CREDENTIALS
+    const DEMO_EMAIL = "yaavumtest@gmail.com";
+    const DEMO_PASSWORD = "yaavum@2026";
+
+    loginForm.addEventListener("submit", (event) => {
+      event.preventDefault();
+
+      // Clear previous errors
+      emailError.textContent = "";
+      passwordError.textContent = "";
+
+      formMessage.textContent = "";
+      formMessage.className = "form-message";
+
+      emailInput.classList.remove("input-invalid");
+      loginPassword.classList.remove("input-invalid");
+
+      // Get entered values
+      const email = emailInput.value.trim().toLowerCase();
+
+      const password = loginPassword.value;
+
+      const role = accountType.value;
+
+      let isValid = true;
+
+      // EMAIL VALIDATION
+      const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+      if (!email) {
+        emailError.textContent = "Please enter your email address.";
+
+        emailInput.classList.add("input-invalid");
+
+        isValid = false;
+      } else if (!emailPattern.test(email)) {
+        emailError.textContent = "Please enter a valid email address.";
+
+        emailInput.classList.add("input-invalid");
+
+        isValid = false;
+      }
+
+      // PASSWORD VALIDATION
+      if (!password) {
+        passwordError.textContent = "Please enter your password.";
+
+        loginPassword.classList.add("input-invalid");
+
+        isValid = false;
+      } else if (password.length < 6) {
+        passwordError.textContent =
+          "Password must contain at least 6 characters.";
+
+        loginPassword.classList.add("input-invalid");
+
+        isValid = false;
+      }
+
+      if (!isValid) return;
+
+      // CHECK ACCOUNT TYPE
+      if (role !== "customer" && role !== "vendor") {
+        formMessage.textContent = "Please select a valid account type.";
+
+        formMessage.classList.add("show", "error");
+
+        return;
+      }
+
+      // =================================================
+      // DEMO AUTHENTICATION
+      // =================================================
+
+      if (email === DEMO_EMAIL && password === DEMO_PASSWORD) {
+        // CUSTOMER LOGIN
+        if (role === "customer") {
+          formMessage.textContent =
+            "Customer login successful! Redirecting to your dashboard...";
+
+          formMessage.classList.add("show", "success");
+
+          if (loginButton) {
+            loginButton.disabled = true;
+
+            loginButton.textContent = "Logging in...";
+          }
+
+          setTimeout(() => {
+            window.location.href = "../customer/customer-dashboard.html";
+          }, 700);
+        }
+
+        // VENDOR LOGIN
+        else if (role === "vendor") {
+          formMessage.textContent =
+            "Vendor login successful! Redirecting to your dashboard...";
+
+          formMessage.classList.add("show", "success");
+
+          if (loginButton) {
+            loginButton.disabled = true;
+
+            loginButton.textContent = "Logging in...";
+          }
+
+          setTimeout(() => {
+            window.location.href = "../vendor/vendor-dashboard.html";
+          }, 700);
+        }
+
+        return;
+      }
+
+      // INVALID LOGIN
+      formMessage.textContent =
+        "Invalid email or password. Please check your login details.";
+
+      formMessage.classList.add("show", "error");
     });
   }
 
-  // Password visibility buttons
-  document.querySelectorAll("[data-toggle-password]").forEach((button) => {
-    button.addEventListener("click", () => {
-      const input = document.getElementById(button.dataset.togglePassword);
-      if (!input) return;
+  // =====================================================
+  // CUSTOMER REGISTRATION VALIDATION
+  // =====================================================
 
-      const showPassword = input.type === "password";
-      input.type = showPassword ? "text" : "password";
-      button.textContent = showPassword ? "Hide" : "Show";
-      button.setAttribute(
-        "aria-label",
-        showPassword ? "Hide password" : "Show password",
-      );
-    });
-  });
-
-  // Language buttons are connected to the homepage language script when available.
-  // This page intentionally does not duplicate or overwrite that translation system.
   const registerForm = document.getElementById("registerForm");
-  if (!registerForm) return;
 
-  const fields = {
-    fullName: document.getElementById("fullName"),
-    email: document.getElementById("email"),
-    phone: document.getElementById("phone"),
-    password: document.getElementById("password"),
-    confirmPassword: document.getElementById("confirmPassword"),
-    agreeTerms: document.getElementById("agreeTerms"),
-  };
+  if (registerForm) {
+    const fields = {
+      fullName: document.getElementById("fullName"),
 
-  const message = document.getElementById("formMessage");
+      email: document.getElementById("email"),
 
-  const showError = (id, text) => {
-    const element = document.getElementById(id);
-    if (element) element.textContent = text;
-  };
+      phone: document.getElementById("phone"),
 
-  const clearErrors = () => {
-    [
-      "fullNameError",
-      "emailError",
-      "phoneError",
-      "passwordError",
-      "confirmPasswordError",
-      "termsError",
-    ].forEach((id) => showError(id, ""));
-    message.className = "form-message";
-    message.textContent = "";
-  };
+      password: document.getElementById("password"),
 
-  registerForm.addEventListener("submit", (event) => {
-    event.preventDefault();
-    clearErrors();
+      confirmPassword: document.getElementById("confirmPassword"),
 
-    let valid = true;
-    const name = fields.fullName.value.trim();
-    const email = fields.email.value.trim();
-    const phone = fields.phone.value.replace(/\D/g, "");
-    const password = fields.password.value;
-    const confirmPassword = fields.confirmPassword.value;
+      agreeTerms: document.getElementById("agreeTerms"),
+    };
 
-    if (name.length < 2) {
-      showError("fullNameError", "Please enter your full name.");
-      valid = false;
-    }
+    const message = document.getElementById("formMessage");
 
-    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
-      showError("emailError", "Please enter a valid email address.");
-      valid = false;
-    }
+    const showError = (id, text) => {
+      const element = document.getElementById(id);
 
-    if (!/^[6-9]\d{9}$/.test(phone)) {
-      showError("phoneError", "Enter a valid 10-digit Indian mobile number.");
-      valid = false;
-    }
+      if (element) element.textContent = text;
+    };
 
-    if (password.length < 8) {
-      showError(
+    const clearErrors = () => {
+      [
+        "fullNameError",
+
+        "emailError",
+
+        "phoneError",
+
         "passwordError",
-        "Password must contain at least 8 characters.",
-      );
-      valid = false;
-    }
 
-    if (confirmPassword !== password || !confirmPassword) {
-      showError("confirmPasswordError", "Passwords do not match.");
-      valid = false;
-    }
+        "confirmPasswordError",
 
-    if (!fields.agreeTerms.checked) {
-      showError(
         "termsError",
-        "Please accept the Terms & Conditions and Privacy Policy.",
-      );
-      valid = false;
-    }
+      ].forEach((id) => showError(id, ""));
 
-    if (!valid) {
+      if (message) {
+        message.className = "form-message";
+
+        message.textContent = "";
+      }
+    };
+
+    registerForm.addEventListener("submit", (event) => {
+      event.preventDefault();
+
+      clearErrors();
+
+      let isValid = true;
+
+      const name = fields.fullName.value.trim();
+
+      const email = fields.email.value.trim();
+
+      const phone = fields.phone.value.replace(/\D/g, "");
+
+      const password = fields.password.value;
+
+      const confirmPassword = fields.confirmPassword.value;
+
+      // NAME VALIDATION
+      if (name.length < 2) {
+        showError("fullNameError", "Please enter your full name.");
+
+        isValid = false;
+      }
+
+      // EMAIL VALIDATION
+      if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+        showError("emailError", "Please enter a valid email address.");
+
+        isValid = false;
+      }
+
+      // PHONE VALIDATION
+      if (!/^[6-9]\d{9}$/.test(phone)) {
+        showError("phoneError", "Enter a valid 10-digit Indian mobile number.");
+
+        isValid = false;
+      }
+
+      // PASSWORD VALIDATION
+      if (password.length < 8) {
+        showError(
+          "passwordError",
+          "Password must contain at least 8 characters.",
+        );
+
+        isValid = false;
+      }
+
+      // CONFIRM PASSWORD
+      if (!confirmPassword || confirmPassword !== password) {
+        showError("confirmPasswordError", "Passwords do not match.");
+
+        isValid = false;
+      }
+
+      // TERMS VALIDATION
+      if (!fields.agreeTerms.checked) {
+        showError(
+          "termsError",
+          "Please accept the Terms & Conditions and Privacy Policy.",
+        );
+
+        isValid = false;
+      }
+
+      if (!isValid) {
+        message.textContent =
+          "Please correct the highlighted fields and try again.";
+
+        message.classList.add("show", "error");
+
+        return;
+      }
+
+      // FRONTEND DEMO REGISTRATION
       message.textContent =
-        "Please correct the highlighted fields and try again.";
-      message.classList.add("show", "error");
-      return;
-    }
+        "Your details are valid. Customer account creation will be completed after backend integration.";
 
-    message.textContent =
-      "Your details are valid. Customer account creation will be completed after the registration API/backend is connected.";
-    message.classList.add("show", "success");
-  });
-});
-
-document.addEventListener("DOMContentLoaded", () => {
-  // ==========================================
-  // ELEMENTS
-  // ==========================================
-
-  const form = document.getElementById("forgotPasswordForm");
-
-  const emailInput = document.getElementById("email");
-
-  const emailError = document.getElementById("emailError");
-
-  const feedback = document.getElementById("formFeedback");
-
-  const submitButton = document.getElementById("resetSubmitButton");
-
-  const currentYear = document.getElementById("currentYear");
-
-  // ==========================================
-  // CURRENT YEAR
-  // ==========================================
-
-  if (currentYear) {
-    currentYear.textContent = new Date().getFullYear();
+      message.classList.add("show", "success");
+    });
   }
 
-  // ==========================================
-  // FORM SUBMISSION
-  // ==========================================
+  // =====================================================
+  // FORGOT PASSWORD VALIDATION
+  // =====================================================
 
-  if (!form) return;
+  const forgotForm = document.getElementById("forgotPasswordForm");
 
-  form.addEventListener("submit", (event) => {
-    event.preventDefault();
+  if (forgotForm) {
+    const emailInput = document.getElementById("email");
 
-    // Clear previous messages
+    const emailError = document.getElementById("emailError");
 
-    emailError.textContent = "";
+    const feedback = document.getElementById("formFeedback");
 
-    feedback.className = "form-feedback";
+    const submitButton = document.getElementById("resetSubmitButton");
 
-    feedback.textContent = "";
+    forgotForm.addEventListener("submit", (event) => {
+      event.preventDefault();
 
-    // Get email value
+      emailError.textContent = "";
 
-    const email = emailInput.value.trim();
+      feedback.className = "form-feedback";
 
-    // Email validation pattern
+      feedback.textContent = "";
 
-    const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+      const email = emailInput.value.trim();
 
-    // Check empty email
+      const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
-    if (!email) {
-      emailError.textContent = "Please enter your registered email address.";
+      if (!email) {
+        emailError.textContent = "Please enter your registered email address.";
 
-      emailInput.focus();
+        emailInput.focus();
 
-      return;
-    }
+        return;
+      }
 
-    // Check email format
+      if (!emailPattern.test(email)) {
+        emailError.textContent = "Please enter a valid email address.";
 
-    if (!emailPattern.test(email)) {
-      emailError.textContent = "Please enter a valid email address.";
+        emailInput.focus();
 
-      emailInput.focus();
+        return;
+      }
 
-      return;
-    }
+      if (submitButton) {
+        submitButton.disabled = true;
 
-    // ==========================================
-    // SUBMIT BUTTON LOADING
-    // ==========================================
+        submitButton.textContent = "Please wait...";
+      }
 
-    submitButton.disabled = true;
+      // FRONTEND DEMO RESET
+      setTimeout(() => {
+        feedback.className = "form-feedback success";
 
-    submitButton.textContent = "Please wait...";
+        feedback.textContent =
+          "If an account exists with this email address, password reset instructions will be sent. Please check your inbox and spam folder.";
 
-    /*
-     * FRONTEND DEMONSTRATION ONLY
-     *
-     * Connect this section to your backend API
-     * to generate a secure password reset token
-     * and send an email to the registered user.
-     */
+        if (submitButton) {
+          submitButton.disabled = false;
 
-    setTimeout(() => {
-      // Display success message
+          submitButton.innerHTML =
+            'Send Reset Link <span aria-hidden="true">→</span>';
+        }
+      }, 650);
+    });
 
-      feedback.className = "form-feedback success";
+    emailInput.addEventListener("input", () => {
+      emailError.textContent = "";
 
-      feedback.textContent =
-        "If an account exists with this email address, " +
-        "password reset instructions will be sent. " +
-        "Please check your inbox and spam folder.";
+      feedback.className = "form-feedback";
 
-      // Restore button
-
-      submitButton.disabled = false;
-
-      submitButton.innerHTML =
-        'Send Reset Link <span aria-hidden="true">→</span>';
-    }, 650);
-  });
-
-  // ==========================================
-  // CLEAR ERROR WHILE TYPING
-  // ==========================================
-
-  emailInput.addEventListener("input", () => {
-    emailError.textContent = "";
-
-    feedback.className = "form-feedback";
-
-    feedback.textContent = "";
-  });
+      feedback.textContent = "";
+    });
+  }
 });

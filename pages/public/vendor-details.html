@@ -26,6 +26,7 @@
 
     <!-- Scripts -->
     <script src="../../js/public/home.js" defer></script>
+    <script src="../../data/vendors-cs.js" defer></script>
     <script src="../../js/public/vendor-details.js" defer></script>
   </head>
 
@@ -161,14 +162,17 @@
     ====================================== -->
 
     <main class="vendor-details-page">
+      <div id="vendorNotFound" class="container" role="alert" hidden>
+        <h2>Vendor Profile Not Found</h2>
+        <p>
+          The requested vendor profile could not be found. Please return to the
+          vendors page.
+        </p>
+      </div>
+
       <!-- BREADCRUMB & BACK LINK -->
       <section class="breadcrumb-bar">
         <div class="container breadcrumb-container">
-          <a href="vendors.html" class="back-link">
-            <span>←</span>
-            <span data-i18n="backToVendors">Back to Vendors</span>
-          </a>
-
           <nav aria-label="Breadcrumb" class="breadcrumb-trail">
             <a href="../../index.html" data-i18n="home">Home</a>
             <span>/</span>
