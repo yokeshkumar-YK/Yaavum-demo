@@ -27,10 +27,15 @@ document.addEventListener("DOMContentLoaded", () => {
     const resetButton = document.getElementById("resetEvents");
 
 
-    let activeCategory = "all";
+let activeCategory = "all";
 
-    let searchKeyword = "";
+const urlParams = new URLSearchParams(window.location.search);
 
+let searchKeyword = (
+    urlParams.get("category") || ""
+).trim().toLowerCase();
+
+searchInput.value = urlParams.get("category") || "";
 
     /* =====================================
        FILTER EVENTS

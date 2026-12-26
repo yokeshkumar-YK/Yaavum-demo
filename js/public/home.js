@@ -625,7 +625,7 @@ function renderEvents() {
     card.addEventListener("click", () => {
       const event = events[Number(card.dataset.index)];
 
-      navigateToEvents(translations.en[event.key]);
+     navigateToEvents(event.key);
     });
   });
 }
@@ -720,9 +720,8 @@ function renderVendors() {
                             ★ ${vendor.rating}
                         </span>
 
-                        <a href="pages/public/vendors.html"
-                            class="view-profile">
-
+                        <a href="pages/public/vendor-details.html?name=${encodeURIComponent(vendor.name)}&category=${encodeURIComponent(vendor.category)}&location=${encodeURIComponent(vendor.location)}&rating=${encodeURIComponent(vendor.rating)}&image=${encodeURIComponent(vendor.image)}"
+    class="view-profile">
                             ${
                               currentLanguage === "ta"
                                 ? "நிபுணர்களைக் காண்க →"
@@ -831,24 +830,28 @@ document.querySelectorAll(".popular-searches button").forEach((button) => {
    14. NAVIGATION
 ========================================= */
 
-function navigateToEvents(eventName) {
-  const query = new URLSearchParams({
-    category: eventName,
+function navigateToEvents(eventKey) {
 
-    lang: currentLanguage,
-  });
+    const eventMapping = {
+        wedding: "Wedding",
+        pregnancy: "Pregnancy",
+        birthday: "Birthday",
+        house: "House Functions",
+        religious: "Religious Functions",
+        festivals: "Tamil Festivals",
+        education: "Education",
+        corporate: "Corporate Events"
+    };
 
-  window.location.href = `pages/public/events.html?${query.toString()}`;
-}
+    const selectedEvent = eventMapping[eventKey];
 
-function navigateToServices(serviceName) {
-  const query = new URLSearchParams({
-    category: serviceName,
+    const query = new URLSearchParams({
+        category: selectedEvent,
+        lang: currentLanguage
+    });
 
-    lang: currentLanguage,
-  });
-
-  window.location.href = `pages/public/services.html?${query.toString()}`;
+    window.location.href =
+        `pages/public/events.html?${query.toString()}`;
 }
 
 /* =========================================
