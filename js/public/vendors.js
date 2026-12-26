@@ -51,26 +51,55 @@ document.addEventListener("DOMContentLoaded", () => {
     JSON.parse(localStorage.getItem("yaavumWishlist") || "[]"),
   );
 
-  const state = {
-    category: "all",
+// GET CATEGORY FROM URL
+const urlParams = new URLSearchParams(window.location.search);
 
+const popularSearch = (urlParams.get("search") || "").trim().toLowerCase();
+
+const serviceSlug = (urlParams.get("service") || "").trim().toLowerCase();
+
+// SERVICE SLUG TO EXISTING VENDOR CATEGORY GROUP
+const serviceCategoryMapping = {
+    "photography": "Photography & Media Vendors",
+    "catering": "Food & Catering Vendors",
+    "decoration": "Decoration & Event Infrastructure Vendors",
+    "venues": "Venue & Accommodation Vendors",
+    "makeup": "Beauty, Fashion & Styling Vendors",
+    "entertainment": "Music & Entertainment Vendors",
+    "mehendi": "Beauty, Fashion & Styling Vendors",
+    "invitations": "Printing, Invitations & Gift Vendors",
+    "cakes-desserts": "Food & Catering Vendors",
+    "lighting-sound": "Decoration & Event Infrastructure Vendors"
+};
+
+// HOMEPAGE POPULAR SEARCH MAPPING
+const popularCategoryMapping = {
+    "wedding photography": "Photography & Media Vendors",
+    "catering": "Food & Catering Vendors",
+    "decoration": "Decoration & Event Infrastructure Vendors"
+};
+
+const selectedGroup =
+    serviceCategoryMapping[serviceSlug] ||
+    popularCategoryMapping[popularSearch] ||
+    "all";
+
+const selectedLocation = urlParams.get("location");
+
+const state = {
+    category: selectedGroup,
     search: "",
-
-    location: "all",
-
+    location:
+        !selectedLocation || selectedLocation === "Tamil Nadu"
+            ? "all"
+            : selectedLocation,
     sort: "recommended",
-
     minPrice: "",
-
     maxPrice: "",
-
     rating: 0,
-
     verified: false,
-
     limit: 12,
-  };
-
+};
   /* ================= HELPERS ================= */
 
   function escapeHTML(value) {
@@ -819,13 +848,17 @@ document.addEventListener("DOMContentLoaded", () => {
     currentYear.textContent = new Date().getFullYear();
   }
 
-  /* ================= INITIALIZE ================= */
+/* ================= INITIALIZE ================= */
 
-  renderLocations();
+renderLocations();
 
-  renderCategories();
+locationFilter.value = state.location;
 
-  renderQuickCategories();
+renderCategories();
 
-  renderVendors();
+syncCategorySelection();
+
+renderQuickCategories();
+
+renderVendors();
 });
