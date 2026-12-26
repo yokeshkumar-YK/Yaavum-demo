@@ -272,9 +272,14 @@ img {
 .profile-sidebar,
 .profile-main {
   background: #fff;
-  border: 1px solid var(--border);
   border-radius: 16px;
-  box-shadow: var(--shadow)
+  box-shadow: var(--shadow);
+}
+
+/* Remove the outer outline from Profile Details */
+.profile-main {
+  border: none;
+  box-shadow: none;
 }
 
 .profile-sidebar {
@@ -1027,4 +1032,28 @@ textarea:focus-visible {
   .modal-actions .btn {
     flex: 1
   }
+}
+
+/* REMOVE OUTER BOX OUTLINE — CUSTOMER PROFILE DETAILS */
+
+.profile-main {
+  border: none !important;
+  outline: none !important;
+  box-shadow: none !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+}
+
+/* Remove borders from profile content wrappers */
+.profile-main>form,
+.profile-main fieldset {
+  border: none !important;
+  outline: none !important;
+  box-shadow: none !important;
+}
+
+/* Preserve internal section separation */
+.profile-main .form-section {
+  border-left: none !important;
+  border-right: none !important;
 }
